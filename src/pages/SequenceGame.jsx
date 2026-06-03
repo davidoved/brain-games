@@ -1,11 +1,14 @@
-import { useState, useCallback, useRef, useEffect } from 'react'
+﻿import { useState, useCallback, useRef, useEffect } from 'react'
 import { useUser } from '../context/UserContext'
+import { useKeyboardRestart } from '../hooks/useEffects'
+import ShareResult from '../components/ShareResult'
+import BrainTip from '../components/BrainTip'
 
 const COLORS = [
-  { id: 0, color: '#FF6B35', glow: 'rgba(255,107,53,0.5)', name: 'כתום' },
-  { id: 1, color: '#00B8D4', glow: 'rgba(0,184,212,0.5)', name: 'טורקיז' },
-  { id: 2, color: '#7C4DFF', glow: 'rgba(124,77,255,0.5)', name: 'סגול' },
-  { id: 3, color: '#00C853', glow: 'rgba(0,200,83,0.5)', name: 'ירוק' },
+  { id: 0, color: '#FF6B35', glow: 'rgba(255,107,53,0.5)', name: '׳›׳×׳•׳' },
+  { id: 1, color: '#00B8D4', glow: 'rgba(0,184,212,0.5)', name: '׳˜׳•׳¨׳§׳™׳–' },
+  { id: 2, color: '#7C4DFF', glow: 'rgba(124,77,255,0.5)', name: '׳¡׳’׳•׳' },
+  { id: 3, color: '#00C853', glow: 'rgba(0,200,83,0.5)', name: '׳™׳¨׳•׳§' },
 ]
 
 function SequenceGame() {
@@ -83,6 +86,7 @@ function SequenceGame() {
     const t = setTimeout(() => showSequence(newSeq), 500)
     timeoutsRef.current.push(t)
   }, [showSequence])
+  useKeyboardRestart(startGame, phase)
 
   const handleColorClick = useCallback((colorId) => {
     if (phase !== 'play' || showing) return
@@ -107,45 +111,57 @@ function SequenceGame() {
         setPlayerIndex(i => i + 1)
       }
     } else {
-      addPoints(Math.max(10, score), 'sequence', score)
+      const pts = Math.max(1, Math.floor(score / 5))
+      addPoints(pts, 'sequence', score)
       setPhase('gameover')
+      if (score >= 20) window.dispatchEvent(new CustomEvent('brain-confetti'))
+      window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${pts} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
       playTone(150, 500)
     }
   }, [phase, showing, sequence, playerIndex, score, level, highScore, flashColor, playTone, showSequence])
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ textAlign: 'center', marginBottom: 32 }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>זיכרון סדר</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>חזור על הרצף. ככל שתתקדם — הרצף יתארך.</p>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳–׳™׳›׳¨׳•׳ ׳¡׳“׳¨</h2>
+        <p>׳—׳–׳•׳¨ ׳¢׳ ׳”׳¨׳¦׳£. ׳›׳›׳ ׳©׳×׳×׳§׳“׳ ג€” ׳”׳¨׳¦׳£ ׳™׳×׳׳¨׳.</p>
       </div>
 
       <div style={{ display: 'flex', gap: 16, marginBottom: 32, flexWrap: 'wrap', justifyContent: 'center' }}>
         <div style={{ background: 'var(--surface)', padding: '12px 24px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שלב</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳©׳׳‘</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--primary)' }}>{level}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 24px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>נקודות</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳ ׳§׳•׳“׳•׳×</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--accent)' }}>{score}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 24px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שיא</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳©׳™׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--success)' }}>{highScore}</p>
         </div>
       </div>
 
       {phase === 'idle' && (
-        <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
-          התחל משחק
-        </button>
+        <>
+          <BrainTip />
+          <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
+            ׳”׳×׳—׳ ׳׳©׳—׳§
+          </button>
+        </>
       )}
 
       {phase === 'gameover' && (
         <div style={{ textAlign: 'center' }}>
-          <p style={{ fontSize: 24, fontWeight: 700, color: '#ff8a80', marginBottom: 8 }}>טעות!</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>הגעת לשלב {level} עם {score} נקודות</p>
-          <button className="restart-btn" onClick={startGame}>שחק שוב</button>
+          <p style={{ fontSize: 24, fontWeight: 700, color: '#ff8a80', marginBottom: 8 }}>׳˜׳¢׳•׳×!</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>׳”׳’׳¢׳× ׳׳©׳׳‘ {level} ׳¢׳ {score} ׳ ׳§׳•׳“׳•׳×</p>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 16 }}>
+            <ShareResult game="׳¡׳“׳¨׳•׳× ׳¦׳‘׳¢׳™׳" score={score} />
+            <button className="restart-btn" onClick={startGame}>׳©׳—׳§ ׳©׳•׳‘</button>
+          </div>
+          <div style={{ textAlign: 'center', fontSize: 12, color: 'var(--text-muted)' }}>
+            ׳׳—׳¥ <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Space</kbd> ׳׳• <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Enter</kbd> ׳›׳“׳™ ׳׳©׳—׳§ ׳©׳•׳‘
+          </div>
         </div>
       )}
 
@@ -179,11 +195,44 @@ function SequenceGame() {
       )}
 
       {phase === 'watch' && (
-        <p style={{ marginTop: 24, color: 'var(--text-secondary)', fontSize: 16 }}>שמור על הרצף...</p>
+        <p style={{ marginTop: 24, color: 'var(--text-secondary)', fontSize: 16 }}>׳©׳׳•׳¨ ׳¢׳ ׳”׳¨׳¦׳£...</p>
       )}
       {phase === 'play' && (
-        <p style={{ marginTop: 24, color: 'var(--text-secondary)', fontSize: 16 }}>תורך! חזור על הרצף</p>
+        <p style={{ marginTop: 24, color: 'var(--text-secondary)', fontSize: 16 }}>׳×׳•׳¨׳! ׳—׳–׳•׳¨ ׳¢׳ ׳”׳¨׳¦׳£</p>
       )}
+
+      {/* BRAIN SCIENCE SECTION */}
+      <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+        <div style={{ textAlign: 'center', marginBottom: 24 }}>
+          <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳¡׳“׳¨</div>
+          <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳–׳™׳›׳¨׳•׳ ׳¡׳“׳¨ ׳׳׳׳ ׳‘׳׳•׳—</h3>
+          <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳—׳–׳¨׳” ׳¢׳ ׳¨׳¦׳£ ׳“׳•׳¨׳©׳× ׳©׳™׳׳•׳‘ ׳©׳ ׳–׳™׳›׳¨׳•׳ ׳§׳¦׳¨-׳˜׳•׳•׳—, ׳§׳©׳‘, ׳•׳×׳™׳׳•׳ ׳׳•׳˜׳•׳¨׳™</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+          {[
+            { title: '׳–׳™׳›׳¨׳•׳ ׳§׳¦׳¨-׳˜׳•׳•׳—', desc: '׳”׳¨׳¦׳£ ׳ ׳©׳׳¨ ׳‘-phonological loop (׳׳ ׳׳“׳׳™׳™׳ ׳™׳ ׳¦׳׳™׳׳™׳) ׳׳• visuospatial sketchpad (׳׳ ׳׳“׳׳™׳™׳ ׳™׳ ׳׳™׳§׳•׳׳™׳). ׳©׳×׳™ ׳׳¢׳¨׳›׳•׳× ׳©׳•׳ ׳•׳×.', icon: 'נ’¾' },
+            { title: 'Central Executive', desc: '׳”-Baddeley model: "׳׳ ׳”׳ ׳׳¨׳›׳–׳™" ׳׳₪׳§׳— ׳¢׳ ׳–׳™׳›׳¨׳•׳ ׳”׳¢׳‘׳•׳“׳”. ׳”׳•׳ ׳׳—׳׳™׳˜ ׳׳” ׳׳©׳׳•׳¨, ׳׳” ׳׳׳—׳•׳§, ׳•׳׳” ׳׳¢׳©׳•׳×.', icon: 'נ›ן¸' },
+            { title: '׳§׳׳™׳₪׳” ׳§׳“׳-׳׳¦׳—׳™׳×', desc: '׳”-PFC ׳׳—׳–׳™׳§ ׳׳× ׳”׳׳™׳“׳¢ "׳‘׳™׳“" ׳›׳“׳™ ׳׳₪׳¢׳•׳. ׳›׳›׳ ׳©׳”׳¨׳¦׳£ ׳׳¨׳•׳ ׳™׳•׳×׳¨ ג€” ׳›׳ ׳”-PFC ׳¢׳•׳‘׳“ ׳§׳©׳” ׳™׳•׳×׳¨.', icon: 'נ§ ' },
+            { title: '׳×׳™׳׳•׳ ׳׳•׳˜׳•׳¨׳™', desc: '׳׳—׳™׳¦׳” ׳ ׳›׳•׳ ׳” ׳‘׳–׳׳ ׳”׳ ׳›׳•׳ = ׳׳¡׳׳•׳ sensorimotor. ׳׳™׳׳•׳ ׳׳©׳₪׳¨ ׳׳× ׳”׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳” ׳‘׳™׳ ׳¨׳׳™׳™׳” ׳׳™׳“.', icon: 'נ₪' },
+            { title: '׳§׳¦׳‘ ׳’׳“׳™׳׳”', desc: '׳¨׳¦׳£ ׳©׳ 4 = ׳§׳. ׳¨׳¦׳£ ׳©׳ 7 = ׳§׳©׳”. ׳¨׳¦׳£ ׳©׳ 10 = ׳׳•׳׳—׳”. ׳”׳׳•׳— ׳’׳“׳ ׳›׳©׳׳׳×׳’׳¨׳™׳ ׳׳•׳×׳• ׳׳¢׳ ׳”׳§׳™׳‘׳•׳׳×.', icon: 'נ“ˆ' },
+            { title: 'Simon Says = ׳׳—׳§׳¨', desc: '׳׳©׳—׳§׳™ ׳¡׳“׳¨ (Corsi blocks, digit span) ׳׳©׳׳©׳™׳ ׳‘׳׳—׳§׳¨ ׳׳•׳—׳™ ׳׳–׳” ׳¢׳©׳¨׳•׳× ׳©׳ ׳™׳. ׳׳‘׳—׳ ׳׳•׳‘׳™׳ ׳׳§׳©׳‘ ׳•׳–׳™׳›׳¨׳•׳.', icon: 'נ”¬' },
+            { title: 'Chunking in Sequences', desc: '׳”׳׳•׳— "׳׳§׳•׳‘׳¥" ׳¨׳¦׳₪׳™׳ ג€” 1-4-9-3 ׳”׳•׳₪׳ ׳-"1493" (׳©׳ ׳”). ׳׳¡׳˜׳¨׳˜׳’׳™׳” ׳–׳• ׳׳›׳₪׳™׳׳” ׳׳× ׳”׳§׳™׳‘׳•׳׳× ׳-7 ׳-20+ ׳₪׳¨׳™׳˜׳™׳.', icon: 'נ§©' },
+            { title: 'Motor Sequence Learning', desc: '׳׳–׳•׳¨׳™ ׳׳•׳— ׳‘׳¡׳™׳¡׳™ (basal ganglia, cerebellum) ׳׳•׳׳“׳™׳ ׳¨׳¦׳₪׳™׳ ׳׳•׳˜׳•׳¨׳™׳™׳ ׳•׳¢׳•׳©׳™׳ ׳׳•׳×׳ ׳׳•׳˜׳•׳׳˜׳™׳™׳. "Muscle memory" = ׳׳•׳—.', icon: 'נ’×' },
+            { title: 'Proactive Interference', desc: '׳¨׳¦׳₪׳™׳ ׳§׳•׳“׳׳™׳ "׳׳₪׳¨׳™׳¢׳™׳" ׳׳–׳™׳›׳¨׳•׳ ׳”׳ ׳•׳›׳—׳™. ׳”׳׳•׳— ׳¦׳¨׳™׳ ׳׳¡׳ ׳ ׳¨׳¢׳©. ׳׳™׳׳•׳ ׳׳©׳₪׳¨ ׳׳× ׳”׳™׳›׳•׳׳× "׳׳ ׳§׳•׳×" ׳׳× ׳”׳׳•׳—.', icon: 'נ“¡' },
+            { title: 'Digit Span Expansion', desc: 'Digit span ׳׳׳•׳¦׳¢ = 7ֲ±2. ׳׳™׳׳•׳ ׳™׳•׳׳™ ׳׳¨׳—׳™׳‘ ׳-9ֲ±2. ׳–׳” ׳׳ "׳–׳™׳›׳¨׳•׳" ׳˜׳•׳‘ ׳™׳•׳×׳¨ ג€” ׳׳׳ ׳׳¡׳˜׳¨׳˜׳’׳™׳•׳× ׳˜׳•׳‘׳•׳× ׳™׳•׳×׳¨.', icon: 'נ“' },
+            { title: 'Hippocampal Replay', desc: '׳‘׳©׳™׳ ׳” ׳”׳׳•׳— "׳׳ ׳’׳" ׳¨׳¦׳₪׳™׳ ׳©׳•׳‘ ג€” ׳׳—׳–׳§ ׳׳× ׳”׳§׳©׳¨׳™׳. ׳׳ ׳׳׳“׳× ׳¨׳¦׳£ ׳—׳“׳© ג€” ׳©׳™׳ ׳” ׳×׳©׳₪׳¨ ׳׳•׳×׳• ׳‘-20%.', icon: 'נ™' },
+            { title: 'Interference Control', desc: '׳‘׳¡׳“׳¨ ׳׳¨׳•׳ ׳”׳׳•׳— ׳¦׳¨׳™׳ ׳׳”׳×׳¢׳׳ ׳׳’׳™׳¨׳•׳™׳™׳ ׳׳₪׳¨׳™׳¢׳™׳. ׳–׳• inhibitory control ג€” ׳׳—׳“ ׳”׳™׳¡׳•׳“׳•׳× ׳©׳ ׳‘׳§׳¨׳” ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×.', icon: 'נ›‘' },
+          ].map((item) => (
+            <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+                <span style={{ fontSize: 20 }}>{item.icon}</span>
+                <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+              </div>
+              <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   )
 }

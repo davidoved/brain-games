@@ -1,6 +1,7 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useUser } from '../context/UserContext'
+import BrainNetwork from '../components/BrainNetwork'
 
 function AuthPage() {
   const [mode, setMode] = useState('login')
@@ -24,7 +25,7 @@ function AuthPage() {
       }
       navigate('/profile')
     } catch (err) {
-      setError(err.message || 'שגיאה. נסה שוב.')
+      setError(err.message || '׳©׳’׳™׳׳”. ׳ ׳¡׳” ׳©׳•׳‘.')
     } finally {
       setLoading(false)
     }
@@ -36,14 +37,16 @@ function AuthPage() {
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ width: 'min(400px, 90vw)' }}>
-        <div style={{ textAlign: 'center', marginBottom: 32 }}>
-          <h2 style={{ fontSize: 28, fontWeight: 800, marginBottom: 8 }}>
-            {mode === 'login' ? 'התחברות' : 'הרשמה'}
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24, position: 'relative', overflow: 'hidden' }}>
+      <BrainNetwork />
+      <div className="aurora-bg" />
+      <div style={{ width: 'min(400px, 90vw)', position: 'relative', zIndex: 2 }}>
+        <div className="glass-premium" style={{ padding: '40px 32px', borderRadius: 24, textAlign: 'center', marginBottom: 32 }}>
+          <h2 className="shimmer-text neon-glow" style={{ fontSize: 28, fontWeight: 800, marginBottom: 8 }}>
+            {mode === 'login' ? '׳”׳×׳—׳‘׳¨׳•׳×' : '׳”׳¨׳©׳׳”'}
           </h2>
           <p style={{ color: 'var(--text-secondary)' }}>
-            {mode === 'login' ? 'התחבר כדי לשמור נקודות ולהתקדם' : 'צור חשבון חדש והתחל לצבור נקודות'}
+            {mode === 'login' ? '׳”׳×׳—׳‘׳¨ ׳›׳“׳™ ׳׳©׳׳•׳¨ ׳ ׳§׳•׳“׳•׳× ׳•׳׳”׳×׳§׳“׳' : '׳¦׳•׳¨ ׳—׳©׳‘׳•׳ ׳—׳“׳© ׳•׳”׳×׳—׳ ׳׳¦׳‘׳•׳¨ ׳ ׳§׳•׳“׳•׳×'}
           </p>
         </div>
 
@@ -56,12 +59,12 @@ function AuthPage() {
         <form onSubmit={handleSubmit}>
           {mode === 'register' && (
             <div style={{ marginBottom: 16 }}>
-              <label style={{ display: 'block', fontSize: 14, fontWeight: 600, marginBottom: 6, color: 'var(--text-secondary)' }}>שם תצוגה</label>
+              <label style={{ display: 'block', fontSize: 14, fontWeight: 600, marginBottom: 6, color: 'var(--text-secondary)' }}>׳©׳ ׳×׳¦׳•׳’׳”</label>
               <input
                 type="text"
                 value={displayName}
                 onChange={e => setDisplayName(e.target.value)}
-                placeholder="השם שלך במשחק"
+                placeholder="׳”׳©׳ ׳©׳׳ ׳‘׳׳©׳—׳§"
                 style={{
                   width: '100%',
                   padding: '14px 18px',
@@ -78,7 +81,7 @@ function AuthPage() {
           )}
 
           <div style={{ marginBottom: 16 }}>
-            <label style={{ display: 'block', fontSize: 14, fontWeight: 600, marginBottom: 6, color: 'var(--text-secondary)' }}>אימייל</label>
+            <label style={{ display: 'block', fontSize: 14, fontWeight: 600, marginBottom: 6, color: 'var(--text-secondary)' }}>׳׳™׳׳™׳™׳</label>
             <input
               type="email"
               value={email}
@@ -101,12 +104,12 @@ function AuthPage() {
           </div>
 
           <div style={{ marginBottom: 24 }}>
-            <label style={{ display: 'block', fontSize: 14, fontWeight: 600, marginBottom: 6, color: 'var(--text-secondary)' }}>סיסמה</label>
+            <label style={{ display: 'block', fontSize: 14, fontWeight: 600, marginBottom: 6, color: 'var(--text-secondary)' }}>׳¡׳™׳¡׳׳”</label>
             <input
               type="password"
               value={password}
               onChange={e => setPassword(e.target.value)}
-              placeholder="לפחות 6 תווים"
+              placeholder="׳׳₪׳—׳•׳× 6 ׳×׳•׳•׳™׳"
               required
               minLength={6}
               style={{
@@ -130,7 +133,7 @@ function AuthPage() {
             className="restart-btn"
             style={{ width: '100%', fontSize: 16, padding: '14px 0', opacity: loading ? 0.6 : 1 }}
           >
-            {loading ? 'טוען...' : mode === 'login' ? 'התחבר' : 'צור חשבון'}
+            {loading ? '׳˜׳•׳¢׳...' : mode === 'login' ? '׳”׳×׳—׳‘׳¨' : '׳¦׳•׳¨ ׳—׳©׳‘׳•׳'}
           </button>
         </form>
 
@@ -166,7 +169,7 @@ function AuthPage() {
               <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59L2.56 13.22C.93 16.36 0 20.04 0 24s.93 7.64 2.56 10.78l7.97-6.19z"/>
               <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
             </svg>
-            התחבר עם Google
+            ׳”׳×׳—׳‘׳¨ ׳¢׳ Google
           </button>
         </div>
 
@@ -176,7 +179,7 @@ function AuthPage() {
             onClick={() => { setMode(mode === 'login' ? 'register' : 'login'); setError('') }}
             style={{ background: 'none', border: 'none', color: 'var(--secondary)', fontSize: 14, cursor: 'pointer', fontFamily: 'inherit' }}
           >
-            {mode === 'login' ? 'אין חשבון? הירשם' : 'יש חשבון? התחבר'}
+            {mode === 'login' ? '׳׳™׳ ׳—׳©׳‘׳•׳? ׳”׳™׳¨׳©׳' : '׳™׳© ׳—׳©׳‘׳•׳? ׳”׳×׳—׳‘׳¨'}
           </button>
         </div>
 
@@ -186,8 +189,30 @@ function AuthPage() {
             onClick={handleGuest}
             style={{ background: 'none', border: 'none', color: 'var(--text-secondary)', fontSize: 13, cursor: 'pointer', fontFamily: 'inherit' }}
           >
-            המשך כאורח
+            ׳”׳׳©׳ ׳›׳׳•׳¨׳—
           </button>
+        </div>
+
+        {/* BRAIN SCIENCE OF TRACKING */}
+        <div style={{ marginTop: 32, padding: 24, borderRadius: 16, border: '1px solid var(--border)', background: 'linear-gradient(135deg, rgba(99,102,241,0.05), rgba(139,92,246,0.05))' }}>
+          <h4 style={{ fontSize: 15, fontWeight: 700, marginBottom: 12, textAlign: 'center' }}>נ§  ׳׳׳” ׳—׳©׳•׳‘ ׳׳©׳׳•׳¨ ׳ ׳×׳•׳ ׳™׳?</h4>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: 12 }}>
+            {[
+              { title: '׳“׳•׳₪׳׳™׳ ׳׳׳¢׳§׳‘', desc: '׳›׳©׳׳×׳” ׳¨׳•׳׳” ׳©׳™׳₪׳•׳¨ ג€” ׳”׳“׳•׳₪׳׳™׳ ׳¢׳•׳׳” ׳•׳׳—׳–׳§ ׳׳× ׳”׳׳•׳˜׳™׳‘׳¦׳™׳”.' },
+              { title: '׳§׳•׳ ׳¡׳•׳׳™׳“׳¦׳™׳”', desc: '׳”׳׳•׳— "׳–׳•׳›׳¨" ׳˜׳•׳‘ ׳™׳•׳×׳¨ ׳›׳©׳™׳© ׳¨׳©׳•׳׳” ׳—׳™׳¦׳•׳ ׳™׳× ׳©׳ ׳”׳”׳×׳§׳“׳׳•׳×.' },
+              { title: '׳׳©׳•׳‘ ׳׳™׳™׳“׳™', desc: '׳ ׳×׳•׳ ׳™׳ ׳׳׳₪׳©׳¨׳™׳ ׳׳׳•׳— ׳׳–׳”׳•׳× ׳׳” ׳¢׳•׳‘׳“ ׳•׳׳×׳§׳ ׳׳” ׳©׳׳.' },
+              { title: '׳¨׳¦׳£ ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™', desc: '׳׳¢׳§׳‘ ׳™׳•׳׳™ ׳™׳•׳¦׳¨ ׳”׳¨׳’׳ ׳׳•׳—׳™ ׳—׳–׳§ ׳™׳•׳×׳¨ ׳׳׳™׳׳•׳“ ׳׳₪׳•׳¡׳₪׳¡.' },
+              { title: 'Hebbian Learning', desc: '׳§׳©׳¨׳™׳ ׳©׳׳•׳₪׳¢׳׳™׳ ׳™׳—׳“ ג€” ׳ ׳©׳׳¨׳™׳ ׳™׳—׳“. ׳¨׳¦׳£ ׳™׳•׳׳™ = ׳—׳™׳–׳•׳§ ׳¡׳™׳ ׳₪׳˜׳™ ׳׳×׳׳©׳.' },
+              { title: 'Growth Mindset', desc: 'Dweck: ׳×׳™׳¢׳•׳“ ׳©׳™׳₪׳•׳¨ ׳׳—׳–׳§ ׳׳× ׳”׳׳׳•׳ ׳” ׳©׳”׳׳•׳— ׳ ׳™׳×׳ ׳׳׳™׳׳•׳ ג€” ׳׳ ׳§׳‘׳•׳¢.' },
+              { title: 'Social Commitment', desc: '׳—׳©׳‘׳•׳ = ׳”׳×׳—׳™׳™׳‘׳•׳× ׳—׳‘׳¨׳×׳™׳×. ׳”׳׳•׳— ׳ ׳•׳˜׳” ׳™׳•׳×׳¨ ׳׳¢׳׳•׳“ ׳‘׳”׳×׳—׳™׳™׳‘׳•׳™׳•׳× ׳₪׳•׳׳‘׳™׳•׳×.' },
+              { title: 'Baseline Calibration', desc: '׳ ׳×׳•׳ ׳™׳ ׳”׳™׳¡׳˜׳•׳¨׳™׳™׳ ׳׳׳₪׳©׳¨׳™׳ ׳׳׳•׳— ׳׳›׳™׳™׳ ׳׳× "׳§׳• ׳”׳‘׳¡׳™׳¡" ׳•׳׳–׳”׳•׳× ׳©׳™׳ ׳•׳™׳™׳.' },
+            ].map((t) => (
+              <div key={t.title} style={{ textAlign: 'center' }}>
+                <div style={{ fontSize: 13, fontWeight: 700, marginBottom: 4 }}>{t.title}</div>
+                <p style={{ fontSize: 11, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{t.desc}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>

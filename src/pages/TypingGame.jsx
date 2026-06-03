@@ -1,7 +1,10 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
+﻿import { useState, useCallback, useEffect, useRef } from 'react'
 import { useUser } from '../context/UserContext'
+import { useKeyboardRestart } from '../hooks/useEffects'
+import ShareResult from '../components/ShareResult'
+import BrainTip from '../components/BrainTip'
 
-const WORDS = ['מוח', 'זיכרון', 'קשב', 'ריכוז', 'מהירות', 'חשיבה', 'תשובה', 'אימון', 'כוח', 'מנטלי', 'לוגיקה', 'חוכמה', 'יצירתיות', 'תבונה', 'דיוק', 'רפלקס', 'עיבוד', 'נתונים', 'מבחן', 'תוצאה', 'שיא', 'ניצחון', 'מטרה', 'הצלחה', 'שיפור']
+const WORDS = ['׳׳•׳—', '׳–׳™׳›׳¨׳•׳', '׳§׳©׳‘', '׳¨׳™׳›׳•׳–', '׳׳”׳™׳¨׳•׳×', '׳—׳©׳™׳‘׳”', '׳×׳©׳•׳‘׳”', '׳׳™׳׳•׳', '׳›׳•׳—', '׳׳ ׳˜׳׳™', '׳׳•׳’׳™׳§׳”', '׳—׳•׳›׳׳”', '׳™׳¦׳™׳¨׳×׳™׳•׳×', '׳×׳‘׳•׳ ׳”', '׳“׳™׳•׳§', '׳¨׳₪׳׳§׳¡', '׳¢׳™׳‘׳•׳“', '׳ ׳×׳•׳ ׳™׳', '׳׳‘׳—׳', '׳×׳•׳¦׳׳”', '׳©׳™׳', '׳ ׳™׳¦׳—׳•׳', '׳׳˜׳¨׳”', '׳”׳¦׳׳—׳”', '׳©׳™׳₪׳•׳¨']
 
 function TypingGame() {
   const { addPoints } = useUser()
@@ -13,6 +16,7 @@ function TypingGame() {
   const [correct, setCorrect] = useState(0)
   const [streak, setStreak] = useState(0)
   const [highScore, setHighScore] = useState(() => Number.parseInt(localStorage.getItem('typingHighScore')) || 0)
+  const [celebration, setCelebration] = useState(null)
   const timerRef = useRef(null)
   const inputRef = useRef(null)
 
@@ -31,6 +35,7 @@ function TypingGame() {
     setStreak(0)
     nextWord()
     timerRef.current = setInterval(() => {
+      if (document.hidden) return
       setTimeLeft(t => {
         if (t <= 1) {
           clearInterval(timerRef.current)
@@ -40,17 +45,23 @@ function TypingGame() {
       })
     }, 1000)
   }, [nextWord])
+  useKeyboardRestart(startGame, phase)
 
   useEffect(() => {
     if (timeLeft === 0 && phase === 'playing') {
       setPhase('over')
-      addPoints(Math.max(10, score), 'typing', score)
+      const accuracy = correct > 0 ? 100 : 0
+      addPoints(Math.max(1, Math.floor(score / 5)), 'typing', score, accuracy).then(cd => {
+        setCelebration(cd)
+      })
+      if (score >= 40) window.dispatchEvent(new CustomEvent('brain-confetti'))
+      window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${Math.max(1, Math.floor(score / 5))} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
       if (score > highScore) {
         setHighScore(score)
         localStorage.setItem('typingHighScore', score.toString())
       }
     }
-  }, [timeLeft, phase, score, highScore, addPoints])
+  }, [timeLeft, phase, score, correct, highScore, addPoints])
 
   const handleInput = (e) => {
     const val = e.target.value
@@ -71,43 +82,84 @@ function TypingGame() {
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ textAlign: 'center', marginBottom: 24 }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>הקלדה מהירה</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>הקלד את המילים במהירות — ככל שתהיה מדויק יותר, תרוויח יותר</p>
+    <>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳”׳§׳׳“׳” ׳׳”׳™׳¨׳”</h2>
+        <p>׳”׳§׳׳“ ׳׳× ׳”׳׳™׳׳™׳ ׳‘׳׳”׳™׳¨׳•׳× ג€” ׳›׳›׳ ׳©׳×׳”׳™׳” ׳׳“׳•׳™׳§ ׳™׳•׳×׳¨, ׳×׳¨׳•׳•׳™׳— ׳™׳•׳×׳¨</p>
       </div>
 
       <div style={{ display: 'flex', gap: 12, marginBottom: 24, flexWrap: 'wrap', justifyContent: 'center' }}>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>נקודות</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳ ׳§׳•׳“׳•׳×</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--primary)' }}>{score}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>זמן</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳–׳׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: timeLeft <= 10 ? '#ff8a80' : 'var(--text)' }}>{timeLeft}s</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>רצף</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: streak >= 2 ? 'var(--success)' : 'var(--text)' }}>{streak}🔥</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳¨׳¦׳£</p>
+          <p style={{ fontSize: 22, fontWeight: 700, color: streak >= 2 ? 'var(--success)' : 'var(--text)' }}>{streak}נ”¥</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שיא</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳©׳™׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--warning)' }}>{highScore}</p>
         </div>
       </div>
 
       {phase === 'idle' && (
+        <>
+        <BrainTip />
         <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
-          התחל משחק
+          ׳”׳×׳—׳ ׳׳©׳—׳§
         </button>
+        </>
       )}
 
       {phase === 'over' && (
         <div style={{ textAlign: 'center' }}>
-          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>{score} נקודות</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>מילים נכונות: {correct}</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>שיא: {highScore}</p>
-          <button className="restart-btn" onClick={startGame}>שחק שוב</button>
+          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>{score} ׳ ׳§׳•׳“׳•׳×</p>
+
+          {celebration && (
+            <div style={{display:'flex',gap:10,flexWrap:'wrap',justifyContent:'center',marginBottom:16}}>
+              <div style={{background:'linear-gradient(135deg,rgba(99,102,241,0.15),rgba(168,85,247,0.15))',border:'1px solid rgba(99,102,241,0.3)',borderRadius:14,padding:'8px 16px',fontSize:14,fontWeight:700,color:'var(--primary)'}}>
+                +{celebration.xpGained} XP
+              </div>
+              <div style={{background:'linear-gradient(135deg,rgba(255,107,53,0.15),rgba(255,152,0,0.15))',border:'1px solid rgba(255,152,0,0.3)',borderRadius:14,padding:'8px 16px',fontSize:14,fontWeight:700,color:'#ffc107'}}>
+                {celebration.streak >= 2 ? `${celebration.streak} ׳™׳׳™׳ ׳‘׳¨׳¦׳£ נ”¥` : '׳™׳•׳ 1 נ”¥'}
+              </div>
+              {celebration.leveledUp && (
+                <div style={{background:'linear-gradient(135deg,rgba(57,255,20,0.15),rgba(34,211,238,0.15))',border:'1px solid rgba(57,255,20,0.4)',borderRadius:14,padding:'8px 16px',fontSize:14,fontWeight:800,color:'var(--success)',animation:'highScorePop 0.6s ease'}}>
+                  נ†™ ׳¨׳׳” ׳—׳“׳©׳”! {celebration.newLevel}
+                </div>
+              )}
+            </div>
+          )}
+
+          {celebration?.achievementsEarned?.length > 0 && (
+            <div style={{marginBottom:16,animation:'fadeInUp 0.5s ease'}}>
+              <div style={{fontSize:13,color:'var(--text-secondary)',marginBottom:8,fontWeight:600}}>׳”׳™׳©׳’׳™׳ ׳—׳“׳©׳™׳:</div>
+              <div style={{display:'flex',gap:8,flexWrap:'wrap',justifyContent:'center'}}>
+                {celebration.achievementsEarned.map(a=>(
+                  <div key={a.id} style={{background:'linear-gradient(135deg,rgba(255,204,0,0.12),rgba(255,152,0,0.12))',border:'1px solid rgba(255,204,0,0.35)',borderRadius:14,padding:'10px 16px',display:'flex',alignItems:'center',gap:8,fontSize:14,fontWeight:700,color:'#ffc107'}}>
+                    <span style={{fontSize:20}}>{a.icon}</span>
+                    <span>{a.title}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>׳׳™׳׳™׳ ׳ ׳›׳•׳ ׳•׳×: {correct}</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>׳©׳™׳: {highScore}</p>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
+            <ShareResult game="׳”׳§׳׳“׳” ׳׳”׳™׳¨׳”" score={score} accuracy={correct > 0 ? 100 : 0} level={celebration?.newLevel} />
+            <button className="restart-btn" onClick={startGame}>׳©׳—׳§ ׳©׳•׳‘</button>
+          </div>
+          <div style={{ textAlign: 'center', marginTop: 12, fontSize: 12, color: 'var(--text-muted)' }}>
+            ׳׳—׳¥ <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Space</kbd> ׳׳• <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Enter</kbd> ׳›׳“׳™ ׳׳©׳—׳§ ׳©׳•׳‘
+          </div>
         </div>
       )}
 
@@ -143,6 +195,34 @@ function TypingGame() {
         </div>
       )}
     </div>
+
+    {/* BRAIN SCIENCE SECTION */}
+    <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+      <div style={{ textAlign: 'center', marginBottom: 24 }}>
+        <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳”׳§׳׳“׳”</div>
+        <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳”׳§׳׳“׳” ׳׳”׳™׳¨׳” ׳׳׳׳ ׳× ׳‘׳׳•׳—</h3>
+        <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳”׳§׳׳“׳” ׳׳”׳™׳¨׳” ׳“׳•׳¨׳©׳× ׳×׳™׳׳•׳ ׳׳•׳˜׳•׳¨׳™, ׳–׳™׳›׳¨׳•׳ ׳׳•׳˜׳•׳¨׳™, ׳•׳¢׳™׳‘׳•׳“ ׳•׳™׳–׳•׳׳׳™-׳©׳׳™׳¢׳×׳™ ג€” ׳©׳׳•׳© ׳׳¢׳¨׳›׳•׳× ׳‘׳׳§׳‘׳™׳</p>
+      </div>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+        {[
+          { title: 'Motor Program', desc: '׳”׳§׳׳“׳” ׳”׳•׳₪׳›׳× ׳"׳×׳•׳›׳ ׳™׳× ׳׳•׳˜׳•׳¨׳™׳×" ׳‘-basal ganglia ׳•-cerebellum. ׳”׳׳•׳— "׳׳¨׳™׳¥" ׳׳× ׳”׳×׳•׳›׳ ׳™׳× ׳‘׳׳™ ׳׳—׳©׳•׳‘ ׳¢׳ ׳›׳ ׳׳•׳×.', icon: 'ג™ן¸' },
+          { title: 'Somatosensory Cortex', desc: '׳”׳§׳׳™׳₪׳” ׳”׳¡׳•׳׳˜׳•׳¡׳ ׳¡׳•׳¨׳™׳× ׳׳§׳‘׳׳× ׳׳©׳•׳‘ ׳׳§׳¦׳•׳× ׳”׳׳¦׳‘׳¢׳•׳×. ׳”׳׳•׳— "׳™׳•׳“׳¢" ׳׳™׳₪׳” ׳›׳ ׳׳¦׳‘׳¢ ׳‘׳׳™ ׳׳¨׳׳•׳× ׳׳•׳×׳”.', icon: 'ג‹' },
+          { title: 'Broca & Wernicke', desc: '׳”׳§׳׳“׳” ׳׳₪׳¢׳™׳׳” ׳׳× ׳׳–׳•׳¨׳™ ׳”׳©׳₪׳” ג€” ׳‘׳¨׳•׳§׳” (׳”׳₪׳§׳”) ׳•׳•׳•׳¨׳ ׳™׳§׳” (׳”׳‘׳ ׳”). ׳”׳׳•׳— "׳©׳•׳׳¢" ׳׳× ׳”׳׳™׳׳” ׳›׳©׳”׳•׳ ׳׳§׳׳™׳“.', icon: 'נ—£ן¸' },
+          { title: 'Visual Word Form', desc: 'VWFA (Visual Word Form Area) ׳‘׳׳•׳— ׳”׳§׳˜׳ ׳׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳©׳ ׳׳™׳׳™׳ ׳©׳׳׳•׳×. ׳׳ ׳• ׳§׳•׳¨׳׳™׳ ׳׳™׳׳™׳ ג€” ׳׳ ׳׳•׳×׳™׳•׳×.', icon: 'נ‘ן¸' },
+          { title: 'Dopamine Reward', desc: '׳›׳ ׳׳™׳׳” ׳ ׳›׳•׳ ׳” ׳׳©׳—׳¨׳¨׳× ׳“׳•׳₪׳׳™׳. ׳¨׳¦׳£ ׳©׳ ׳”׳¦׳׳—׳•׳× = ׳¨׳¦׳£ ׳“׳•׳₪׳׳™׳ = ׳—׳™׳–׳•׳§ ׳”׳׳•׳˜׳™׳‘׳¦׳™׳” ׳׳”׳׳©׳™׳.', icon: 'נ¯' },
+          { title: 'Finger Independence', desc: '׳׳›׳ ׳׳¦׳‘׳¢ ׳™׳™׳¦׳•׳’ ׳ ׳₪׳¨׳“ ׳‘׳§׳•׳¨׳˜׳§׳¡ ׳”׳׳•׳˜׳•׳¨׳™. ׳׳™׳׳•׳ ׳”׳§׳׳“׳” ׳׳’׳“׳™׳ ׳׳× ׳”׳™׳™׳¦׳•׳’ ׳©׳ ׳”׳׳¦׳‘׳¢׳•׳× ׳‘׳׳•׳—.', icon: 'נ§ ' },
+        ].map((item) => (
+          <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+              <span style={{ fontSize: 20 }}>{item.icon}</span>
+              <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+            </div>
+            <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+    </>
   )
 }
 

@@ -1,0 +1,25 @@
+# ==========================================
+#   SUPABASE SETUP — FILL THESE VALUES
+# ==========================================
+#
+# 1. Create a free account at https://supabase.com
+# 2. Create a new project (any name, e.g. "brain-game")
+# 3. Go to Project Settings → API
+# 4. Copy the values below and paste them here
+# 5. Rename this file to:  .env.local
+#    (yes, with a dot at the start)
+# 6. Restart the dev server (npm run dev)
+#
+# ==========================================
+
+VITE_SUPABASE_URL=https://your-project-ref.supabase.co
+VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.your-anon-key-here
+
+# PayPal (optional — for buying points with real money)
+# 1. Go to https://developer.paypal.com → My Apps & Credentials
+# 2. Create an App → copy the Client ID (use Sandbox for testing)
+# 3. Paste below:
+VITE_PAYPAL_CLIENT_ID=YOUR_PAYPAL_CLIENT_ID_HERE
+
+# After filling the real values, save as .env.local (hidden file)
+# Vite will automatically read it on the next dev server start.

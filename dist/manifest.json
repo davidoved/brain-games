@@ -1,0 +1,22 @@
+{
+  "name": "משחקי המוח - האתר הכי טוב על המוח בעולם",
+  "short_name": "משחקי המוח",
+  "description": "45 דפי אנציקלופדיה מוחית, משחקים, כלים ואימון קוגניטיבי — הכל במקום אחד, אפילו offline!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#00d4ff",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["education", "games", "health"],
+  "lang": "he",
+  "dir": "rtl",
+  "scope": "/",
+  "screenshots": [
+    { "src": "/screenshot-1.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide" },
+    { "src": "/screenshot-2.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide" }
+  ]
+}

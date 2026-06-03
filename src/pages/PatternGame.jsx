@@ -1,5 +1,8 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
+﻿import { useState, useCallback, useEffect, useRef } from 'react'
 import { useUser } from '../context/UserContext'
+import { useKeyboardRestart } from '../hooks/useEffects'
+import ShareResult from '../components/ShareResult'
+import BrainTip from '../components/BrainTip'
 
 const GRID = 9
 
@@ -58,6 +61,7 @@ function PatternGame() {
     const t = setTimeout(() => showPattern(newPattern), 600)
     timeoutsRef.current.push(t)
   }, [showPattern])
+  useKeyboardRestart(startGame, phase)
 
   const handleCellClick = useCallback((cellIndex) => {
     if (phase !== 'play' || showing) return
@@ -84,45 +88,58 @@ function PatternGame() {
         setPlayerIndex(i => i + 1)
       }
     } else {
-      addPoints(Math.max(10, score), 'pattern', score)
+      const pts = Math.max(1, Math.floor(score / 5))
+      addPoints(pts, 'pattern', score)
       setPhase('gameover')
+      if (score >= 20) window.dispatchEvent(new CustomEvent('brain-confetti'))
+      window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${pts} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
     }
   }, [phase, showing, pattern, playerIndex, score, level, highScore, showPattern, safeSet])
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ textAlign: 'center', marginBottom: 24 }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>זיכרון תבניות</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>זכור את הרצף והחזר עליו — כל שלב מוסיף נקודה</p>
+    <>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳–׳™׳›׳¨׳•׳ ׳×׳‘׳ ׳™׳•׳×</h2>
+        <p>׳–׳›׳•׳¨ ׳׳× ׳”׳¨׳¦׳£ ׳•׳”׳—׳–׳¨ ׳¢׳׳™׳• ג€” ׳›׳ ׳©׳׳‘ ׳׳•׳¡׳™׳£ ׳ ׳§׳•׳“׳”</p>
       </div>
 
       <div style={{ display: 'flex', gap: 12, marginBottom: 24, flexWrap: 'wrap', justifyContent: 'center' }}>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שלב</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳©׳׳‘</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--primary)' }}>{level}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>ניקוד</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳ ׳™׳§׳•׳“</p>
           <p style={{ fontSize: 22, fontWeight: 700 }}>{score}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שיא</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳©׳™׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--warning)' }}>{highScore}</p>
         </div>
       </div>
 
       {phase === 'idle' && (
-        <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
-          התחל משחק
-        </button>
+        <>
+          <BrainTip />
+          <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
+            ׳”׳×׳—׳ ׳׳©׳—׳§
+          </button>
+        </>
       )}
 
       {phase === 'gameover' && (
         <div style={{ textAlign: 'center', marginBottom: 24 }}>
-          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>נגמר!</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>הגעת לשלב {level} | {score} נקודות</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>שיא: {highScore}</p>
-          <button className="restart-btn" onClick={startGame}>שחק שוב</button>
+          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>׳ ׳’׳׳¨!</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>׳”׳’׳¢׳× ׳׳©׳׳‘ {level} | {score} ׳ ׳§׳•׳“׳•׳×</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>׳©׳™׳: {highScore}</p>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 16 }}>
+            <ShareResult game="׳“׳₪׳•׳¡׳™׳" score={score} />
+            <button className="restart-btn" onClick={startGame}>׳©׳—׳§ ׳©׳•׳‘</button>
+          </div>
+          <div style={{ textAlign: 'center', fontSize: 12, color: 'var(--text-muted)' }}>
+            ׳׳—׳¥ <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Space</kbd> ׳׳• <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Enter</kbd> ׳›׳“׳™ ׳׳©׳—׳§ ׳©׳•׳‘
+          </div>
         </div>
       )}
 
@@ -160,6 +177,34 @@ function PatternGame() {
         </div>
       )}
     </div>
+
+    {/* BRAIN SCIENCE SECTION */}
+    <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+      <div style={{ textAlign: 'center', marginBottom: 24 }}>
+        <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳×׳‘׳ ׳™׳×</div>
+        <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳–׳™׳›׳¨׳•׳ ׳×׳‘׳ ׳™׳•׳× ׳׳׳׳ ׳‘׳׳•׳—</h3>
+        <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳–׳›׳™׳¨׳× ׳¨׳¦׳£ ׳—׳–׳•׳×׳™-׳׳¨׳—׳‘׳™ ׳“׳•׳¨׳©׳× ׳–׳™׳›׳¨׳•׳ ׳¡׳“׳¨׳×׳™, ׳§׳©׳‘, ׳•׳×׳™׳׳•׳ ׳—׳–׳•׳×׳™-׳׳•׳˜׳•׳¨׳™</p>
+      </div>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+        {[
+          { title: 'Serial Order Memory', desc: '׳”׳׳•׳— ׳©׳•׳׳¨ ׳׳ ׳¨׳§ "׳׳”" ׳׳׳ ׳’׳ "׳‘׳׳™׳–׳” ׳¡׳“׳¨". ׳”׳”׳™׳₪׳•׳§׳׳₪׳•׳¡ + PFC ׳¢׳•׳‘׳“׳™׳ ׳‘׳™׳—׳“ ׳›׳“׳™ ׳׳§׳•׳“׳“ ׳¨׳¦׳₪׳™׳ ׳—׳–׳•׳×׳™׳™׳.', icon: 'נ“' },
+          { title: 'Visual Cortex', desc: '׳›׳ ׳×׳ ׳׳•׳₪׳¢׳ ׳‘׳§׳•׳¨׳˜׳§׳¡ ׳”׳¨׳׳™׳™׳×׳™ (V1-V2). ׳”׳׳•׳— ׳׳•׳׳“ ׳׳§׳©׳¨ ׳׳™׳§׳•׳׳™׳ ׳¢׳ ׳¡׳“׳¨ ג€” ׳™׳¦׳™׳¨׳× "׳׳₪׳× ׳–׳׳-׳׳¨׳—׳‘".', icon: 'נ‘ן¸' },
+          { title: 'Chunking', desc: '׳©׳—׳§׳ ׳™׳ ׳׳ ׳•׳¡׳™׳ "׳׳§׳‘׳¦׳™׳" ׳¨׳¦׳₪׳™׳ ג€” 1-2-3 ׳”׳•׳₪׳ ׳"׳׳׳¢׳׳” ׳•׳׳– ׳׳׳˜׳”". Chunking ׳׳›׳₪׳™׳ ׳׳× ׳§׳™׳‘׳•׳׳× ׳”׳–׳™׳›׳¨׳•׳ ׳-7 ׳-20+.', icon: 'נ§©' },
+          { title: 'Motor Sequence', desc: '׳׳—׳™׳¦׳•׳× ׳—׳•׳–׳¨׳•׳× ׳™׳•׳¦׳¨׳•׳× "׳×׳•׳›׳ ׳™׳× ׳׳•׳˜׳•׳¨׳™׳×" ׳‘-basal ganglia. ׳”׳׳•׳— ׳׳•׳׳“ ׳׳‘׳¦׳¢ ׳׳•׳˜׳•׳׳˜׳™׳× ג€” ׳›׳׳• "׳ ׳”׳™׳’׳”" ׳¢׳ ׳׳•׳˜׳•׳׳˜.', icon: 'ג™ן¸' },
+          { title: 'Cognitive Load', desc: '׳›׳›׳ ׳©׳”׳¨׳¦׳£ ׳׳¨׳•׳ ׳™׳•׳×׳¨ ג€” ׳›׳ ׳”-PFC ׳¢׳•׳‘׳“ ׳§׳©׳” ׳™׳•׳×׳¨. ׳׳™׳׳•׳ ׳׳’׳‘׳™׳¨ ׳׳× ׳”׳§׳™׳‘׳•׳׳× ׳©׳ ׳–׳™׳›׳¨׳•׳ ׳”׳¢׳‘׳•׳“׳” ג€” ׳›׳׳• ׳׳©׳§׳•׳׳•׳× ׳׳׳•׳—.', icon: 'נ§ ' },
+          { title: 'Dopamine Reward', desc: '׳›׳ ׳×׳©׳•׳‘׳” ׳ ׳›׳•׳ ׳” ׳׳©׳—׳¨׳¨׳× ׳“׳•׳₪׳׳™׳. ׳¨׳¦׳£ ׳©׳ ׳”׳¦׳׳—׳•׳× = ׳¨׳¦׳£ ׳“׳•׳₪׳׳™׳ = ׳—׳™׳–׳•׳§ ׳”׳׳•׳˜׳™׳‘׳¦׳™׳” ׳׳”׳׳©׳™׳.', icon: 'נ¯' },
+        ].map((item) => (
+          <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+              <span style={{ fontSize: 20 }}>{item.icon}</span>
+              <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+            </div>
+            <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+    </>
   )
 }
 

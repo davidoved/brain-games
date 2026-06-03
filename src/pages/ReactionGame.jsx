@@ -1,5 +1,7 @@
-import { useState, useRef, useCallback, useEffect } from 'react'
+﻿import { useState, useRef, useCallback, useEffect } from 'react'
 import { useUser } from '../context/UserContext'
+import ShareResult from '../components/ShareResult'
+import BrainTip from '../components/BrainTip'
 
 const PHASE = {
   READY: 'ready',
@@ -49,7 +51,7 @@ function ReactionGame() {
     } else if (phase === PHASE.RESULT || phase === PHASE.TOO_EARLY) {
       if (round >= 4) {
         const avg = history.length > 0 ? history.reduce((a, b) => a + b, 0) / history.length : 0
-        addPoints(Math.max(10, Math.floor(2000 / Math.max(avg, 1))), 'reaction', Math.round(avg))
+        addPoints(Math.max(1, Math.floor(50 / Math.max(avg, 1))), 'reaction', Math.round(avg))
         setPhase(PHASE.READY)
         setRound(0)
       } else {
@@ -77,67 +79,65 @@ function ReactionGame() {
 
   const getMessage = () => {
     switch (phase) {
-      case PHASE.READY: return 'לחץ כדי להתחיל'
-      case PHASE.WAITING: return 'חכה לירוק...'
-      case PHASE.GO: return 'לחץ עכשיו!'
+      case PHASE.READY: return '׳׳—׳¥ ׳›׳“׳™ ׳׳”׳×׳—׳™׳'
+      case PHASE.WAITING: return '׳—׳›׳” ׳׳™׳¨׳•׳§...'
+      case PHASE.GO: return '׳׳—׳¥ ׳¢׳›׳©׳™׳•!'
       case PHASE.RESULT: return `${time}ms`
-      case PHASE.TOO_EARLY: return 'מוקדם מדי!'
+      case PHASE.TOO_EARLY: return '׳׳•׳§׳“׳ ׳׳“׳™!'
     }
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ marginBottom: 32, textAlign: 'center' }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>מהירות תגובה</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>סבב {Math.min(round + 1, 5)} מתוך 5</p>
+    <>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳׳”׳™׳¨׳•׳× ׳×׳’׳•׳‘׳”</h2>
+        <p>׳¡׳‘׳‘ {Math.min(round + 1, 5)} ׳׳×׳•׳ 5</p>
       </div>
+
+      {phase === PHASE.READY && <BrainTip />}
 
       <button
         onClick={handleClick}
+        className="game-ui-reaction-zone"
         style={{
-          width: 'min(400px, 90vw)',
-          height: 'min(400px, 90vw)',
-          borderRadius: 24,
           background: getBg(),
           border: `2px solid ${phase === PHASE.GO ? 'rgba(0,200,83,0.5)' : 'var(--border)'}`,
           boxShadow: phase === PHASE.GO ? '0 0 60px rgba(0,200,83,0.3)' : 'var(--shadow-lg)',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          justifyContent: 'center',
-          cursor: 'pointer',
-          transition: 'all 0.15s',
           transform: phase === PHASE.GO ? 'scale(1.02)' : 'scale(1)',
-          color: 'white',
-          fontFamily: 'inherit',
-          outline: 'none',
         }}
       >
-        <span style={{ fontSize: 52, fontWeight: 800, marginBottom: 12 }}>{getMessage()}</span>
+        <span className="reaction-text">{getMessage()}</span>
         {phase === PHASE.RESULT && (
           <span style={{ fontSize: 16, opacity: 0.8 }}>
-            {time < 200 ? 'מדהים!' : time < 300 ? 'מהיר!' : time < 400 ? 'טוב' : 'תרגל עוד'}
+            {time < 200 ? '׳׳“׳”׳™׳!' : time < 300 ? '׳׳”׳™׳¨!' : time < 400 ? '׳˜׳•׳‘' : '׳×׳¨׳’׳ ׳¢׳•׳“'}
           </span>
         )}
         {phase === PHASE.TOO_EARLY && (
-          <span style={{ fontSize: 16, opacity: 0.8 }}>לחץ שוב כדי לנסות</span>
+          <span style={{ fontSize: 16, opacity: 0.8 }}>׳׳—׳¥ ׳©׳•׳‘ ׳›׳“׳™ ׳׳ ׳¡׳•׳×</span>
         )}
       </button>
 
       {history.length > 0 && (
-        <div style={{ marginTop: 40, display: 'flex', gap: 24, flexWrap: 'wrap', justifyContent: 'center' }}>
-          <div style={{ textAlign: 'center', background: 'var(--surface)', padding: '20px 32px', borderRadius: 16, border: '1px solid var(--border)' }}>
-            <p style={{ fontSize: 12, color: 'var(--text-secondary)', marginBottom: 4 }}>ממוצע</p>
-            <p style={{ fontSize: 28, fontWeight: 800, color: 'var(--primary)' }}>{avg}ms</p>
+        <div className="game-ui-stats" style={{ marginTop: 40 }}>
+          <div className="game-ui-stat">
+            <div className="label">׳׳׳•׳¦׳¢</div>
+            <div className="value primary">{avg}ms</div>
           </div>
-          <div style={{ textAlign: 'center', background: 'var(--surface)', padding: '20px 32px', borderRadius: 16, border: '1px solid var(--border)' }}>
-            <p style={{ fontSize: 12, color: 'var(--text-secondary)', marginBottom: 4 }}>שיא</p>
-            <p style={{ fontSize: 28, fontWeight: 800, color: 'var(--success)' }}>{best}ms</p>
+          <div className="game-ui-stat">
+            <div className="label">׳©׳™׳</div>
+            <div className="value success">{best}ms</div>
           </div>
-          <div style={{ textAlign: 'center', background: 'var(--surface)', padding: '20px 32px', borderRadius: 16, border: '1px solid var(--border)' }}>
-            <p style={{ fontSize: 12, color: 'var(--text-secondary)', marginBottom: 4 }}>נסיונות</p>
-            <p style={{ fontSize: 28, fontWeight: 800, color: 'var(--accent)' }}>{history.length}</p>
+          <div className="game-ui-stat">
+            <div className="label">׳ ׳¡׳™׳•׳ ׳•׳×</div>
+            <div className="value accent">{history.length}</div>
           </div>
+        </div>
+      )}
+
+      {phase === PHASE.RESULT && (
+        <div style={{ marginTop: 24, textAlign: 'center' }}>
+          <ShareResult game="׳׳”׳™׳¨׳•׳× ׳×׳’׳•׳‘׳”" score={time} accuracy={time < 300 ? 95 : time < 400 ? 80 : 60} />
         </div>
       )}
 
@@ -162,6 +162,34 @@ function ReactionGame() {
         </div>
       )}
     </div>
+
+    {/* BRAIN SCIENCE SECTION */}
+    <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+      <div style={{ textAlign: 'center', marginBottom: 24 }}>
+        <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳׳”׳™׳¨׳•׳×</div>
+        <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳׳”׳™׳¨׳•׳× ׳×׳’׳•׳‘׳” ׳׳׳׳ ׳× ׳‘׳׳•׳—</h3>
+        <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳–׳׳ ׳×׳’׳•׳‘׳” ׳׳”׳™׳¨ ׳“׳•׳¨׳© ׳×׳§׳©׳•׳¨׳× ׳—׳©׳׳׳™׳× ׳׳”׳™׳¨׳” ׳‘׳™׳ ׳”׳¢׳™׳ ׳׳׳•׳— ׳׳™׳“ ג€” ׳׳¡׳׳•׳ ׳©׳ ׳—׳¦׳™ ׳©׳ ׳™׳”</p>
+      </div>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+        {[
+          { title: 'Visual Pathway', desc: '׳”׳׳•׳× ׳¢׳•׳‘׳¨ ׳׳¨׳©׳×׳™׳× ג†’ ׳×׳׳׳•׳¡ ג†’ ׳§׳׳™׳₪׳× ׳¨׳׳™׳™׳” ׳¨׳׳©׳•׳ ׳™׳× (V1) ג†’ ׳§׳•׳¨׳˜׳§׳¡ ׳׳•׳˜׳•׳¨׳™ ג†’ ׳©׳¨׳™׳¨. ׳”׳׳¡׳׳•׳ ׳›׳•׳׳• ~150-200ms.', icon: 'ג¡' },
+          { title: 'Myelination', desc: '׳¡׳™׳‘׳™ ׳”׳¢׳¦׳‘ ׳׳¢׳•׳˜׳₪׳™׳ ׳‘׳׳™׳׳׳™׳ ג€” ׳©׳›׳‘׳× ׳©׳•׳׳ ׳©׳׳׳™׳¦׳” ׳׳× ׳”׳׳•׳× ׳₪׳™ 100. ׳׳™׳׳•׳ ׳׳’׳‘׳™׳¨ ׳׳™׳׳׳™׳ ׳¦׳™׳” ׳•׳׳§׳¦׳¨ ׳–׳׳ ׳×׳’׳•׳‘׳”.', icon: 'נ§¬' },
+          { title: 'Reflex vs Reaction', desc: '׳¨׳₪׳׳§׳¡ (׳“׳•׳¨׳¡׳ ׳¨oot) = 50ms ג€” ׳׳ ׳¢׳•׳‘׳¨ ׳‘׳׳•׳—. ׳×׳’׳•׳‘׳” ׳׳•׳“׳¢׳× = 200ms ג€” ׳¢׳•׳‘׳¨׳× ׳‘׳§׳•׳¨׳˜׳§׳¡. ׳”׳׳©׳—׳§ ׳׳׳׳ ׳׳× ׳”׳×׳’׳•׳‘׳” ׳”׳׳•׳“׳¢׳×.', icon: 'נ§ ' },
+          { title: 'Attention Networks', desc: '׳¨׳©׳×׳•׳× ׳”׳§׳©׳‘ (frontoparietal) ׳§׳•׳‘׳¢׳•׳× ׳›׳׳” ׳׳”׳¨ ׳׳ ׳• ׳׳–׳”׳™׳ ׳’׳™׳¨׳•׳™. ׳¨׳©׳× alert = ׳׳•׳›׳ ׳•׳×; orienting = ׳›׳™׳•׳•׳ ׳•׳; executive = ׳‘׳§׳¨׳”.', icon: 'נ¯' },
+          { title: 'Dopamine & Speed', desc: '׳“׳•׳₪׳׳™׳ ׳׳¢׳•׳¨׳¨ ׳׳× ׳”׳§׳•׳¨׳˜׳§׳¡ ׳”׳׳•׳˜׳•׳¨׳™ ׳•׳׳׳™׳¥ ׳×׳’׳•׳‘׳•׳×. ׳׳ ׳©׳™׳ ׳¢׳ ׳¨׳׳•׳× ׳“׳•׳₪׳׳™׳ ׳’׳‘׳•׳”׳•׳× ׳׳’׳™׳‘׳™׳ ׳׳”׳¨ ׳™׳•׳×׳¨ ג€” ׳׳‘׳ ׳’׳ ׳¢׳©׳•׳™׳™׳ ׳׳˜׳¢׳•׳×.', icon: 'נ’¨' },
+          { title: 'Training Effect', desc: '׳׳™׳׳•׳ ׳§׳‘׳•׳¢ ׳©׳ 2 ׳©׳‘׳•׳¢׳•׳× ׳׳§׳¦׳¨ ׳–׳׳ ׳×׳’׳•׳‘׳” ׳‘-10-15%. ׳”׳׳•׳— "׳׳׳׳“" ׳׳× ׳”׳׳¡׳׳•׳׳™׳ ׳׳”׳™׳•׳× ׳׳”׳™׳¨׳™׳ ׳™׳•׳×׳¨ ג€” ׳›׳׳• ׳›׳‘׳™׳© ׳׳”׳™׳¨.', icon: 'נן¸' },
+        ].map((item) => (
+          <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+              <span style={{ fontSize: 20 }}>{item.icon}</span>
+              <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+            </div>
+            <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+    </>
   )
 }
 

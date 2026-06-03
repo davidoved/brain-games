@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0a0a1a"/>
+  <circle cx="512" cy="350" r="180" fill="none" stroke="#00d4ff" stroke-width="15" opacity="0.3"/>
+  <circle cx="512" cy="350" r="120" fill="url(#g)" opacity="0.12"/>
+  <defs>
+    <linearGradient id="g" x1="332" y1="170" x2="692" y2="530">
+      <stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <text x="512" y="550" text-anchor="middle" font-size="280" font-weight="bold" fill="url(#g)">דע</text>
+  <text x="512" y="650" text-anchor="middle" font-size="48" fill="rgba(255,255,255,0.5)">אקדמיית אימון קוגניטיבי</text>
+</svg>

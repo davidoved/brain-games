@@ -1,8 +1,14 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
+﻿import { useState, useCallback, useEffect, useRef } from 'react'
 import { useUser } from '../context/UserContext'
+import { useKeyboardRestart } from '../hooks/useEffects'
+import ShareResult from '../components/ShareResult'
+import BrainRegionBadge from '../components/BrainRegionBadge'
+import BrainTip from '../components/BrainTip'
+import SynapseSpark from '../components/SynapseSpark'
+import BrainPathwayUnlock from '../components/BrainPathwayUnlock'
 
 function generateProblem(level) {
-  const ops = ['+', '-', '×', '÷']
+  const ops = ['+', '-', 'ֳ—', 'ֳ·']
   const opCount = level >= 5 ? 4 : level >= 3 ? 3 : 2
   const op = ops[Math.floor(Math.random() * opCount)]
   let a, b
@@ -13,7 +19,7 @@ function generateProblem(level) {
   } else if (op === '-') {
     a = Math.floor(Math.random() * (15 + level * 5)) + 5
     b = Math.floor(Math.random() * a) + 1
-  } else if (op === '×') {
+  } else if (op === 'ֳ—') {
     a = Math.floor(Math.random() * (5 + level)) + 2
     b = Math.floor(Math.random() * (5 + level)) + 2
   } else {
@@ -25,7 +31,7 @@ function generateProblem(level) {
   let answer
   if (op === '+') answer = a + b
   else if (op === '-') answer = a - b
-  else if (op === '×') answer = a * b
+  else if (op === 'ֳ—') answer = a * b
   else answer = a / b
 
   return { text: `${a} ${op} ${b} = ?`, answer, a, b, op }
@@ -44,6 +50,7 @@ function QuickMathGame() {
   const [streak, setStreak] = useState(0)
   const [highScore, setHighScore] = useState(() => Number.parseInt(localStorage.getItem('mathHighScore')) || 0)
   const [feedback, setFeedback] = useState(null)
+  const [celebration, setCelebration] = useState(null)
   const timerRef = useRef(null)
   const inputRef = useRef(null)
   const timeoutsRef = useRef([])
@@ -76,17 +83,18 @@ function QuickMathGame() {
     nextProblem(1)
 
     timerRef.current = setInterval(() => {
+      if (document.hidden) return
       setTimeLeft(t => {
         if (t <= 1) {
           clearInterval(timerRef.current)
           setPhase('over')
-          addPoints(Math.max(10, score), 'math', score)
           return 0
         }
         return t - 1
       })
     }, 1000)
-  }, [nextProblem, addPoints, score])
+  }, [nextProblem])
+  useKeyboardRestart(startGame, phase)
 
   const submitAnswer = useCallback(() => {
     if (!problem || phase !== 'playing') return
@@ -132,66 +140,130 @@ function QuickMathGame() {
     return () => window.removeEventListener('keydown', handleKey)
   }, [submitAnswer])
 
+  useEffect(() => {
+    if (phase === 'over' && !celebration) {
+      const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0
+      addPoints(Math.max(1, Math.floor(score / 5)), 'math', score, accuracy).then(cd => setCelebration(cd))
+      if (score >= 50) window.dispatchEvent(new CustomEvent('brain-confetti'))
+      window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${Math.max(1, Math.floor(score / 5))} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
+    }
+  }, [phase, celebration, score, correct, wrong, addPoints])
+
   const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ textAlign: 'center', marginBottom: 32 }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>חישוב מהיר</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>פתור כמה שיותר תרגילים ב-30 שניות</p>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳—׳™׳©׳•׳‘ ׳׳”׳™׳¨</h2>
+        <p>׳₪׳×׳•׳¨ ׳›׳׳” ׳©׳™׳•׳×׳¨ ׳×׳¨׳’׳™׳׳™׳ ׳‘-30 ׳©׳ ׳™׳•׳×</p>
       </div>
 
-      <div style={{ display: 'flex', gap: 12, marginBottom: 32, flexWrap: 'wrap', justifyContent: 'center' }}>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>נקודות</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--primary)' }}>{score}</p>
+      <div className="game-ui-stats">
+        <div className="game-ui-stat">
+          <div className="label">׳ ׳§׳•׳“׳•׳×</div>
+          <div className="value primary">{score}</div>
         </div>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>זמן</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: timeLeft <= 5 ? '#ff8a80' : 'var(--text)' }}>{timeLeft}s</p>
+        <div className="game-ui-stat">
+          <div className="label">׳–׳׳</div>
+          <div className={timeLeft <= 5 ? 'value danger' : 'value'}>{timeLeft}s</div>
         </div>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שלב</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--accent)' }}>{level}</p>
+        <div className="game-ui-stat">
+          <div className="label">׳©׳׳‘</div>
+          <div className="value accent">{level}</div>
         </div>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>רצף</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: streak >= 3 ? 'var(--success)' : 'var(--text)' }}>{streak}🔥</p>
+        <div className="game-ui-stat">
+          <div className="label">׳¨׳¦׳£</div>
+          <div className={streak >= 3 ? 'value success' : 'value'}>{streak}נ”¥</div>
         </div>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שיא</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--warning)' }}>{highScore}</p>
+        <div className="game-ui-stat">
+          <div className="label">׳©׳™׳</div>
+          <div className="value warning">{highScore}</div>
         </div>
       </div>
 
       {phase === 'idle' && (
+        <>
+        <BrainTip />
         <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
-          התחל משחק
+          ׳”׳×׳—׳ ׳׳©׳—׳§
         </button>
+        </>
       )}
 
       {phase === 'over' && (
-        <div style={{ textAlign: 'center' }}>
-          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>{score} נקודות</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>דיוק: {accuracy}% | נכונות: {correct} | טעויות: {wrong}</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>שיא: {highScore}</p>
-          <button className="restart-btn" onClick={startGame}>שחק שוב</button>
+        <div className="game-ui-result" style={{ width: '100%', position: 'relative' }}>
+          <SynapseSpark active={phase === 'over'} />
+          <div className="big-score">{score}<span> ׳ ׳§׳•׳“׳•׳×</span></div>
+          <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 16 }}>
+            <BrainRegionBadge gameId="math" />
+          </div>
+
+          <BrainPathwayUnlock gameId="math" score={score} show={phase === 'over'} />
+
+          {celebration && (
+            <div style={{display:'flex',gap:10,flexWrap:'wrap',justifyContent:'center',marginBottom:20}}>
+              <div style={{background:'linear-gradient(135deg,rgba(99,102,241,0.15),rgba(168,85,247,0.15))',border:'1px solid rgba(99,102,241,0.3)',borderRadius:14,padding:'8px 16px',fontSize:14,fontWeight:700,color:'var(--primary)'}}>
+                +{celebration.xpGained} XP
+              </div>
+              <div style={{background:'linear-gradient(135deg,rgba(255,107,53,0.15),rgba(255,152,0,0.15))',border:'1px solid rgba(255,152,0,0.3)',borderRadius:14,padding:'8px 16px',fontSize:14,fontWeight:700,color:'#ffc107'}}>
+                {celebration.streak >= 2 ? `${celebration.streak} ׳™׳׳™׳ ׳‘׳¨׳¦׳£ נ”¥` : '׳™׳•׳ 1 נ”¥'}
+              </div>
+              {celebration.leveledUp && (
+                <div style={{background:'linear-gradient(135deg,rgba(57,255,20,0.15),rgba(34,211,238,0.15))',border:'1px solid rgba(57,255,20,0.4)',borderRadius:14,padding:'8px 16px',fontSize:14,fontWeight:800,color:'var(--success)',animation:'highScorePop 0.6s ease'}}>
+                  נ†™ ׳¨׳׳” ׳—׳“׳©׳”! {celebration.newLevel}
+                </div>
+              )}
+            </div>
+          )}
+
+          {celebration?.achievementsEarned?.length > 0 && (
+            <div style={{marginBottom:20,animation:'fadeInUp 0.5s ease'}}>
+              <div style={{fontSize:13,color:'var(--text-secondary)',marginBottom:8,fontWeight:600}}>׳”׳™׳©׳’׳™׳ ׳—׳“׳©׳™׳:</div>
+              <div style={{display:'flex',gap:8,flexWrap:'wrap',justifyContent:'center'}}>
+                {celebration.achievementsEarned.map(a=>(
+                  <div key={a.id} style={{background:'linear-gradient(135deg,rgba(255,204,0,0.12),rgba(255,152,0,0.12))',border:'1px solid rgba(255,204,0,0.35)',borderRadius:14,padding:'10px 16px',display:'flex',alignItems:'center',gap:8,fontSize:14,fontWeight:700,color:'#ffc107'}}>
+                    <span style={{fontSize:20}}>{a.icon}</span>
+                    <span>{a.title}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="game-ui-result-stats">
+            <div className="game-ui-result-card">
+              <div className="label">׳“׳™׳•׳§</div>
+              <div className="value">{accuracy}%</div>
+            </div>
+            <div className="game-ui-result-card">
+              <div className="label">׳ ׳›׳•׳ ׳•׳×</div>
+              <div className="value">{correct}</div>
+            </div>
+            <div className="game-ui-result-card">
+              <div className="label">׳˜׳¢׳•׳™׳•׳×</div>
+              <div className="value">{wrong}</div>
+            </div>
+            <div className="game-ui-result-card">
+              <div className="label">׳©׳™׳</div>
+              <div className="value">{highScore}</div>
+            </div>
+          </div>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginTop: 20 }}>
+            <ShareResult game="׳—׳™׳©׳•׳‘ ׳׳”׳™׳¨" score={score} accuracy={accuracy} level={celebration?.newLevel || level} />
+            <button className="restart-btn" onClick={startGame}>׳©׳—׳§ ׳©׳•׳‘</button>
+          </div>
+          <div style={{ textAlign: 'center', marginTop: 12, fontSize: 12, color: 'var(--text-muted)' }}>
+            ׳׳—׳¥ <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Space</kbd> ׳׳• <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Enter</kbd> ׳›׳“׳™ ׳׳©׳—׳§ ׳©׳•׳‘
+          </div>
         </div>
       )}
 
       {phase === 'playing' && problem && (
-        <div style={{ textAlign: 'center' }}>
+        <div style={{ textAlign: 'center', width: '100%' }}>
           <div
             dir="ltr"
-            style={{
-              direction: 'ltr',
-              fontSize: 48,
-              fontWeight: 700,
-              marginBottom: 24,
-              color: feedback === 'correct' ? '#69f0ae' : feedback === 'wrong' ? '#ff8a80' : 'var(--text)',
-              transition: 'color 0.2s',
-              minHeight: 60,
-            }}
+            className={`game-ui-problem ${feedback === 'correct' ? 'correct' : feedback === 'wrong' ? 'wrong' : ''}`}
+            style={{ direction: 'ltr' }}
           >
             {problem.text}
           </div>
@@ -202,23 +274,9 @@ function QuickMathGame() {
             type="number"
             value={input}
             onChange={e => setInput(e.target.value)}
-            placeholder="תשובה..."
-            style={{
-              direction: 'ltr',
-              fontSize: 28,
-              padding: '16px 24px',
-              borderRadius: 16,
-              border: `2px solid ${feedback === 'correct' ? 'rgba(0,200,83,0.5)' : feedback === 'wrong' ? 'rgba(244,67,54,0.5)' : 'var(--border)'}`,
-              background: 'var(--surface)',
-              color: 'var(--text)',
-              fontFamily: 'inherit',
-              fontWeight: 600,
-              width: 'min(280px, 80vw)',
-              textAlign: 'center',
-              outline: 'none',
-              boxShadow: feedback === 'correct' ? '0 0 30px rgba(0,200,83,0.2)' : feedback === 'wrong' ? '0 0 30px rgba(244,67,54,0.2)' : 'none',
-              transition: 'all 0.2s',
-            }}
+            placeholder="׳×׳©׳•׳‘׳”..."
+            className={`game-ui-input ${feedback === 'correct' ? 'correct' : feedback === 'wrong' ? 'wrong' : ''}`}
+            style={{ direction: 'ltr' }}
           />
 
           <div style={{ marginTop: 16 }}>
@@ -227,11 +285,41 @@ function QuickMathGame() {
               onClick={submitAnswer}
               style={{ fontSize: 16, padding: '12px 32px' }}
             >
-              שלח (Enter)
+              ׳©׳׳— (Enter)
             </button>
           </div>
         </div>
       )}
+
+      {/* BRAIN SCIENCE SECTION */}
+      <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+        <div style={{ textAlign: 'center', marginBottom: 24 }}>
+          <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳׳×׳׳˜׳™׳§׳”</div>
+          <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳—׳™׳©׳•׳‘ ׳׳”׳™׳¨ ׳׳׳׳ ׳‘׳׳•׳—</h3>
+          <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳׳×׳׳˜׳™׳§׳” ׳”׳™׳ ׳׳ "׳׳¡׳₪׳¨׳™׳" ג€” ׳”׳™׳ ׳©׳₪׳” ׳©׳₪׳•׳×׳—׳” ׳¢׳ ׳™׳“׳™ ׳”׳׳•׳—, ׳•׳”׳׳•׳— ׳™׳›׳•׳ ׳׳”׳©׳×׳₪׳¨ ׳‘׳”</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+          {[
+            { title: 'Intraparietal Sulcus', desc: 'IPS ג€” ׳”׳§׳׳˜ ׳”׳₪׳¨׳™׳׳˜׳׳™ ׳”׳₪׳ ׳™׳׳™ ג€” ׳”׳•׳ "׳׳—׳©׳‘׳•׳ ׳”׳׳•׳—". ׳₪׳¢׳™׳ ׳‘׳›׳ ׳₪׳¢׳•׳׳” ׳—׳©׳‘׳•׳ ׳™׳×: ׳—׳™׳‘׳•׳¨, ׳—׳™׳¡׳•׳¨, ׳”׳©׳•׳•׳׳”.', icon: 'נ§®' },
+            { title: 'Approximate Number', desc: '׳”׳׳•׳— ׳׳¦׳•׳™׳“ ׳‘"׳—׳•׳© ׳׳¡׳₪׳¨׳™" (ANS) ׳׳׳™׳“׳”. ׳×׳™׳ ׳•׳§׳•׳× ׳‘׳ ׳™ 6 ׳—׳•׳“׳©׳™׳ ׳™׳›׳•׳׳™׳ ׳׳”׳‘׳—׳™׳ ׳‘׳™׳ 8 ׳-16 ׳ ׳§׳•׳“׳•׳×. ׳–׳” ׳׳‘׳•׳׳•׳¦׳™׳•׳ ׳™.', icon: 'נ‘¶' },
+            { title: 'Symbolic Math', desc: '׳׳¡׳₪׳¨׳™׳ ׳›׳×׳•׳‘׳™׳ ("3", "7") ׳”׳ ׳¡׳׳׳™׳ ׳©׳”׳׳•׳— ׳׳•׳׳“ ׳׳§׳©׳¨ ׳׳›׳׳•׳™׳•׳×. ׳׳™׳׳•׳“ ׳¡׳׳׳™ = ׳₪׳™׳×׳•׳— ׳§׳•׳¨׳˜׳§׳¡ ׳₪׳¨׳”-׳₪׳¨׳•׳ ׳˜׳׳™.', icon: 'נ”¢' },
+            { title: 'Working Memory Load', desc: '׳—׳™׳©׳•׳‘ ׳‘׳¨׳׳© ׳“׳•׳¨׳© ׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳” ג€” "׳׳©׳׳•׳¨" ׳׳¡׳₪׳¨׳™׳ ׳×׳•׳ ׳›׳“׳™ ׳—׳™׳©׳•׳‘. ׳׳™׳׳•׳ ׳׳©׳₪׳¨ ׳׳× ׳”׳§׳™׳‘׳•׳׳×.', icon: 'נ’¾' },
+            { title: 'Fluency and Speed', desc: '׳׳”׳™׳¨׳•׳× ׳—׳™׳©׳•׳‘ = fluency. ׳›׳©׳—׳™׳©׳•׳‘ ׳”׳•׳₪׳ "׳׳•׳˜׳•׳׳˜׳™" ג€” ׳”׳׳•׳— ׳׳©׳—׳¨׳¨ ׳׳©׳׳‘׳™׳ ׳׳‘׳¢׳™׳•׳× ׳׳•׳¨׳›׳‘׳•׳× ׳™׳•׳×׳¨.', icon: 'ג¡' },
+            { title: 'Math Anxiety', desc: '׳—׳¨׳“׳” ׳׳׳×׳׳˜׳™׳§׳” ׳׳₪׳¢׳™׳׳” ׳׳× ׳”׳׳׳™׳’׳“׳׳” ׳•׳׳₪׳¨׳™׳¢׳” ׳-PFC. "׳׳ ׳™ ׳׳ ׳˜׳•׳‘ ׳‘׳׳×׳׳˜׳™׳§׳”" = prophecy self-fulfilling. ׳׳™׳׳•׳ ׳¢׳•׳–׳¨.', icon: 'נ˜°' },
+            { title: 'Dopamine and Math', desc: '׳₪׳×׳¨׳•׳ ׳ ׳›׳•׳ ׳׳©׳—׳¨׳¨ ׳“׳•׳₪׳׳™׳. ׳”׳׳•׳— "׳׳×׳’׳׳" ׳¢׳ ׳”׳¦׳׳—׳” ׳—׳©׳‘׳•׳ ׳™׳× ג€” ׳’׳ ׳׳ ׳”׳™׳ "׳§׳˜׳ ׳”". ׳–׳” ׳׳—׳–׳§ ׳׳× ׳”׳¨׳¦׳•׳ ׳׳₪׳×׳•׳¨.', icon: 'נ¯' },
+            { title: 'Neuroplasticity in Math', desc: '׳™׳׳“׳™׳ ׳©׳׳×׳׳׳ ׳™׳ ׳‘׳—׳©׳‘׳•׳ ׳׳¨׳׳™׳ ׳¢׳•׳‘׳™ ׳§׳•׳¨׳˜׳§׳¡ ׳₪׳¨׳™׳׳˜׳׳™ ׳’׳“׳•׳ ׳™׳•׳×׳¨. ׳”׳׳•׳— ׳₪׳™׳–׳™׳× ׳׳©׳×׳ ׳” ׳׳”׳׳×׳׳˜׳™׳§׳”.', icon: 'נ§¬' },
+            { title: 'Mental Calculation', desc: '׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™ ׳׳₪׳¢׳™׳ ׳׳× ׳׳•׳×׳ ׳׳–׳•׳¨׳™׳ ׳›׳׳• ׳—׳™׳©׳•׳‘ ׳‘׳›׳×׳‘ ג€” ׳׳‘׳ ׳¢׳ ׳™׳•׳×׳¨ ׳¢׳•׳׳¡ ׳¢׳ ׳–׳™׳›׳¨׳•׳ ׳”׳¢׳‘׳•׳“׳”. ׳׳™׳׳•׳ ׳›׳₪׳•׳.', icon: 'נ§ ' },
+          ].map((item) => (
+            <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+                <span style={{ fontSize: 20 }}>{item.icon}</span>
+                <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+              </div>
+              <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   )
 }

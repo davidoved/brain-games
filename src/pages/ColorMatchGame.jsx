@@ -1,12 +1,15 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
+﻿import { useState, useCallback, useEffect, useRef } from 'react'
 import { useUser } from '../context/UserContext'
+import { useKeyboardRestart } from '../hooks/useEffects'
+import ShareResult from '../components/ShareResult'
+import BrainTip from '../components/BrainTip'
 
-const WORDS = ['אדום', 'כחול', 'ירוק', 'צהוב']
+const WORDS = ['׳׳“׳•׳', '׳›׳—׳•׳', '׳™׳¨׳•׳§', '׳¦׳”׳•׳‘']
 const COLORS = [
-  { name: 'אדום', hex: '#ef4444' },
-  { name: 'כחול', hex: '#3b82f6' },
-  { name: 'ירוק', hex: '#22c55e' },
-  { name: 'צהוב', hex: '#eab308' },
+  { name: '׳׳“׳•׳', hex: '#ef4444' },
+  { name: '׳›׳—׳•׳', hex: '#3b82f6' },
+  { name: '׳™׳¨׳•׳§', hex: '#22c55e' },
+  { name: '׳¦׳”׳•׳‘', hex: '#eab308' },
 ]
 
 function generateTrial() {
@@ -46,17 +49,22 @@ function ColorMatchGame() {
     nextTrial()
 
     timerRef.current = setInterval(() => {
+      if (document.hidden) return
       setTimeLeft(t => {
         if (t <= 1) {
           clearInterval(timerRef.current)
-          addPoints(Math.max(10, score), 'colorMatch', score)
+          const pts = Math.max(1, Math.floor(score / 5))
+          addPoints(pts, 'colorMatch', score)
           setPhase('over')
+          if (score >= 30) window.dispatchEvent(new CustomEvent('brain-confetti'))
+          window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${pts} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
           return 0
         }
         return t - 1
       })
     }, 1000)
   }, [nextTrial, addPoints, score])
+  useKeyboardRestart(startGame, phase)
 
   const handleAnswer = useCallback((match) => {
     if (phase !== 'playing' || !trial) return
@@ -78,8 +86,11 @@ function ColorMatchGame() {
 
     if (newRound >= TOTAL_ROUNDS) {
       clearInterval(timerRef.current)
-      addPoints(Math.max(10, isCorrect ? score + 15 : score), 'colorMatch', isCorrect ? score + 15 : score)
+      const finalScore = Math.max(10, isCorrect ? score + 15 : score)
+      addPoints(finalScore, 'colorMatch', isCorrect ? score + 15 : score)
       setPhase('over')
+      if (finalScore >= 30) window.dispatchEvent(new CustomEvent('brain-confetti'))
+      window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${finalScore} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
     } else {
       const t = setTimeout(() => nextTrial(), isCorrect ? 300 : 500)
       timeoutsRef.current.push(t)
@@ -89,39 +100,48 @@ function ColorMatchGame() {
   const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ textAlign: 'center', marginBottom: 24 }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>התאמת צבעים</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>האם המילה מתאימה לצבע שלה? כן או לא?</p>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳”׳×׳׳׳× ׳¦׳‘׳¢׳™׳</h2>
+        <p>׳”׳׳ ׳”׳׳™׳׳” ׳׳×׳׳™׳׳” ׳׳¦׳‘׳¢ ׳©׳׳”? ׳›׳ ׳׳• ׳׳?</p>
       </div>
 
       <div style={{ display: 'flex', gap: 12, marginBottom: 24, flexWrap: 'wrap', justifyContent: 'center' }}>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>נקודות</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳ ׳§׳•׳“׳•׳×</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--primary)' }}>{score}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>זמן</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳–׳׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: timeLeft <= 5 ? '#ff8a80' : 'var(--text)' }}>{timeLeft}s</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שיא</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳©׳™׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--warning)' }}>{highScore}</p>
         </div>
       </div>
 
       {phase === 'idle' && (
-        <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
-          התחל משחק
-        </button>
+        <>
+          <BrainTip />
+          <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
+            ׳”׳×׳—׳ ׳׳©׳—׳§
+          </button>
+        </>
       )}
 
       {phase === 'over' && (
         <div style={{ textAlign: 'center' }}>
-          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>{score} נקודות</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>דיוק: {accuracy}% | נכונות: {correct} | טעויות: {wrong}</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>שיא: {highScore}</p>
-          <button className="restart-btn" onClick={startGame}>שחק שוב</button>
+          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>{score} ׳ ׳§׳•׳“׳•׳×</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>׳“׳™׳•׳§: {accuracy}% | ׳ ׳›׳•׳ ׳•׳×: {correct} | ׳˜׳¢׳•׳™׳•׳×: {wrong}</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>׳©׳™׳: {highScore}</p>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 16 }}>
+            <ShareResult game="׳”׳×׳׳׳× ׳¦׳‘׳¢׳™׳" score={score} accuracy={accuracy} />
+            <button className="restart-btn" onClick={startGame}>׳©׳—׳§ ׳©׳•׳‘</button>
+          </div>
+          <div style={{ textAlign: 'center', fontSize: 12, color: 'var(--text-muted)' }}>
+            ׳׳—׳¥ <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Space</kbd> ׳׳• <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Enter</kbd> ׳›׳“׳™ ׳׳©׳—׳§ ׳©׳•׳‘
+          </div>
         </div>
       )}
 
@@ -145,18 +165,50 @@ function ColorMatchGame() {
               onClick={() => handleAnswer(true)}
               style={{ fontSize: 18, padding: '14px 36px', background: 'linear-gradient(135deg, #00C853, #69F0AE)' }}
             >
-              כן ✓
+              ׳›׳ ג“
             </button>
             <button
               className="restart-btn"
               onClick={() => handleAnswer(false)}
               style={{ fontSize: 18, padding: '14px 36px', background: 'linear-gradient(135deg, #FF4081, #F8BBD0)' }}
             >
-              לא ✗
+              ׳׳ ג—
             </button>
           </div>
         </div>
       )}
+
+      {/* BRAIN SCIENCE SECTION */}
+      <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+        <div style={{ textAlign: 'center', marginBottom: 24 }}>
+          <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳”׳×׳׳׳”</div>
+          <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳”׳×׳׳׳× ׳¦׳‘׳¢׳™׳ ׳׳׳׳ ׳× ׳‘׳׳•׳—</h3>
+          <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳”׳׳©׳—׳§ ׳”׳–׳” ׳׳׳׳“ ׳׳× ׳”׳׳•׳— ׳׳–׳”׳•׳× ׳“׳₪׳•׳¡׳™׳ ׳‘׳׳”׳™׳¨׳•׳× ׳•׳׳§׳‘׳ ׳”׳—׳׳˜׳•׳× ׳׳‘׳•׳¡׳¡׳•׳× ׳׳™׳“׳¢ ׳׳•׳’׳‘׳</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+          {[
+            { title: 'Ventral Stream', desc: '׳׳¡׳׳•׳ ׳–׳™׳”׳•׳™ ׳”׳¦׳‘׳¢׳™׳ ׳‘׳׳•׳— ג€” ׳׳”׳§׳•׳¨׳˜׳§׳¡ ׳”׳¨׳׳™׳™׳×׳™ ׳”׳¨׳׳©׳•׳ ׳™ (V1) ׳׳§׳׳™׳₪׳” ׳”׳˜׳׳₪׳•׳¨׳׳™׳×. ׳–׳™׳”׳•׳™ ׳׳”׳™׳¨ = ׳—׳¡׳¨ ׳׳•׳“׳¢׳•׳×.', icon: 'נˆ' },
+            { title: 'Feature Binding', desc: '׳”׳׳•׳— ׳׳—׳‘׳¨ "׳×׳›׳•׳ ׳”" (׳¦׳‘׳¢) ׳¢׳ "׳׳™׳§׳•׳" (׳”׳›׳₪׳×׳•׳¨). Binding problem = ׳׳™׳ ׳”׳׳•׳— ׳׳—׳‘׳¨ ׳×׳›׳•׳ ׳•׳× ׳©׳•׳ ׳•׳× ׳׳׳•׳‘׳™׳™׳§׳˜ ׳׳—׳“.', icon: 'נ”—' },
+            { title: '׳’׳׳™ ׳׳׳₪׳', desc: '׳×׳’׳•׳‘׳” ׳׳”׳™׳¨׳” ׳“׳•׳¨׳©׳× ׳’׳׳™ ׳׳׳₪׳ (8-13Hz) ג€” ׳׳¦׳‘ ׳©׳ ׳¢׳¨׳ ׳•׳× ׳¨׳’׳•׳¢׳”. ׳׳׳₪׳ ׳’׳‘׳•׳” = ׳¢׳™׳‘׳•׳“ ׳•׳™׳–׳•׳׳׳™ ׳׳”׳™׳¨ ׳™׳•׳×׳¨.', icon: 'נ“' },
+            { title: 'Feature Integration', desc: 'Anne Treisman ג€” Feature Integration Theory. ׳×׳›׳•׳ ׳•׳× ׳‘׳•׳“׳“׳•׳× (׳¦׳‘׳¢, ׳¦׳•׳¨׳”) ׳׳¢׳•׳‘׳“׳•׳× ׳‘׳׳§׳‘׳™׳; ׳׳•׳‘׳™׳™׳§׳˜ ׳©׳׳ ׳“׳•׳¨׳© ׳×׳©׳•׳׳× ׳׳‘.', icon: 'נ§©' },
+            { title: '׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳', desc: '׳”׳׳•׳— ׳׳—׳₪׳© ׳“׳₪׳•׳¡׳™׳ ׳׳•׳˜׳•׳׳˜׳™׳×. ׳›׳›׳ ׳©׳׳×׳” ׳׳©׳—׳§ ׳™׳•׳×׳¨ ג€” ׳›׳ ׳”׳׳•׳— "׳׳•׳׳“" ׳׳” ׳ ׳¨׳׳” "׳ ׳›׳•׳" ׳•׳׳” ׳׳.', icon: 'נ”' },
+            { title: '׳§׳•׳’׳ ׳™׳¦׳™׳” ׳׳”׳™׳¨׳”', desc: '׳›׳ ׳¡׳™׳‘׳•׳‘ = ׳”׳—׳׳˜׳” ׳×׳•׳ ׳©׳ ׳™׳•׳×. ׳”׳׳•׳— ׳¦׳¨׳™׳ ׳׳¢׳‘׳“, ׳׳”׳—׳׳™׳˜, ׳•׳׳₪׳¢׳•׳. ׳–׳• ׳×׳¨׳’׳•׳׳× ׳׳¦׳•׳™׳ ׳× ׳׳¢׳™׳‘׳•׳“ ׳׳”׳™׳¨.', icon: 'ג¡' },
+            { title: 'Color Constancy', desc: '׳”׳׳•׳— "׳׳×׳§׳" ׳¦׳‘׳¢׳™׳ ׳׳₪׳™ ׳×׳׳•׳¨׳” ג€” ׳₪׳¨׳™׳˜ ׳׳“׳•׳ ׳ ׳¨׳׳” ׳׳“׳•׳ ׳’׳ ׳‘׳׳•׳¨ ׳¦׳”׳•׳‘. ׳–׳” illusion ׳©׳ ׳”׳׳•׳— ׳©׳׳•׳¢׳™׳ ׳׳©׳•׳¨׳“.', icon: 'נ’¡' },
+            { title: ' opponent Process', desc: '׳¦׳‘׳¢׳™׳ ׳׳¢׳•׳‘׳“׳™׳ ׳‘׳–׳•׳’׳•׳× ׳ ׳’׳“׳™׳™׳: ׳׳“׳•׳-׳™׳¨׳•׳§, ׳›׳—׳•׳-׳¦׳”׳•׳‘. ׳”׳׳•׳— ׳׳ ׳™׳›׳•׳ ׳׳¨׳׳•׳× "׳׳“׳•׳-׳™׳¨׳•׳§" ׳‘׳•-׳–׳׳ ׳™׳× ג€” ׳×׳™׳׳•׳¨׳™׳” ׳§׳׳׳¡׳™׳×.', icon: 'נ¨' },
+            { title: 'Pop-out Effect', desc: '׳¦׳‘׳¢ ׳©׳•׳ ׳” "׳§׳•׳₪׳¥" ׳׳™׳“ ג€” pre-attentive processing. ׳”׳׳•׳— ׳׳–׳”׳” ׳׳₪׳ ׳™ ׳©׳©׳ ׳׳‘. ׳–׳” ׳™׳×׳¨׳•׳ ׳׳‘׳•׳׳•׳¦׳™׳•׳ ׳™ ׳׳–׳™׳”׳•׳™ ׳˜׳•׳¨׳₪׳™׳.', icon: 'נ‘ן¸' },
+            { title: ' divided Attention', desc: '׳—׳׳•׳§׳× ׳§׳©׳‘ = ׳§׳©׳”. ׳”׳׳•׳— ׳™׳›׳•׳ ׳׳¢׳§׳•׳‘ ׳׳—׳¨׳™ 4-5 ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳‘׳׳‘׳“. ׳”׳׳©׳—׳§ ׳׳׳׳ ׳׳× ׳”-"spotlight" ׳©׳ ׳”׳§׳©׳‘.', icon: 'נ”¦' },
+            { title: 'Neuroplasticity', desc: '׳׳™׳׳•׳ ׳¦׳‘׳¢׳™׳ ׳׳©׳₪׳¨ ׳׳× ׳×׳׳™ ganglion ׳‘-retina ׳•׳׳× ׳”׳׳–׳•׳¨׳™׳ ׳”׳•׳•׳™׳–׳•׳׳׳™׳™׳ ׳‘׳§׳•׳¨׳˜׳§׳¡. "׳׳” ׳©׳׳•׳׳׳ ג€” ׳ ׳¢׳©׳” ׳׳”׳™׳¨ ׳•׳׳•׳˜׳•׳׳˜׳™".', icon: 'נ§¬' },
+          ].map((item) => (
+            <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+                <span style={{ fontSize: 20 }}>{item.icon}</span>
+                <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+              </div>
+              <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   )
 }

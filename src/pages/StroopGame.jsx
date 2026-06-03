@@ -1,13 +1,16 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
+﻿import { useState, useCallback, useEffect, useRef } from 'react'
 import { useUser } from '../context/UserContext'
+import { useKeyboardRestart } from '../hooks/useEffects'
+import ShareResult from '../components/ShareResult'
+import BrainTip from '../components/BrainTip'
 
-const WORDS = ['אדום', 'כחול', 'ירוק', 'צהוב', 'סגול']
+const WORDS = ['׳׳“׳•׳', '׳›׳—׳•׳', '׳™׳¨׳•׳§', '׳¦׳”׳•׳‘', '׳¡׳’׳•׳']
 const COLORS = [
-  { name: 'אדום', hex: '#ef4444', glow: 'rgba(239,68,68,0.4)' },
-  { name: 'כחול', hex: '#3b82f6', glow: 'rgba(59,130,246,0.4)' },
-  { name: 'ירוק', hex: '#22c55e', glow: 'rgba(34,197,94,0.4)' },
-  { name: 'צהוב', hex: '#eab308', glow: 'rgba(234,179,8,0.4)' },
-  { name: 'סגול', hex: '#a855f7', glow: 'rgba(168,85,247,0.4)' },
+  { name: '׳׳“׳•׳', hex: '#ef4444', glow: 'rgba(239,68,68,0.4)' },
+  { name: '׳›׳—׳•׳', hex: '#3b82f6', glow: 'rgba(59,130,246,0.4)' },
+  { name: '׳™׳¨׳•׳§', hex: '#22c55e', glow: 'rgba(34,197,94,0.4)' },
+  { name: '׳¦׳”׳•׳‘', hex: '#eab308', glow: 'rgba(234,179,8,0.4)' },
+  { name: '׳¡׳’׳•׳', hex: '#a855f7', glow: 'rgba(168,85,247,0.4)' },
 ]
 
 function generateTrial() {
@@ -63,17 +66,22 @@ function StroopGame() {
     nextTrial()
 
     timerRef.current = setInterval(() => {
+      if (document.hidden) return
       setTimeLeft(t => {
         if (t <= 1) {
           clearInterval(timerRef.current)
-          addPoints(Math.max(10, score), 'stroop', score)
+          const pts = Math.max(1, Math.floor(score / 5))
+          addPoints(pts, 'stroop', score)
           setPhase('over')
+          if (score >= 30) window.dispatchEvent(new CustomEvent('brain-confetti'))
+          window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${pts} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
           return 0
         }
         return t - 1
       })
     }, 1000)
   }, [nextTrial])
+  useKeyboardRestart(startGame, phase)
 
   const handleAnswer = useCallback((colorName) => {
     if (phase !== 'playing' || !trial) return
@@ -102,8 +110,11 @@ function StroopGame() {
 
     if (newRound >= TOTAL_ROUNDS) {
       clearInterval(timerRef.current)
-      addPoints(Math.max(10, newScore), 'stroop', newScore)
+      const pts = Math.max(1, Math.floor(newScore / 5))
+      addPoints(pts, 'stroop', newScore)
       setPhase('over')
+      if (newScore >= 30) window.dispatchEvent(new CustomEvent('brain-confetti'))
+      window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${pts} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
     } else {
       const t = setTimeout(() => {
         if (mountedRef.current) nextTrial()
@@ -116,43 +127,52 @@ function StroopGame() {
   const avgTime = correct + wrong > 0 ? Math.round(totalTimeRef.current / (correct + wrong)) : 0
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ textAlign: 'center', marginBottom: 32 }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>מבחן סטרופ</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>זהה את צבע הטקסט, לא את המילה עצמה</p>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳׳‘׳—׳ ׳¡׳˜׳¨׳•׳₪</h2>
+        <p>׳–׳”׳” ׳׳× ׳¦׳‘׳¢ ׳”׳˜׳§׳¡׳˜, ׳׳ ׳׳× ׳”׳׳™׳׳” ׳¢׳¦׳׳”</p>
       </div>
 
       <div style={{ display: 'flex', gap: 12, marginBottom: 32, flexWrap: 'wrap', justifyContent: 'center' }}>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>נקודות</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳ ׳§׳•׳“׳•׳×</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--primary)' }}>{score}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>סבב</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳¡׳‘׳‘</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--text)' }}>{round}/{TOTAL_ROUNDS}</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>זמן</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳–׳׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: timeLeft <= 5 ? '#ff8a80' : 'var(--text)' }}>{timeLeft}s</p>
         </div>
         <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שיא</p>
+          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>׳©׳™׳</p>
           <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--warning)' }}>{highScore}</p>
         </div>
       </div>
 
       {phase === 'idle' && (
+        <>
+        <BrainTip />
         <button className="restart-btn" onClick={startGame} style={{ fontSize: 18, padding: '16px 48px' }}>
-          התחל משחק
+          ׳”׳×׳—׳ ׳׳©׳—׳§
         </button>
+        </>
       )}
 
       {phase === 'over' && (
         <div style={{ textAlign: 'center' }}>
-          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>{score} נקודות</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 4 }}>דיוק: {accuracy}% | ממוצע: {avgTime}ms</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>שיא: {highScore}</p>
-          <button className="restart-btn" onClick={startGame}>שחק שוב</button>
+          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>{score} ׳ ׳§׳•׳“׳•׳×</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 4 }}>׳“׳™׳•׳§: {accuracy}% | ׳׳׳•׳¦׳¢: {avgTime}ms</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>׳©׳™׳: {highScore}</p>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 16 }}>
+            <ShareResult game="׳׳‘׳—׳ ׳¡׳˜׳¨׳•׳₪" score={score} accuracy={accuracy} />
+            <button className="restart-btn" onClick={startGame}>׳©׳—׳§ ׳©׳•׳‘</button>
+          </div>
+          <div style={{ textAlign: 'center', fontSize: 12, color: 'var(--text-muted)' }}>
+            ׳׳—׳¥ <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Space</kbd> ׳׳• <kbd style={{ background: 'var(--surface)', padding: '2px 6px', borderRadius: 4, border: '1px solid var(--border)', fontFamily: 'inherit' }}>Enter</kbd> ׳›׳“׳™ ׳׳©׳—׳§ ׳©׳•׳‘
+          </div>
         </div>
       )}
 
@@ -200,6 +220,39 @@ function StroopGame() {
           </div>
         </div>
       )}
+
+      {/* BRAIN SCIENCE SECTION */}
+      <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+        <div style={{ textAlign: 'center', marginBottom: 24 }}>
+          <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳׳₪׳§׳˜</div>
+          <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳׳₪׳§׳˜ ׳¡׳˜׳¨׳•׳₪ ׳׳׳׳“ ׳¢׳ ׳”׳׳•׳—</h3>
+          <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳”׳׳₪׳§׳˜ ׳©׳’׳™׳׳” ׳’'׳•׳ ׳¨׳™׳“׳׳™ ׳¡׳˜׳¨׳•׳₪ ׳‘-1935 ׳”׳•׳ ׳׳—׳“ ׳׳”׳ ׳™׳¡׳•׳™׳™׳ ׳”׳׳©׳₪׳™׳¢׳™׳ ׳‘׳™׳•׳×׳¨ ׳‘׳ ׳•׳™׳¨׳•׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+          {[
+            { title: '׳§׳•׳ ׳₪׳׳™׳§׳˜ ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™', desc: '׳”׳׳•׳— "׳§׳•׳¨׳" ׳׳™׳׳” ׳‘׳׳•׳₪׳ ׳׳•׳˜׳•׳׳˜׳™ (׳¨׳©׳× ventral pathway). ׳¦׳‘׳¢ ׳“׳•׳¨׳© ׳¢׳™׳‘׳•׳“ ׳׳›׳•׳•׳ (dorsal pathway). ׳©׳×׳™ ׳¨׳©׳×׳•׳× = ׳§׳•׳ ׳₪׳׳™׳§׳˜.', icon: 'ג”ן¸' },
+            { title: 'Anterior Cingulate', desc: '׳”-ACC ׳׳–׳”׳” ׳§׳•׳ ׳₪׳׳™׳§׳˜׳™׳. ׳›׳©׳”׳׳™׳׳” ׳•׳¦׳‘׳¢ ׳׳×׳ ׳’׳©׳™׳ ג€” ׳”-ACC "׳׳“׳׳™׳§ ׳׳•׳¨׳•׳×". ׳׳™׳׳•׳ ׳׳©׳₪׳¨ ׳׳× ׳׳”׳™׳¨׳•׳× ׳”-ACC.', icon: 'נ§ ' },
+            { title: 'Inhibitory Control', desc: '׳”-PFC ׳׳“׳›׳ ׳׳× ׳”׳×׳’׳•׳‘׳” ׳”׳׳•׳˜׳•׳׳˜׳™׳× ("׳§׳•׳¨׳" ׳׳× ׳”׳׳™׳׳”) ׳•׳׳׳׳¥ ׳׳× ׳”׳×׳’׳•׳‘׳” ׳”׳׳›׳•׳•׳ ׳× ("׳׳•׳׳¨" ׳׳× ׳”׳¦׳‘׳¢).', icon: 'נ›‘' },
+            { title: 'Stroop ׳•-ADHD', desc: '׳™׳׳“׳™׳ ׳¢׳ ADHD ׳׳¨׳׳™׳ ׳׳₪׳§׳˜ ׳¡׳˜׳¨׳•׳₪ ׳—׳–׳§ ׳™׳•׳×׳¨ ג€” ׳”-PFC ׳©׳׳”׳ ׳—׳׳© ׳™׳•׳×׳¨ ׳‘׳“׳™׳›׳•׳™ ׳׳•׳˜׳•׳׳˜׳™. ׳׳™׳׳•׳ ׳¢׳•׳–׳¨.', icon: 'ג¡' },
+            { title: '׳”׳×׳—׳“׳©׳•׳× ׳‘׳’׳™׳', desc: '׳׳‘׳•׳’׳¨׳™׳ ׳׳¨׳׳™׳ ׳׳₪׳§׳˜ ׳¡׳˜׳¨׳•׳₪ ׳’׳“׳•׳ ׳™׳•׳×׳¨ ג€” ׳׳‘׳ ׳׳™׳׳•׳ ׳™׳•׳׳™ ׳©׳ 10 ׳“׳§׳•׳× ׳׳©׳₪׳¨ ׳×׳•׳¦׳׳•׳× ׳‘-20% ׳×׳•׳ ׳©׳‘׳•׳¢.', icon: 'נ‘´' },
+            { title: '׳¨׳₪׳•׳׳” ׳׳©׳₪׳˜׳™׳×', desc: 'Stroop ׳׳©׳׳© ׳‘׳‘׳“׳™׳§׳•׳× ׳ ׳•׳™׳¨׳•׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳•׳× ׳׳–׳™׳”׳•׳™ ׳₪׳’׳™׳¢׳•׳× ׳§׳•׳¨׳˜׳™׳§׳׳™׳•׳×, ׳“׳׳ ׳¦׳™׳”, ׳•-ADHD. ׳׳‘׳—׳ ׳׳•׳‘׳™׳.', icon: 'ג–ן¸' },
+            { title: 'DLPFC Activation', desc: '׳”׳§׳•׳¨׳˜׳§׳¡ ׳”׳§׳“׳׳™-׳¦׳“׳“׳™ (DLPFC) ׳׳¢׳•׳¨׳‘ ׳‘׳‘׳§׳¨׳” ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×. ׳‘-Stroop ׳”׳•׳ ׳₪׳¢׳™׳ ׳™׳•׳×׳¨ ׳›׳©׳¦׳¨׳™׳ ׳׳“׳›׳ ׳׳× ׳”׳¨׳¦׳•׳ ׳”׳׳•׳˜׳•׳׳˜׳™.', icon: 'נ§ ' },
+            { title: 'Stroop Reverse', desc: '׳‘-Stroop ׳”׳₪׳•׳ (׳׳§׳¨׳•׳ ׳׳× ׳”׳׳™׳׳”) ׳”׳”׳×׳ ׳’׳©׳•׳× ׳§׳˜׳ ׳” ׳™׳•׳×׳¨ ג€” ׳”׳׳•׳— ׳׳¢׳“׳™׳£ ׳׳§׳¨׳•׳ ׳׳™׳׳™׳ ׳׳׳©׳¨ ׳׳–׳”׳•׳× ׳¦׳‘׳¢׳™׳. ׳–׳” ׳׳¨׳׳” ׳¢׳“׳™׳₪׳•׳× ׳׳™׳׳•׳׳™׳×.', icon: 'נ”„' },
+            { title: 'Stroop Emotional', desc: 'Stroop ׳¨׳’׳©׳™ ג€” ׳׳™׳׳™׳ ׳¨׳’׳©׳™׳•׳× (׳׳•׳•׳×, ׳—׳¨׳˜׳”) ׳׳¢׳›׳‘׳•׳× ׳™׳•׳×׳¨ ׳׳׳™׳׳™׳ ׳ ׳™׳™׳˜׳¨׳׳™׳•׳×. ׳”׳׳׳™׳’׳“׳׳” ׳׳₪׳¨׳™׳¢׳” ׳-PFC.', icon: 'נ’”' },
+            { title: 'Neurotransmitters', desc: '׳“׳•׳₪׳׳™׳ ׳•׳ ׳•׳¨׳׳“׳¨׳ ׳׳™׳ ׳׳¢׳•׳¨׳‘׳™׳ ׳‘-Stroop. ׳™׳•׳×׳¨ ׳ ׳•׳¨׳׳“׳¨׳ ׳׳™׳ = ׳™׳•׳×׳¨ ׳¢׳™׳¨׳ ׳•׳× = ׳₪׳—׳•׳× ׳˜׳¢׳•׳™׳•׳×. Ritalin ׳׳©׳₪׳¨ ׳‘׳™׳¦׳•׳¢׳™׳ ׳‘-Stroop.', icon: 'ג—ן¸' },
+            { title: 'Stroop and Meditation', desc: '׳׳“׳™׳˜׳¦׳™׳” ׳©׳ 8 ׳©׳‘׳•׳¢׳•׳× ׳׳©׳₪׳¨׳× ׳‘׳™׳¦׳•׳¢׳™ Stroop ׳‘-16%. ׳”׳׳•׳— ׳׳•׳׳“ "׳׳¢׳¦׳•׳¨" ׳˜׳•׳‘ ׳™׳•׳×׳¨ ג€” PFC ׳—׳–׳§ ׳™׳•׳×׳¨, DMN ׳©׳§׳˜ ׳™׳•׳×׳¨.', icon: 'נ§˜' },
+            { title: 'Color Processing', desc: '׳¦׳‘׳¢ ׳׳¢׳•׳‘׳“ ׳‘׳׳–׳•׳¨ V4 ׳‘׳§׳׳™׳₪׳× ׳”׳¨׳׳™׳™׳” (ventral stream). ׳׳™׳׳” ׳׳¢׳•׳‘׳“׳× ׳‘׳׳–׳•׳¨׳™ ׳”׳©׳₪׳” (Wernicke, Broca). ׳©׳ ׳™ ׳׳¡׳׳•׳׳™׳ ׳©׳•׳ ׳™׳.', icon: 'נ¨' },
+          ].map((item) => (
+            <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+                <span style={{ fontSize: 20 }}>{item.icon}</span>
+                <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+              </div>
+              <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   )
 }

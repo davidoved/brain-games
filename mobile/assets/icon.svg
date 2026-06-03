@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0a0a1a" rx="200"/>
+  <circle cx="512" cy="400" r="200" fill="none" stroke="#00d4ff" stroke-width="20" opacity="0.3"/>
+  <path d="M512 250c-100 0 -180 80 -180 180s80 180 180 180 180-80 180-180-80-180-180-180z" fill="url(#g)" opacity="0.15"/>
+  <defs>
+    <linearGradient id="g" x1="312" y1="250" x2="712" y2="610">
+      <stop stop-color="#00d4ff"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <text x="512" y="620" text-anchor="middle" font-size="300" font-weight="bold" fill="url(#g)">דע</text>
+</svg>

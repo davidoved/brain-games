@@ -1,7 +1,13 @@
-import { useState, useCallback, useEffect, useRef } from 'react'
+﻿import { useState, useCallback, useEffect, useRef } from 'react'
 import { useUser } from '../context/UserContext'
+import { useKeyboardRestart } from '../hooks/useEffects'
+import ShareResult from '../components/ShareResult'
+import BrainRegionBadge from '../components/BrainRegionBadge'
+import BrainTip from '../components/BrainTip'
+import SynapseSpark from '../components/SynapseSpark'
+import BrainPathwayUnlock from '../components/BrainPathwayUnlock'
 
-const ICONS = ['🧠', '⚡', '🎯', '🔥', '🌟', '💎', '🚀', '🎵', '🍀', '🌈', '🦋', '🎲']
+const ICONS = ['נ§ ', 'ג¡', 'נ¯', 'נ”¥', 'נ', 'נ’', 'נ€', 'נµ', 'נ€', 'נˆ', 'נ¦‹', 'נ²']
 
 function shuffle(array) {
   const arr = [...array]
@@ -20,6 +26,7 @@ function MemoryGame() {
   const [matched, setMatched] = useState([])
   const [moves, setMoves] = useState(0)
   const [time, setTime] = useState(0)
+  const [score, setScore] = useState(0)
   const [highScore, setHighScore] = useState(() => Number.parseInt(localStorage.getItem('memoryHighScore')) || 0)
   const [gridSize, setGridSize] = useState(16)
   const timerRef = useRef(null)
@@ -38,6 +45,7 @@ function MemoryGame() {
     setMatched([])
     setMoves(0)
     setTime(0)
+    setScore(0)
     setPhase('playing')
     setGridSize(size)
     clearInterval(timerRef.current)
@@ -72,57 +80,70 @@ function MemoryGame() {
   useEffect(() => {
     if (matched.length === gridSize && phase === 'playing') {
       clearInterval(timerRef.current)
-      const score = Math.max(0, 1000 - moves * 20 - time * 5)
-      if (score > highScore) {
-        setHighScore(score)
-        localStorage.setItem('memoryHighScore', score.toString())
+      const finalScore = Math.max(0, 1000 - moves * 20 - time * 5)
+      setScore(finalScore)
+      if (finalScore > highScore) {
+        setHighScore(finalScore)
+        localStorage.setItem('memoryHighScore', finalScore.toString())
       }
-      addPoints(Math.max(10, score), 'memory', score)
+      const pts = Math.max(1, Math.floor(finalScore / 5))
+      addPoints(pts, 'memory', finalScore)
       setPhase('over')
+      if (finalScore >= 200) window.dispatchEvent(new CustomEvent('brain-confetti'))
+      window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${pts} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
     }
   }, [matched, gridSize, phase, moves, time, highScore])
 
   const cols = gridSize === 12 ? 4 : gridSize === 20 ? 5 : 4
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: 'calc(100vh - 64px)', padding: 24 }}>
-      <div style={{ textAlign: 'center', marginBottom: 24 }}>
-        <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>זיכרון זוגות</h2>
-        <p style={{ color: 'var(--text-secondary)' }}>חפש זוגות מתאימים בכמה שפחות מהלכים</p>
+    <div className="game-ui-container">
+      <div className="game-ui-header">
+        <h2>׳–׳™׳›׳¨׳•׳ ׳–׳•׳’׳•׳×</h2>
+        <p>׳—׳₪׳© ׳–׳•׳’׳•׳× ׳׳×׳׳™׳׳™׳ ׳‘׳›׳׳” ׳©׳₪׳—׳•׳× ׳׳”׳׳›׳™׳</p>
       </div>
 
-      <div style={{ display: 'flex', gap: 12, marginBottom: 24, flexWrap: 'wrap', justifyContent: 'center' }}>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>מהלכים</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--primary)' }}>{moves}</p>
+      <div className="game-ui-stats">
+        <div className="game-ui-stat">
+          <div className="label">׳׳”׳׳›׳™׳</div>
+          <div className="value primary">{moves}</div>
         </div>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>זמן</p>
-          <p style={{ fontSize: 22, fontWeight: 700 }}>{time}s</p>
+        <div className="game-ui-stat">
+          <div className="label">׳–׳׳</div>
+          <div className="value">{time}s</div>
         </div>
-        <div style={{ background: 'var(--surface)', padding: '12px 20px', borderRadius: 14, border: '1px solid var(--border)', textAlign: 'center' }}>
-          <p style={{ fontSize: 11, color: 'var(--text-secondary)' }}>שיא</p>
-          <p style={{ fontSize: 22, fontWeight: 700, color: 'var(--warning)' }}>{highScore}</p>
+        <div className="game-ui-stat">
+          <div className="label">׳©׳™׳</div>
+          <div className="value warning">{highScore}</div>
         </div>
       </div>
 
       {phase === 'idle' && (
         <div style={{ textAlign: 'center' }}>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 20 }}>בחר רמת קושי:</p>
+          <BrainTip />
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 20 }}>׳‘׳—׳¨ ׳¨׳׳× ׳§׳•׳©׳™:</p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <button className="restart-btn" onClick={() => startGame(12)} style={{ fontSize: 16 }}>קל (12 כרטיסים)</button>
-            <button className="restart-btn" onClick={() => startGame(16)} style={{ fontSize: 16 }}>בינוני (16 כרטיסים)</button>
-            <button className="restart-btn" onClick={() => startGame(20)} style={{ fontSize: 16 }}>קשה (20 כרטיסים)</button>
+            <button className="restart-btn" onClick={() => startGame(12)}>׳§׳ (12 ׳›׳¨׳˜׳™׳¡׳™׳)</button>
+            <button className="restart-btn" onClick={() => startGame(16)}>׳‘׳™׳ ׳•׳ ׳™ (16 ׳›׳¨׳˜׳™׳¡׳™׳)</button>
+            <button className="restart-btn" onClick={() => startGame(20)}>׳§׳©׳” (20 ׳›׳¨׳˜׳™׳¡׳™׳)</button>
           </div>
         </div>
       )}
 
       {phase === 'over' && (
-        <div style={{ textAlign: 'center', marginBottom: 24 }}>
-          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>כל הכבוד!</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>{moves} מהלכים | {time} שניות</p>
-          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>שיא: {highScore}</p>
-          <button className="restart-btn" onClick={() => setPhase('idle')}>שחק שוב</button>
+        <div className="game-ui-result" style={{ position: 'relative' }}>
+          <SynapseSpark active={phase === 'over'} />
+          <p style={{ fontSize: 36, fontWeight: 800, color: 'var(--primary)', marginBottom: 8 }}>׳›׳ ׳”׳›׳‘׳•׳“!</p>
+          <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 12 }}>
+            <BrainRegionBadge gameId="memory" />
+          </div>
+          <BrainPathwayUnlock gameId="memory" score={score} show={phase === 'over'} />
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 8 }}>{moves} ׳׳”׳׳›׳™׳ | {time} ׳©׳ ׳™׳•׳×</p>
+          <p style={{ color: 'var(--text-secondary)', marginBottom: 24 }}>׳©׳™׳: {highScore}</p>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 16 }}>
+            <ShareResult game="׳–׳™׳›׳¨׳•׳ ׳–׳•׳’׳•׳×" score={score} />
+            <button className="restart-btn" onClick={() => setPhase('idle')}>׳©׳—׳§ ׳©׳•׳‘</button>
+          </div>
         </div>
       )}
 
@@ -162,12 +183,46 @@ function MemoryGame() {
                   padding: 0,
                 }}
               >
-                {isFlipped ? card.icon : '❓'}
+                {isFlipped ? card.icon : 'ג“'}
               </button>
             )
           })}
         </div>
       )}
+
+      {/* BRAIN SCIENCE SECTION */}
+      <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+        <div style={{ textAlign: 'center', marginBottom: 24 }}>
+          <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳”׳–׳™׳›׳¨׳•׳</div>
+          <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳׳©׳—׳§ ׳”׳–׳™׳›׳¨׳•׳ ׳׳׳׳ ׳‘׳׳•׳—</h3>
+          <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳–׳™׳›׳¨׳•׳ ׳׳™׳ ׳• "׳׳’׳™׳¨׳”" ג€” ׳”׳•׳ ׳×׳”׳׳™׳ ׳₪׳¢׳™׳ ׳©׳ ׳§׳™׳“׳•׳“, ׳׳—׳¡׳•׳, ׳•׳©׳׳™׳₪׳”</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+          {[
+            { title: '׳§׳™׳“׳•׳“ ׳•׳™׳–׳•׳׳׳™', desc: '׳”׳§׳•׳¨׳˜׳§׳¡ ׳”׳¨׳׳™׳™׳×׳™ ׳׳§׳•׳“׳“ ׳¦׳‘׳¢׳™׳ ׳•׳¦׳•׳¨׳•׳×. chunking = ׳§׳™׳‘׳•׳¥ ׳׳™׳—׳™׳“׳•׳× ׳’׳“׳•׳׳•׳× ׳™׳•׳×׳¨. 7ֲ±2 = ׳”׳׳’׳‘׳׳” ׳©׳ ׳׳™׳׳¨.', icon: 'נ‘ן¸' },
+            { title: 'Hippocampus', desc: '׳”׳”׳™׳₪׳•׳§׳׳₪׳•׳¡ "׳׳“׳‘׳™׳§" ׳–׳™׳›׳¨׳•׳ ׳•׳× ׳§׳¦׳¨׳™ ׳˜׳•׳•׳— ׳•׳׳¢׳‘׳™׳¨ ׳׳•׳×׳ ׳׳§׳•׳¨׳˜׳§׳¡ ׳׳˜׳•׳•׳— ׳׳¨׳•׳. ׳©׳™׳ ׳” = ׳§׳¨׳™׳˜׳™׳× ׳׳§׳•׳ ׳¡׳•׳׳™׳“׳¦׳™׳”.', icon: 'נ§ ' },
+            { title: 'Chunking Strategy', desc: '׳×׳–׳›׳•׳¨ 12 ׳₪׳¨׳™׳˜׳™׳? ׳§׳©׳”. ׳׳‘׳ 4 ׳§׳‘׳•׳¦׳•׳× ׳©׳ 3 ׳₪׳¨׳™׳˜׳™׳? ׳§׳. ׳”׳׳•׳— ׳׳•׳”׳‘ ׳“׳₪׳•׳¡׳™׳ ׳•׳׳‘׳ ׳™׳.', icon: 'נ§©' },
+            { title: '׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™', desc: 'Method of Loci = "׳׳¨׳׳•׳ ׳–׳™׳›׳¨׳•׳". ׳§׳©׳¨ ׳׳™׳§׳•׳׳™׳ ׳׳•׳›׳¨׳™׳ ׳׳₪׳¨׳™׳˜׳™׳ ׳—׳“׳©׳™׳. ׳˜׳›׳ ׳™׳§׳” ׳¢׳×׳™׳§׳” ג€” ׳¢׳•׳‘׳“׳× ׳׳“׳¢׳™׳×.', icon: 'נ›ן¸' },
+            { title: 'Retrieval Practice', desc: '׳׳ ׳׳—׳–׳•׳¨ ׳¢׳ ׳”׳§׳¨׳™׳׳” ג€” ׳׳ ׳¡׳•׳× ׳׳–׳›׳•׳¨! Testing effect = ׳”׳©׳׳™׳₪׳” ׳—׳–׳§׳” ׳™׳•׳×׳¨ ׳׳”׳—׳–׳¨׳”. ׳©׳—׳§ = ׳×׳¨׳’׳ ׳©׳׳™׳₪׳”.', icon: 'נ¯' },
+            { title: 'Spaced Repetition', desc: '׳—׳–׳•׳¨ ׳¢׳ ׳”׳–׳™׳›׳¨׳•׳ ׳׳׳—׳¨ ׳–׳׳ ג€” ׳׳ ׳‘׳¨׳¦׳£. Forgetting curve ׳©׳ ׳׳‘׳™׳ ׳’׳”׳׳•׳¡: review ׳‘-1, 3, 7, 21 ׳™׳׳™׳.', icon: 'נ“…' },
+            { title: 'Long-Term Potentiation', desc: 'LTP = ׳—׳™׳–׳•׳§ ׳¡׳™׳ ׳₪׳¡׳•׳× ׳׳˜׳•׳•׳— ׳׳¨׳•׳. "neurons that fire together, wire together". ׳׳™׳׳•׳ ׳–׳™׳›׳¨׳•׳ ׳׳’׳‘׳™׳¨ LTP ׳‘׳”׳™׳₪׳•׳§׳׳₪׳•׳¡.', icon: 'ג¡' },
+            { title: 'Working Memory', desc: '׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳” = "׳©׳•׳׳—׳ ׳¢׳‘׳•׳“׳”" ׳׳•׳—׳™. ׳׳—׳–׳™׳§ 4ֲ±1 ׳₪׳¨׳™׳˜׳™׳. ׳”׳׳©׳—׳§ ׳׳׳׳ ׳׳× ׳”-capacity ׳•׳׳× ׳”-refresh rate ׳©׳׳•.', icon: 'נ’¼' },
+            { title: 'Pattern Recognition', desc: '׳”׳׳•׳— ׳׳—׳₪׳© ׳“׳₪׳•׳¡׳™׳ ׳׳•׳˜׳•׳׳˜׳™׳× ג€” ׳’׳ ׳›׳©׳׳™׳. ׳׳¡׳˜׳¨׳˜׳’׳™׳”: ׳—׳₪׳© ׳¦׳‘׳¢׳™׳, ׳¦׳•׳¨׳•׳×, ׳׳• ׳¡׳׳׳™׳ ׳•׳§׳©׳¨ ׳׳•׳×׳ ׳׳¡׳™׳₪׳•׳¨.', icon: 'נ”' },
+            { title: ' amygdala and Memory', desc: '׳–׳™׳›׳¨׳•׳ ׳•׳× ׳¨׳’׳©׳™׳™׳ (׳₪׳—׳“, ׳©׳׳—׳”) ׳ ׳©׳׳¨׳™׳ ׳—׳–׳§ ׳™׳•׳×׳¨ ג€” ׳”׳׳׳™׳’׳“׳׳” "׳׳—׳–׳§׳×" ׳׳× ׳”׳”׳™׳₪׳•׳§׳׳₪׳•׳¡. ׳¨׳’׳© = ׳–׳™׳›׳¨׳•׳ ׳—׳–׳§.', icon: 'ג₪ן¸' },
+            { title: 'Sleep and Consolidation', desc: '׳‘׳©׳™׳ ׳” ׳¢׳׳•׳§׳” (N3) ׳”׳׳•׳— "׳׳ ׳’׳" ׳׳× ׳”׳–׳™׳›׳¨׳•׳ ׳•׳× ׳©׳•׳‘ ג€” ׳׳—׳–׳§ ׳—׳©׳•׳‘׳™׳ ׳•׳׳•׳—׳§ ׳׳™׳•׳×׳¨׳™׳. ׳©׳™׳ ׳” = ׳—׳™׳ ׳ ׳׳׳™׳׳•׳.', icon: 'נ™' },
+            { title: 'Neurogenesis', desc: '׳”׳™׳₪׳•׳§׳׳₪׳•׳¡ ׳׳™׳™׳¦׳¨ ׳ ׳•׳™׳¨׳•׳ ׳™׳ ׳—׳“׳©׳™׳ (neurogenesis) ׳’׳ ׳‘׳’׳™׳ ׳׳‘׳•׳’׳¨. ׳׳™׳׳•׳ ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™, ׳¨׳™׳¦׳”, ׳•׳©׳™׳ ׳” ׳׳’׳‘׳™׳¨׳™׳ ׳׳•׳×׳”.', icon: 'נ±' },
+            { title: 'Interference', desc: '׳–׳™׳›׳¨׳•׳ ׳•׳× ׳—׳“׳©׳™׳ "׳׳₪׳¨׳™׳¢׳™׳" ׳׳™׳©׳ ׳™׳ (proactive interference). ׳”׳׳•׳— ׳¦׳¨׳™׳ "׳׳¡׳ ׳". ׳׳™׳׳•׳ ׳׳©׳₪׳¨ ׳׳× ׳”-signal-to-noise.', icon: 'נ“¡' },
+          ].map((item) => (
+            <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+                <span style={{ fontSize: 20 }}>{item.icon}</span>
+                <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+              </div>
+              <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   )
 }

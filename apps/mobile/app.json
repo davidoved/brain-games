@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Da Brain",
+    "slug": "da-brain",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#08080c"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.daakademya.brain",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "Da Brain uses health data to correlate cognitive performance with sleep and exercise.",
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#08080c"
+      },
+      "package": "com.daakademya.brain",
+      "permissions": ["NOTIFICATIONS", "VIBRATE", "ACCESS_FINE_LOCATION"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#6366f1"
+        }
+      ]
+    ],
+    "scheme": "da-brain",
+    "deepLinking": {
+      "scheme": "da-brain",
+      "android": {
+        "pathPrefix": "/"
+      }
+    }
+  }
+}

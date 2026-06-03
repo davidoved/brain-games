@@ -4,3 +4,9 @@ node_modules
 *.local
 dist-ssr
 *.log
+
+# Local Netlify folder
+.netlify
+
+# Electron build releases (too large for GitHub)
+release/

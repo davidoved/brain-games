@@ -1,5 +1,7 @@
-import { useState, useEffect, useRef, useCallback } from 'react'
+﻿import { useState, useEffect, useRef, useCallback } from 'react'
 import { useUser } from '../context/UserContext'
+import ShareResult from '../components/ShareResult'
+import BrainRegionBadge from '../components/BrainRegionBadge'
 
 function shuffleArray(arr) {
   const a = [...arr]
@@ -22,11 +24,11 @@ function SidePanel({ size, onSizeChange, gamesPlayed, bestTime }) {
   return (
     <div className="game-sidebar">
       <div className="sidebar-title">
-        <p className="label">דע</p>
-        <p className="sub">שולטה טייבל — אימון ראייה פריפרית</p>
+        <p className="label">׳“׳¢</p>
+        <p className="sub">׳©׳•׳׳˜׳” ׳˜׳™׳™׳‘׳ ג€” ׳׳™׳׳•׳ ׳¨׳׳™׳™׳” ׳₪׳¨׳™׳₪׳¨׳™׳×</p>
       </div>
       <div className="grid-size-section">
-        <p className="grid-size-title">גודל רשת</p>
+        <p className="grid-size-title">׳’׳•׳“׳ ׳¨׳©׳×</p>
         {sizes.map(s => (
           <button
             key={s}
@@ -40,11 +42,11 @@ function SidePanel({ size, onSizeChange, gamesPlayed, bestTime }) {
       <div className="sidebar-divider" />
       <div className="stats-section">
         <div>
-          <p className="stat-title">זמן מיטבי</p>
+          <p className="stat-title">׳–׳׳ ׳׳™׳˜׳‘׳™</p>
           <p className="stat-value">{bt === '-' ? '-' : (bt / 100).toFixed(2) + 's'}</p>
         </div>
         <div>
-          <p className="stat-title">משחקים</p>
+          <p className="stat-title">׳׳©׳—׳§׳™׳</p>
           <p className="stat-value">{gp}</p>
         </div>
       </div>
@@ -92,14 +94,26 @@ function Board({ boardValues, size, gameWidth, next, done, onCellClick, wrongCel
 }
 
 function VictoryModal({ time, onRestart }) {
+  const seconds = (time / 100).toFixed(2)
   return (
-    <div className="victory-overlay" role="dialog" aria-modal="true">
-      <div className="victory-card">
-        <h2>כל הכבוד!</h2>
-        <p>סיימת את האימון בהצלחה</p>
-        <div className="time-display">{(time / 100).toFixed(2)}s</div>
-        <p>המוח שלך עשה עבודה מעולה! כל אימון מחזק את החיבורים הנוירוניים שלך.</p>
-        <button type="button" className="restart-btn" onClick={onRestart}>שחק שוב</button>
+    <div className="victory-overlay" role="dialog" aria-modal="true" style={{ background: 'rgba(5,5,8,0.85)', backdropFilter: 'blur(8px)' }}>
+      <div className="victory-card glass-premium" style={{ borderRadius: 24, padding: '40px 32px', maxWidth: 380, textAlign: 'center', border: '1px solid rgba(255,255,255,0.08)', boxShadow: '0 0 60px rgba(46, 196, 182,0.1)' }}>
+        <div style={{ fontSize: 48, marginBottom: 12 }}>נ‰</div>
+        <h2 className="shimmer-text neon-glow" style={{ fontSize: 28, fontWeight: 800, marginBottom: 8 }}>׳›׳ ׳”׳›׳‘׳•׳“!</h2>
+        <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 12 }}>
+          <BrainRegionBadge gameId="schulte" />
+        </div>
+        <p style={{ color: 'var(--text-secondary)', marginBottom: 16 }}>׳¡׳™׳™׳׳× ׳׳× ׳”׳׳™׳׳•׳ ׳‘׳”׳¦׳׳—׳”</p>
+        <div className="shimmer-text" style={{ fontSize: 42, fontWeight: 900, marginBottom: 16, background: 'linear-gradient(135deg, #2ec4b6, #a855f7)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+          {seconds}s
+        </div>
+        <p style={{ color: 'var(--text-secondary)', fontSize: 14, lineHeight: 1.7, marginBottom: 24 }}>
+          ׳”׳׳•׳— ׳©׳׳ ׳¢׳©׳” ׳¢׳‘׳•׳“׳” ׳׳¢׳•׳׳”! ׳›׳ ׳׳™׳׳•׳ ׳׳—׳–׳§ ׳׳× ׳”׳—׳™׳‘׳•׳¨׳™׳ ׳”׳ ׳•׳™׳¨׳•׳ ׳™׳™׳ ׳©׳׳.
+        </p>
+        <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
+          <ShareResult game="׳©׳•׳׳˜׳” ׳˜׳™׳™׳‘׳" score={`${seconds}s`} />
+          <button type="button" className="restart-btn" onClick={onRestart}>׳©׳—׳§ ׳©׳•׳‘</button>
+        </div>
       </div>
     </div>
   )
@@ -164,8 +178,11 @@ function GamePage() {
         setDone(true)
         setTimeRunning(false)
         setNext(val + 1)
-        addPoints(Math.max(50, Math.floor(3000 / Math.max(time, 1))), 'schulte', time)
+        const pts = Math.max(5, Math.floor(300 / Math.max(time, 1)))
+        addPoints(pts, 'schulte', time)
         saveStats(size, time)
+        window.dispatchEvent(new CustomEvent('brain-confetti'))
+        window.dispatchEvent(new CustomEvent('brain-toast', { detail: { message: `+${pts} ׳ ׳§׳•׳“׳•׳×!`, type: 'xp' } }))
       } else {
         setNext(val + 1)
       }
@@ -238,7 +255,7 @@ function GamePage() {
           </div>
         )}
         <div className="game-top-bar" style={{ width: gameWidth }}>
-          <p>הבא: <span className="next-val">{Math.min(next, size * size)}</span></p>
+          <p>׳”׳‘׳: <span className="next-val">{Math.min(next, size * size)}</span></p>
           <p className="timer">{(time / 100).toFixed(2)}</p>
         </div>
         <Board
@@ -251,15 +268,42 @@ function GamePage() {
           wrongCell={wrongCell}
         />
         <p className="game-desc">
-          לחץ על המספרים מ-1 עד {size * size} בסדר עולה
+          ׳׳—׳¥ ׳¢׳ ׳”׳׳¡׳₪׳¨׳™׳ ׳-1 ׳¢׳“ {size * size} ׳‘׳¡׳“׳¨ ׳¢׳•׳׳”
         </p>
         <button className="restart-btn" onClick={handleRestart}>
-          התחל מחדש
+          ׳”׳×׳—׳ ׳׳—׳“׳©
         </button>
       </div>
       {done && (
         <VictoryModal time={time} onRestart={handleRestart} />
       )}
+
+      {/* BRAIN SCIENCE SECTION */}
+      <div style={{ maxWidth: 800, margin: '48px auto 0', padding: '0 24px' }}>
+        <div style={{ textAlign: 'center', marginBottom: 24 }}>
+          <div className="section-label">׳”׳׳•׳— ׳׳׳—׳•׳¨׳™ ׳©׳•׳׳˜׳”</div>
+          <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 8 }}>׳׳” ׳©׳•׳׳˜׳” ׳˜׳™׳™׳‘׳ ׳׳׳׳ ׳‘׳׳•׳—</h3>
+          <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>׳”׳׳©׳—׳§ ׳”׳–׳”, ׳©׳₪׳•׳×׳— ׳‘-1962, ׳”׳•׳ ׳׳—׳“ ׳׳”׳›׳׳™׳ ׳”׳•׳•׳×׳™׳§׳™׳ ׳‘׳™׳•׳×׳¨ ׳׳׳™׳׳•׳ ׳§׳©׳‘ ׳•׳¨׳׳™׳™׳” ׳₪׳¨׳™׳₪׳¨׳™׳×</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 14 }}>
+          {[
+            { title: '׳¨׳׳™׳™׳” ׳₪׳¨׳™׳₪׳¨׳™׳×', desc: '׳”׳׳•׳— ׳׳—׳₪׳© ׳׳¡׳₪׳¨׳™׳ ׳‘׳¨׳©׳× ׳©׳׳׳” ג€” ׳׳ ׳ ׳§׳•׳“׳” ׳׳—׳×. ׳§׳׳™׳₪׳” ׳¨׳׳™׳™׳×׳™׳× ׳¨׳׳©׳•׳ ׳™׳× (V1) ׳׳¢׳‘׳“׳× ׳׳× ׳›׳ ׳”׳©׳“׳” ׳”׳•׳•׳™׳–׳•׳׳׳™.', icon: 'נ‘ן¸' },
+            { title: '׳×׳©׳•׳׳× ׳׳‘ ׳¡׳׳§׳˜׳™׳‘׳™׳×', desc: '׳”-PFC ׳׳›׳•׳•׳ ׳׳× ׳”׳§׳©׳‘ ׳׳׳¡׳₪׳¨ ׳”׳‘׳ ׳•׳׳¡׳ ׳ ׳¨׳¢׳©. Spotlight attention ג€” ׳”׳׳•׳— "׳׳׳™׳¨" ׳׳× ׳”׳׳˜׳¨׳”.', icon: 'נ”¦' },
+            { title: '׳—׳™׳₪׳•׳© ׳•׳™׳–׳•׳׳׳™', desc: '׳׳¢׳¨׳›׳× ׳”׳—׳™׳₪׳•׳© ׳”׳₪׳¨׳™׳׳˜׳׳™׳× (IPS) ׳׳¡׳™׳™׳¢׳× ׳׳׳¦׳•׳ ׳׳¡׳₪׳¨׳™׳ ׳‘׳¨׳©׳×. ׳—׳™׳₪׳•׳© ׳¡׳“׳¨׳×׳™ (serial) ׳׳¢׳•׳׳× ׳—׳™׳₪׳•׳© ׳׳§׳‘׳™׳׳™ (parallel).', icon: 'נ”' },
+            { title: '׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“', desc: '׳›׳ ׳׳—׳™׳¦׳” ׳“׳•׳¨׳©׳× ׳–׳™׳”׳•׳™ ג†’ ׳”׳—׳׳˜׳” ג†’ ׳×׳’׳•׳‘׳” ׳׳•׳˜׳•׳¨׳™׳×. ׳©׳׳•׳©׳× ׳”׳©׳׳‘׳™׳ ׳”׳׳׳• ׳׳×׳§׳¦׳¨׳™׳ ׳¢׳ ׳׳™׳׳•׳.', icon: 'ג¡' },
+            { title: '׳¡׳¨׳™׳׳׳™׳–׳¦׳™׳”', desc: '׳”׳׳•׳— ׳¦׳¨׳™׳ ׳׳¢׳‘׳“ ׳׳¡׳₪׳¨׳™׳ ׳‘׳¡׳“׳¨ ׳¢׳•׳׳” ג€” ׳׳ ׳¨׳ ׳“׳•׳׳׳™. ׳–׳” ׳“׳•׳¨׳© ׳×׳›׳ ׳•׳ ׳•׳¨׳¦׳£ ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™ (serial ordering).', icon: 'נ”¢' },
+            { title: '׳˜׳™׳₪׳•׳ ADHD', desc: '׳©׳•׳׳˜׳” ׳˜׳™׳™׳‘׳ ׳׳©׳׳© ׳›׳׳™ ׳˜׳™׳₪׳•׳׳™ ׳׳™׳׳“׳™׳ ׳¢׳ ADHD ג€” ׳׳©׳₪׳¨ ׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™ ׳•׳׳₪׳—׳™׳× ׳“׳¨׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳•׳×.', icon: 'נ¯' },
+          ].map((item) => (
+            <div key={item.title} className="glass-premium hover-lift" style={{ padding: 16, borderRadius: 14, textAlign: 'right' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+                <span style={{ fontSize: 20 }}>{item.icon}</span>
+                <h4 style={{ fontSize: 14, fontWeight: 700, margin: 0 }}>{item.title}</h4>
+              </div>
+              <p style={{ fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>{item.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   )
 }

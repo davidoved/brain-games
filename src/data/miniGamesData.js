@@ -1,4 +1,4 @@
-const PALETTE = [
+﻿const PALETTE = [
   {c:'linear-gradient(135deg, #FF6B35, #FF8C42)',s:'rgba(255,107,53,0.3)'},
   {c:'linear-gradient(135deg, #00B8D4, #00E5FF)',s:'rgba(0,184,212,0.3)'},
   {c:'linear-gradient(135deg, #7C4DFF, #B388FF)',s:'rgba(124,77,255,0.3)'},
@@ -22,11 +22,21 @@ const PALETTE = [
 ]
 
 export const HEBREW_WORDS = [
-  'שמש','ירח','כוכב','מים','אש','רוח','עץ','פרח','בית','ספר','עט','כיסא','שולחן','מחשב','טלפון','מכונית','אופניים','דרך','ים','הר',
-  'שמיים','אדמה','אוויר','אור','צל','חום','קור','גשם','שלג','קיץ','חורף','אביב','סתיו','בוקר','ערב','לילה','יום','שנה','חודש','שבוע',
-  'אבא','אמא','אח','אחות','חבר','אהבה','שמחה','שלום','בריאות','כוח','חכמה','אמת','יופי','טעם','ריח','צבע','צליל','מוזיקה','שיר','ריקוד',
-  'ציור','ספורט','משחק','אוכל','לחם','חלב','בשר','דג','פרי','ירק','תפוח','בננה','תפוז','ענב','אגוז','דבש','מלח','סוכר','קפה','תה',
-  'מיץ','שמן','חמאה','גבינה','ביצה','עוף','כלב','חתול','ציפור','אריה','דוב','שועל','זאב','ארנב','צבי','נחש','פרפר','דבורה','נמלה','עכביש',
+  '׳©׳׳©','׳™׳¨׳—','׳›׳•׳›׳‘','׳׳™׳','׳׳©','׳¨׳•׳—','׳¢׳¥','׳₪׳¨׳—','׳‘׳™׳×','׳¡׳₪׳¨','׳¢׳˜','׳›׳™׳¡׳','׳©׳•׳׳—׳','׳׳—׳©׳‘','׳˜׳׳₪׳•׳','׳׳›׳•׳ ׳™׳×','׳׳•׳₪׳ ׳™׳™׳','׳“׳¨׳','׳™׳','׳”׳¨',
+  '׳©׳׳™׳™׳','׳׳“׳׳”','׳׳•׳•׳™׳¨','׳׳•׳¨','׳¦׳','׳—׳•׳','׳§׳•׳¨','׳’׳©׳','׳©׳׳’','׳§׳™׳¥','׳—׳•׳¨׳£','׳׳‘׳™׳‘','׳¡׳×׳™׳•','׳‘׳•׳§׳¨','׳¢׳¨׳‘','׳׳™׳׳”','׳™׳•׳','׳©׳ ׳”','׳—׳•׳“׳©','׳©׳‘׳•׳¢',
+  '׳׳‘׳','׳׳׳','׳׳—','׳׳—׳•׳×','׳—׳‘׳¨','׳׳”׳‘׳”','׳©׳׳—׳”','׳©׳׳•׳','׳‘׳¨׳™׳׳•׳×','׳›׳•׳—','׳—׳›׳׳”','׳׳׳×','׳™׳•׳₪׳™','׳˜׳¢׳','׳¨׳™׳—','׳¦׳‘׳¢','׳¦׳׳™׳','׳׳•׳–׳™׳§׳”','׳©׳™׳¨','׳¨׳™׳§׳•׳“',
+  '׳¦׳™׳•׳¨','׳¡׳₪׳•׳¨׳˜','׳׳©׳—׳§','׳׳•׳›׳','׳׳—׳','׳—׳׳‘','׳‘׳©׳¨','׳“׳’','׳₪׳¨׳™','׳™׳¨׳§','׳×׳₪׳•׳—','׳‘׳ ׳ ׳”','׳×׳₪׳•׳–','׳¢׳ ׳‘','׳׳’׳•׳–','׳“׳‘׳©','׳׳׳—','׳¡׳•׳›׳¨','׳§׳₪׳”','׳×׳”',
+  '׳׳™׳¥','׳©׳׳','׳—׳׳׳”','׳’׳‘׳™׳ ׳”','׳‘׳™׳¦׳”','׳¢׳•׳£','׳›׳׳‘','׳—׳×׳•׳','׳¦׳™׳₪׳•׳¨','׳׳¨׳™׳”','׳“׳•׳‘','׳©׳•׳¢׳','׳–׳׳‘','׳׳¨׳ ׳‘','׳¦׳‘׳™','׳ ׳—׳©','׳₪׳¨׳₪׳¨','׳“׳‘׳•׳¨׳”','׳ ׳׳׳”','׳¢׳›׳‘׳™׳©',
+  '׳׳›׳•׳ ׳× ׳›׳×׳™׳‘׳”','׳˜׳׳¡׳§׳•׳₪','׳׳™׳§׳¨׳•׳¡׳§׳•׳₪','׳׳¦׳׳׳”','׳¨׳“׳™׳•','׳˜׳׳•׳•׳™׳–׳™׳”','׳׳§׳¨׳¨','׳׳–׳’׳','׳×׳ ׳•׳¨','׳׳›׳•׳ ׳× ׳›׳‘׳™׳¡׳”','׳׳׳•׳•׳¨׳¨','׳׳—׳©׳‘ ׳ ׳™׳™׳“','׳˜׳׳‘׳׳˜','׳©׳¢׳•׳','׳׳¦׳₪׳','׳׳₪׳”','׳’׳׳•׳‘׳•׳¡','׳׳™׳׳•׳','׳׳ ׳¦׳™׳§׳׳•׳₪׳“׳™׳”','׳¢׳™׳×׳•׳',
+  '׳׳•׳¨׳”','׳×׳׳׳™׳“','׳‘׳™׳× ׳¡׳₪׳¨','׳›׳™׳×׳”','׳©׳™׳¢׳•׳¨','׳׳‘׳—׳','׳×׳¢׳•׳“׳”','׳×׳•׳׳¨','׳׳•׳ ׳™׳‘׳¨׳¡׳™׳˜׳”','׳¡׳₪׳¨׳™׳”','׳׳¢׳‘׳“׳”','׳׳—׳§׳¨','׳׳“׳¢׳','׳₪׳¨׳•׳₪׳¡׳•׳¨','׳¨׳•׳₪׳','׳׳—׳•׳×','׳‘׳™׳× ׳—׳•׳׳™׳','׳׳¨׳₪׳׳”','׳×׳¨׳•׳₪׳”','׳׳¨׳©׳',
+  '׳©׳•׳˜׳¨','׳›׳‘׳׳™','׳—׳™׳™׳','׳§׳¦׳™׳','׳׳₪׳§׳“','׳©׳•׳₪׳˜','׳¢׳•׳¨׳ ׳“׳™׳','׳₪׳¡׳§ ׳“׳™׳','׳‘׳™׳× ׳׳©׳₪׳˜','׳›׳׳','׳¦׳‘׳','׳׳©׳˜׳¨׳”','׳׳“׳™׳ ׳”','׳¢׳™׳¨','׳›׳₪׳¨','׳¨׳—׳•׳‘','׳›׳™׳›׳¨','׳’׳©׳¨','׳׳ ׳”׳¨׳”','׳׳’׳“׳',
+  '׳׳¡׳¢׳“׳”','׳‘׳™׳× ׳§׳₪׳”','׳—׳ ׳•׳×','׳©׳•׳§','׳¡׳•׳₪׳¨׳׳¨׳§׳˜','׳§׳ ׳™׳•׳','׳‘׳ ׳§','׳›׳¡׳₪׳•׳׳˜','׳׳©׳¨׳“','׳׳₪׳¢׳','׳—׳‘׳¨׳”','׳¢׳¡׳§','׳׳¡׳—׳¨','׳›׳׳›׳׳”','׳׳˜׳‘׳¢','׳©׳•׳§ ׳׳ ׳™׳•׳×','׳”׳©׳§׳¢׳”','׳¨׳•׳•׳—','׳”׳₪׳¡׳“','׳׳©׳›׳•׳¨׳×',
+  '׳˜׳™׳¡׳”','׳ ׳׳ ׳×׳¢׳•׳₪׳”','׳¨׳›׳‘׳×','׳׳•׳˜׳•׳‘׳•׳¡','׳׳•׳ ׳™׳×','׳׳©׳׳™׳×','׳׳•׳ ׳™׳”','׳¡׳™׳¨׳”','׳¦׳•׳׳׳×','׳׳˜׳•׳¡','׳׳¡׳•׳§','׳›׳“׳•׳¨ ׳₪׳•׳¨','׳—׳׳׳™׳×','׳׳•׳•׳™׳™׳','׳˜׳™׳','׳¨׳•׳‘׳”','׳—׳¨׳‘','׳׳’׳','׳§׳©׳×','׳—׳¥',
+  '׳›׳“׳•׳¨׳’׳','׳›׳“׳•׳¨׳¡׳','׳˜׳ ׳™׳¡','׳©׳—׳׳˜','׳©׳© ׳‘׳©','׳’׳•׳׳£','׳¨׳•׳’׳‘׳™','׳”׳•׳§׳™','׳‘׳™׳™׳¡׳‘׳•׳','׳§׳¨׳™׳§׳˜','׳¡׳§׳™','׳’׳׳™׳©׳”','׳©׳—׳™׳™׳”','׳¦׳׳™׳׳”','׳§׳₪׳™׳¦׳”','׳¨׳™׳¦׳”','׳”׳׳™׳›׳”','׳¨׳›׳™׳‘׳”','׳”׳×׳¢׳׳׳•׳×','׳™׳•׳’׳”',
+  '׳₪׳¡׳ ׳×׳¨','׳›׳™׳ ׳•׳¨','׳’׳™׳˜׳¨׳”','׳—׳׳™׳','׳—׳¦׳•׳¦׳¨׳”','׳×׳•׳₪׳™׳','׳׳ ׳“׳•׳׳™׳ ׳”','׳§׳׳¨׳™׳ ׳˜','׳׳§׳•׳¨׳“׳™׳•׳','׳ ׳‘׳','׳¡׳§׳¡׳•׳₪׳•׳','׳¢׳•׳’׳‘','׳׳§׳”׳׳”','׳×׳–׳׳•׳¨׳×','׳׳ ׳¦׳—','׳׳׳—׳™׳','׳©׳—׳§׳','׳–׳׳¨','׳¨׳§׳“׳','׳¦׳™׳™׳¨',
+  '׳׳˜׳‘׳—','׳¡׳׳•׳','׳—׳“׳¨ ׳©׳™׳ ׳”','׳׳§׳׳—׳×','׳׳¨׳₪׳¡׳×','׳’׳™׳ ׳”','׳’׳“׳¨','׳“׳׳×','׳—׳׳•׳','׳’׳’','׳׳“׳¨׳’׳•׳×','׳׳¢׳׳™׳×','׳׳¨׳×׳£','׳¢׳׳™׳™׳× ׳’׳’','׳׳¨׳₪׳¡׳× ׳©׳׳©','׳‘׳¨׳™׳›׳”','׳׳’׳¨׳©','׳—׳ ׳™׳”','׳׳—׳¡׳','׳׳§׳׳˜',
+  '׳—׳•׳','׳‘׳•׳¥','׳¡׳׳¢','׳׳‘׳','׳—׳¨׳¡','׳–׳›׳•׳›׳™׳×','׳₪׳׳¡׳˜׳™׳§','׳‘׳¨׳–׳','׳ ׳—׳•׳©׳×','׳–׳”׳‘','׳›׳¡׳£','׳™׳”׳׳•׳','׳₪׳ ׳™׳ ׳”','׳׳•׳“׳','׳‘׳¨׳§׳×','׳¡׳₪׳™׳¨','׳׳¨׳’׳׳”','׳§׳¨׳™׳¡׳˜׳','׳’׳¨׳ ׳™׳˜','׳©׳™׳©',
+  '׳׳—׳©׳‘׳”','׳¨׳¢׳™׳•׳','׳×׳›׳ ׳™׳×','׳׳˜׳¨׳”','׳™׳¢׳“','׳©׳׳™׳₪׳”','׳—׳׳•׳','׳×׳§׳•׳•׳”','׳₪׳—׳“','׳›׳¢׳¡','׳¢׳¦׳‘','׳©׳׳—׳”','׳”׳₪׳×׳¢׳”','׳‘׳•׳©׳”','׳’׳׳•׳•׳”','׳§׳ ׳׳”','׳¨׳—׳׳™׳','׳¡׳׳™׳—׳”','׳×׳©׳•׳‘׳”','׳©׳׳׳”',
 ]
 
 let ci = 0
@@ -38,131 +48,5413 @@ function g(id,name,desc,icon,skill,template,config){
 const games=[]
 
 // MATH (20)
-games.push(g('math-add-easy','חיבור קל','פתור תרגילי חיבור פשוטים.','➕','חישוב מנטלי','math',{ops:['+'],max:10,timePerQ:8,totalQ:10}))
-games.push(g('math-sub-easy','חיסור קל','פתור תרגילי חיסור פשוטים.','➖','חישוב מנטלי','math',{ops:['-'],max:10,timePerQ:8,totalQ:10}))
-games.push(g('math-mul-easy','כפל קל','כפול מספרים עד 5.','✖️','חישוב מנטלי','math',{ops:['*'],max:5,timePerQ:10,totalQ:10}))
-games.push(g('math-div-easy','חילוק קל','חלק מספרים קטנים.','➗','חישוב מנטלי','math',{ops:['/'],max:10,timePerQ:10,totalQ:10}))
-games.push(g('math-add-med','חיבור בינוני','חבר מספרים עד 50.','➕','חישוב מנטלי','math',{ops:['+'],max:50,timePerQ:10,totalQ:12}))
-games.push(g('math-sub-med','חיסור בינוני','חסר מספרים עד 50.','➖','חישוב מנטלי','math',{ops:['-'],max:50,timePerQ:10,totalQ:12}))
-games.push(g('math-mul-med','כפל בינוני','כפול עד 12.','✖️','חישוב מנטלי','math',{ops:['*'],max:12,timePerQ:12,totalQ:12}))
-games.push(g('math-div-med','חילוק בינוני','חלק עד 144.','➗','חישוב מנטלי','math',{ops:['/'],max:12,timePerQ:12,totalQ:12}))
-games.push(g('math-mixed-easy','חשבון מעורב קל','+- פשוטים.','🧮','חישוב מנטלי','math',{ops:['+','-'],max:20,timePerQ:10,totalQ:12}))
-games.push(g('math-mixed-med','חשבון מעורב','+-* בינוני.','🧮','חישוב מנטלי','math',{ops:['+','-','*'],max:30,timePerQ:12,totalQ:15}))
-games.push(g('math-mixed-hard','חשבון קשה','+-*/ קשים.','🧮','חישוב מנטלי','math',{ops:['+','-','*','/'],max:50,timePerQ:15,totalQ:15}))
-games.push(g('math-squares','ריבועים','חשב ריבועים.','📐','חישוב מנטלי','math',{mode:'square',max:20,timePerQ:10,totalQ:10}))
-games.push(g('math-roots','שורשים','חשב שורשים.','√','חישוב מנטלי','math',{mode:'root',max:144,timePerQ:12,totalQ:10}))
-games.push(g('math-compare','השוואה','איזה ביטוי גדול יותר.','⚖️','חישוב מנטלי','math',{mode:'compare',max:50,timePerQ:8,totalQ:12}))
-games.push(g('math-negative','שליליים','פתור עם שליליים.','🧊','חישוב מנטלי','math',{ops:['+','-'],min:-20,max:20,timePerQ:12,totalQ:12}))
-games.push(g('math-percent','אחוזים','חשב אחוזים.','%','חישוב מנטלי','math',{mode:'percent',max:100,timePerQ:15,totalQ:10}))
-games.push(g('math-prime','ראשוניים','זהה ראשוניים.','🔢','חישוב מנטלי','math',{mode:'prime',max:100,timePerQ:8,totalQ:15}))
-games.push(g('math-speed-add','מהירות חיבור','חבר הרבה בדקה.','⚡','חישוב + מהירות','math',{ops:['+'],max:20,timePerQ:3,totalQ:30}))
-games.push(g('math-speed-mul','מהירות כפל','כפול הרבה בדקה.','⚡','חישוב + מהירות','math',{ops:['*'],max:10,timePerQ:4,totalQ:25}))
-games.push(g('math-equation','משוואות','פתור משוואות פשוטות.','📊','חישוב מנטלי','math',{mode:'equation',max:20,timePerQ:15,totalQ:10}))
+games.push(g('math-add-easy','׳—׳™׳‘׳•׳¨ ׳§׳','׳₪׳×׳•׳¨ ׳×׳¨׳’׳™׳׳™ ׳—׳™׳‘׳•׳¨ ׳₪׳©׳•׳˜׳™׳.','ג•','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['+'],max:10,timePerQ:8,totalQ:10}))
+games.push(g('math-sub-easy','׳—׳™׳¡׳•׳¨ ׳§׳','׳₪׳×׳•׳¨ ׳×׳¨׳’׳™׳׳™ ׳—׳™׳¡׳•׳¨ ׳₪׳©׳•׳˜׳™׳.','ג–','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['-'],max:10,timePerQ:8,totalQ:10}))
+games.push(g('math-mul-easy','׳›׳₪׳ ׳§׳','׳›׳₪׳•׳ ׳׳¡׳₪׳¨׳™׳ ׳¢׳“ 5.','ג–ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['*'],max:5,timePerQ:10,totalQ:10}))
+games.push(g('math-div-easy','׳—׳™׳׳•׳§ ׳§׳','׳—׳׳§ ׳׳¡׳₪׳¨׳™׳ ׳§׳˜׳ ׳™׳.','ג—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['/'],max:10,timePerQ:10,totalQ:10}))
+games.push(g('math-add-med','׳—׳™׳‘׳•׳¨ ׳‘׳™׳ ׳•׳ ׳™','׳—׳‘׳¨ ׳׳¡׳₪׳¨׳™׳ ׳¢׳“ 50.','ג•','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['+'],max:50,timePerQ:10,totalQ:12}))
+games.push(g('math-sub-med','׳—׳™׳¡׳•׳¨ ׳‘׳™׳ ׳•׳ ׳™','׳—׳¡׳¨ ׳׳¡׳₪׳¨׳™׳ ׳¢׳“ 50.','ג–','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['-'],max:50,timePerQ:10,totalQ:12}))
+games.push(g('math-mul-med','׳›׳₪׳ ׳‘׳™׳ ׳•׳ ׳™','׳›׳₪׳•׳ ׳¢׳“ 12.','ג–ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['*'],max:12,timePerQ:12,totalQ:12}))
+games.push(g('math-div-med','׳—׳™׳׳•׳§ ׳‘׳™׳ ׳•׳ ׳™','׳—׳׳§ ׳¢׳“ 144.','ג—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['/'],max:12,timePerQ:12,totalQ:12}))
+games.push(g('math-mixed-easy','׳—׳©׳‘׳•׳ ׳׳¢׳•׳¨׳‘ ׳§׳','+- ׳₪׳©׳•׳˜׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['+','-'],max:20,timePerQ:10,totalQ:12}))
+games.push(g('math-mixed-med','׳—׳©׳‘׳•׳ ׳׳¢׳•׳¨׳‘','+-* ׳‘׳™׳ ׳•׳ ׳™.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['+','-','*'],max:30,timePerQ:12,totalQ:15}))
+games.push(g('math-mixed-hard','׳—׳©׳‘׳•׳ ׳§׳©׳”','+-*/ ׳§׳©׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['+','-','*','/'],max:50,timePerQ:15,totalQ:15}))
+games.push(g('math-squares','׳¨׳™׳‘׳•׳¢׳™׳','׳—׳©׳‘ ׳¨׳™׳‘׳•׳¢׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'square',max:20,timePerQ:10,totalQ:10}))
+games.push(g('math-roots','׳©׳•׳¨׳©׳™׳','׳—׳©׳‘ ׳©׳•׳¨׳©׳™׳.','גˆ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'root',max:144,timePerQ:12,totalQ:10}))
+games.push(g('math-compare','׳”׳©׳•׳•׳׳”','׳׳™׳–׳” ׳‘׳™׳˜׳•׳™ ׳’׳“׳•׳ ׳™׳•׳×׳¨.','ג–ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'compare',max:50,timePerQ:8,totalQ:12}))
+games.push(g('math-negative','׳©׳׳™׳׳™׳™׳','׳₪׳×׳•׳¨ ׳¢׳ ׳©׳׳™׳׳™׳™׳.','נ§','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['+','-'],min:-20,max:20,timePerQ:12,totalQ:12}))
+games.push(g('math-percent','׳׳—׳•׳–׳™׳','׳—׳©׳‘ ׳׳—׳•׳–׳™׳.','%','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'percent',max:100,timePerQ:15,totalQ:10}))
+games.push(g('math-prime','׳¨׳׳©׳•׳ ׳™׳™׳','׳–׳”׳” ׳¨׳׳©׳•׳ ׳™׳™׳.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'prime',max:100,timePerQ:8,totalQ:15}))
+games.push(g('math-speed-add','׳׳”׳™׳¨׳•׳× ׳—׳™׳‘׳•׳¨','׳—׳‘׳¨ ׳”׳¨׳‘׳” ׳‘׳“׳§׳”.','ג¡','׳—׳™׳©׳•׳‘ + ׳׳”׳™׳¨׳•׳×','math',{ops:['+'],max:20,timePerQ:3,totalQ:30}))
+games.push(g('math-speed-mul','׳׳”׳™׳¨׳•׳× ׳›׳₪׳','׳›׳₪׳•׳ ׳”׳¨׳‘׳” ׳‘׳“׳§׳”.','ג¡','׳—׳™׳©׳•׳‘ + ׳׳”׳™׳¨׳•׳×','math',{ops:['*'],max:10,timePerQ:4,totalQ:25}))
+games.push(g('math-equation','׳׳©׳•׳•׳׳•׳×','׳₪׳×׳•׳¨ ׳׳©׳•׳•׳׳•׳× ׳₪׳©׳•׳˜׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'equation',max:20,timePerQ:15,totalQ:10}))
 
 // MEMORY (15)
-games.push(g('mem-digits-4','זיכרון 4 ספרות','זכור 4 ספרות.','🔢','זיכרון ספרתי','memoryDigits',{count:4,flashMs:1200}))
-games.push(g('mem-digits-6','זיכרון 6 ספרות','זכור 6 ספרות.','🔢','זיכרון ספרתי','memoryDigits',{count:6,flashMs:1500}))
-games.push(g('mem-digits-8','זיכרון 8 ספרות','זכור 8 ספרות.','🔢','זיכרון ספרתי','memoryDigits',{count:8,flashMs:2000}))
-games.push(g('mem-digits-10','זיכרון 10 ספרות','זכור 10 ספרות.','🔢','זיכרון ספרתי','memoryDigits',{count:10,flashMs:2500}))
-games.push(g('mem-letters-4','זיכרון 4 אותיות','זכור 4 אותיות.','🔠','זיכרון ויזואלי','memoryDigits',{count:4,flashMs:1200,mode:'letters'}))
-games.push(g('mem-letters-6','זיכרון 6 אותיות','זכור 6 אותיות.','🔠','זיכרון ויזואלי','memoryDigits',{count:6,flashMs:1500,mode:'letters'}))
-games.push(g('mem-colors-4','זיכרון 4 צבעים','זכור 4 צבעים.','🎨','זיכרון ויזואלי','memoryColors',{count:4,flashMs:1500}))
-games.push(g('mem-colors-6','זיכרון 6 צבעים','זכור 6 צבעים.','🎨','זיכרון ויזואלי','memoryColors',{count:6,flashMs:1800}))
-games.push(g('mem-colors-8','זיכרון 8 צבעים','זכור 8 צבעים.','🎨','זיכרון ויזואלי','memoryColors',{count:8,flashMs:2200}))
-games.push(g('mem-words-3','זיכרון 3 מילים','זכור 3 מילים.','📝','זיכרון מילולי','memoryDigits',{count:3,flashMs:2000,mode:'words'}))
-games.push(g('mem-words-5','זיכרון 5 מילים','זכור 5 מילים.','📝','זיכרון מילולי','memoryDigits',{count:5,flashMs:2500,mode:'words'}))
-games.push(g('mem-seq-5','רצף 5','חזור על 5 צעדים.','🔲','זיכרון סדר','sequence',{length:5,speed:600}))
-games.push(g('mem-seq-7','רצף 7','חזור על 7 צעדים.','🔲','זיכרון סדר','sequence',{length:7,speed:550}))
-games.push(g('mem-seq-9','רצף 9','חזור על 9 צעדים.','🔲','זיכרון סדר','sequence',{length:9,speed:500}))
-games.push(g('mem-reverse-5','רצף הפוך 5','חזור בסדר הפוך.','🔄','זיכרון עבודה','sequence',{length:5,speed:600,reverse:true}))
+games.push(g('mem-digits-4','׳–׳™׳›׳¨׳•׳ 4 ׳¡׳₪׳¨׳•׳×','׳–׳›׳•׳¨ 4 ׳¡׳₪׳¨׳•׳×.','נ”¢','׳–׳™׳›׳¨׳•׳ ׳¡׳₪׳¨׳×׳™','memoryDigits',{count:4,flashMs:1200}))
+games.push(g('mem-digits-6','׳–׳™׳›׳¨׳•׳ 6 ׳¡׳₪׳¨׳•׳×','׳–׳›׳•׳¨ 6 ׳¡׳₪׳¨׳•׳×.','נ”¢','׳–׳™׳›׳¨׳•׳ ׳¡׳₪׳¨׳×׳™','memoryDigits',{count:6,flashMs:1500}))
+games.push(g('mem-digits-8','׳–׳™׳›׳¨׳•׳ 8 ׳¡׳₪׳¨׳•׳×','׳–׳›׳•׳¨ 8 ׳¡׳₪׳¨׳•׳×.','נ”¢','׳–׳™׳›׳¨׳•׳ ׳¡׳₪׳¨׳×׳™','memoryDigits',{count:8,flashMs:2000}))
+games.push(g('mem-digits-10','׳–׳™׳›׳¨׳•׳ 10 ׳¡׳₪׳¨׳•׳×','׳–׳›׳•׳¨ 10 ׳¡׳₪׳¨׳•׳×.','נ”¢','׳–׳™׳›׳¨׳•׳ ׳¡׳₪׳¨׳×׳™','memoryDigits',{count:10,flashMs:2500}))
+games.push(g('mem-letters-4','׳–׳™׳›׳¨׳•׳ 4 ׳׳•׳×׳™׳•׳×','׳–׳›׳•׳¨ 4 ׳׳•׳×׳™׳•׳×.','נ” ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryDigits',{count:4,flashMs:1200,mode:'letters'}))
+games.push(g('mem-letters-6','׳–׳™׳›׳¨׳•׳ 6 ׳׳•׳×׳™׳•׳×','׳–׳›׳•׳¨ 6 ׳׳•׳×׳™׳•׳×.','נ” ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryDigits',{count:6,flashMs:1500,mode:'letters'}))
+games.push(g('mem-colors-4','׳–׳™׳›׳¨׳•׳ 4 ׳¦׳‘׳¢׳™׳','׳–׳›׳•׳¨ 4 ׳¦׳‘׳¢׳™׳.','נ¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:4,flashMs:1500}))
+games.push(g('mem-colors-6','׳–׳™׳›׳¨׳•׳ 6 ׳¦׳‘׳¢׳™׳','׳–׳›׳•׳¨ 6 ׳¦׳‘׳¢׳™׳.','נ¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:6,flashMs:1800}))
+games.push(g('mem-colors-8','׳–׳™׳›׳¨׳•׳ 8 ׳¦׳‘׳¢׳™׳','׳–׳›׳•׳¨ 8 ׳¦׳‘׳¢׳™׳.','נ¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:8,flashMs:2200}))
+games.push(g('mem-words-3','׳–׳™׳›׳¨׳•׳ 3 ׳׳™׳׳™׳','׳–׳›׳•׳¨ 3 ׳׳™׳׳™׳.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳™׳׳•׳׳™','memoryDigits',{count:3,flashMs:2000,mode:'words'}))
+games.push(g('mem-words-5','׳–׳™׳›׳¨׳•׳ 5 ׳׳™׳׳™׳','׳–׳›׳•׳¨ 5 ׳׳™׳׳™׳.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳™׳׳•׳׳™','memoryDigits',{count:5,flashMs:2500,mode:'words'}))
+games.push(g('mem-seq-5','׳¨׳¦׳£ 5','׳—׳–׳•׳¨ ׳¢׳ 5 ׳¦׳¢׳“׳™׳.','נ”²','׳–׳™׳›׳¨׳•׳ ׳¡׳“׳¨','sequence',{length:5,speed:600}))
+games.push(g('mem-seq-7','׳¨׳¦׳£ 7','׳—׳–׳•׳¨ ׳¢׳ 7 ׳¦׳¢׳“׳™׳.','נ”²','׳–׳™׳›׳¨׳•׳ ׳¡׳“׳¨','sequence',{length:7,speed:550}))
+games.push(g('mem-seq-9','׳¨׳¦׳£ 9','׳—׳–׳•׳¨ ׳¢׳ 9 ׳¦׳¢׳“׳™׳.','נ”²','׳–׳™׳›׳¨׳•׳ ׳¡׳“׳¨','sequence',{length:9,speed:500}))
+games.push(g('mem-reverse-5','׳¨׳¦׳£ ׳”׳₪׳•׳ 5','׳—׳–׳•׳¨ ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','sequence',{length:5,speed:600,reverse:true}))
 
 // REACTION + AIM (10)
-games.push(g('react-color','תגובה לצבע','לחץ כשהמסך ירוק.','🟢','רפלקסים','reaction',{stimulus:'color'}))
-games.push(g('react-shape','תגובה לצורה','לחץ על צורה מסוימת.','🔷','רפלקסים','reaction',{stimulus:'shape'}))
-games.push(g('react-number','תגובה למספר','לחץ על מספר זוגי.','🔢','רפלקסים','reaction',{stimulus:'number'}))
-games.push(g('react-disappear','היעלמות','לחץ כשהעיגול נעלם.','💨','רפלקסים','reaction',{stimulus:'disappear'}))
-games.push(g('react-moving','מטרה נעה','לחץ על מטרה נעה.','🏃','רפלקסים','aim',{mode:'moving',duration:30,targetSize:50}))
-games.push(g('quick-tap-10','הקשה 10','הקש על 10 מטרות.','👆','קואורדינציה','aim',{mode:'static',targets:10,targetSize:60}))
-games.push(g('quick-tap-20','הקשה 20','הקש על 20 מטרות.','👆','קואורדינציה','aim',{mode:'static',targets:20,targetSize:50}))
-games.push(g('quick-tap-30','הקשה 30','הקש על 30 מטרות.','👆','קואורדינציה','aim',{mode:'static',targets:30,targetSize:45}))
-games.push(g('aim-shrinking','מטרה מתכווצת','הקש על מטרות מתכווצות.','🎯','קואורדינציה','aim',{mode:'shrinking',targets:15,initialSize:80}))
-games.push(g('aim-tracking','מעקב מטרה','עקוב אחרי מטרה נעה.','👁️','קואורדינציה','aim',{mode:'tracking',duration:30}))
+games.push(g('react-color','׳×׳’׳•׳‘׳” ׳׳¦׳‘׳¢','׳׳—׳¥ ׳›׳©׳”׳׳¡׳ ׳™׳¨׳•׳§.','נ¢','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'color'}))
+games.push(g('react-shape','׳×׳’׳•׳‘׳” ׳׳¦׳•׳¨׳”','׳׳—׳¥ ׳¢׳ ׳¦׳•׳¨׳” ׳׳¡׳•׳™׳׳×.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'shape'}))
+games.push(g('react-number','׳×׳’׳•׳‘׳” ׳׳׳¡׳₪׳¨','׳׳—׳¥ ׳¢׳ ׳׳¡׳₪׳¨ ׳–׳•׳’׳™.','נ”¢','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'number'}))
+games.push(g('react-disappear','׳”׳™׳¢׳׳׳•׳×','׳׳—׳¥ ׳›׳©׳”׳¢׳™׳’׳•׳ ׳ ׳¢׳׳.','נ’¨','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'disappear'}))
+games.push(g('react-moving','׳׳˜׳¨׳” ׳ ׳¢׳”','׳׳—׳¥ ׳¢׳ ׳׳˜׳¨׳” ׳ ׳¢׳”.','נƒ','׳¨׳₪׳׳§׳¡׳™׳','aim',{mode:'moving',duration:30,targetSize:50}))
+games.push(g('quick-tap-10','׳”׳§׳©׳” 10','׳”׳§׳© ׳¢׳ 10 ׳׳˜׳¨׳•׳×.','נ‘†','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'static',targets:10,targetSize:60}))
+games.push(g('quick-tap-20','׳”׳§׳©׳” 20','׳”׳§׳© ׳¢׳ 20 ׳׳˜׳¨׳•׳×.','נ‘†','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'static',targets:20,targetSize:50}))
+games.push(g('quick-tap-30','׳”׳§׳©׳” 30','׳”׳§׳© ׳¢׳ 30 ׳׳˜׳¨׳•׳×.','נ‘†','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'static',targets:30,targetSize:45}))
+games.push(g('aim-shrinking','׳׳˜׳¨׳” ׳׳×׳›׳•׳•׳¦׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳•׳× ׳׳×׳›׳•׳•׳¦׳•׳×.','נ¯','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'shrinking',targets:15,initialSize:80}))
+games.push(g('aim-tracking','׳׳¢׳§׳‘ ׳׳˜׳¨׳”','׳¢׳§׳•׳‘ ׳׳—׳¨׳™ ׳׳˜׳¨׳” ׳ ׳¢׳”.','נ‘ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'tracking',duration:30}))
 
 // PATTERN (10)
-games.push(g('pattern-num-easy','דפוס מספרים קל','השלם דפוס פשוט.','📊','זיהוי דפוסים','pattern',{type:'number',difficulty:'easy',totalQ:10}))
-games.push(g('pattern-num-med','דפוס מספרים','השלם דפוס מספרים.','📊','זיהוי דפוסים','pattern',{type:'number',difficulty:'medium',totalQ:10}))
-games.push(g('pattern-color','דפוס צבעים','השלם דפוס צבעים.','🎨','זיהוי דפוסים','pattern',{type:'color',difficulty:'easy',totalQ:10}))
-games.push(g('pattern-shape','דפוס צורות','השלם דפוס צורות.','🔷','זיהוי דפוסים','pattern',{type:'shape',difficulty:'easy',totalQ:10}))
-games.push(g('pattern-alternating','דפוס מתחלף','זהה דפוס מתחלף.','🔀','זיהוי דפוסים','pattern',{type:'alternating',difficulty:'medium',totalQ:10}))
-games.push(g('pattern-skip','דפוס דילוג','דפוס עם דילוגים.','⏭️','זיהוי דפוסים','pattern',{type:'skip',difficulty:'medium',totalQ:10}))
-games.push(g('pattern-double','דפוס כפול','דפוס עם שתי חוקיות.','🔀','זיהוי דפוסים','pattern',{type:'double',difficulty:'hard',totalQ:8}))
-games.push(g('pattern-letter','דפוס אותיות','השלם דפוס אותיות.','🔤','זיהוי דפוסים','pattern',{type:'letter',difficulty:'easy',totalQ:10}))
-games.push(g('pattern-missing','חסר בדפוס','מצא איבר חסר.','❓','זיהוי דפוסים','pattern',{type:'missing',difficulty:'medium',totalQ:10}))
-games.push(g('pattern-progression','תרדמת','השלם תרדמת מספרים.','📈','זיהוי דפוסים','pattern',{type:'progression',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-num-easy','׳“׳₪׳•׳¡ ׳׳¡׳₪׳¨׳™׳ ׳§׳','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳₪׳©׳•׳˜.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'number',difficulty:'easy',totalQ:10}))
+games.push(g('pattern-num-med','׳“׳₪׳•׳¡ ׳׳¡׳₪׳¨׳™׳','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳׳¡׳₪׳¨׳™׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'number',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-color','׳“׳₪׳•׳¡ ׳¦׳‘׳¢׳™׳','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳¦׳‘׳¢׳™׳.','נ¨','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'color',difficulty:'easy',totalQ:10}))
+games.push(g('pattern-shape','׳“׳₪׳•׳¡ ׳¦׳•׳¨׳•׳×','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳¦׳•׳¨׳•׳×.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'shape',difficulty:'easy',totalQ:10}))
+games.push(g('pattern-alternating','׳“׳₪׳•׳¡ ׳׳×׳—׳׳£','׳–׳”׳” ׳“׳₪׳•׳¡ ׳׳×׳—׳׳£.','נ”€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'alternating',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-skip','׳“׳₪׳•׳¡ ׳“׳™׳׳•׳’','׳“׳₪׳•׳¡ ׳¢׳ ׳“׳™׳׳•׳’׳™׳.','ג­ן¸','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'skip',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-double','׳“׳₪׳•׳¡ ׳›׳₪׳•׳','׳“׳₪׳•׳¡ ׳¢׳ ׳©׳×׳™ ׳—׳•׳§׳™׳•׳×.','נ”€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'double',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-letter','׳“׳₪׳•׳¡ ׳׳•׳×׳™׳•׳×','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳׳•׳×׳™׳•׳×.','נ”₪','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'letter',difficulty:'easy',totalQ:10}))
+games.push(g('pattern-missing','׳—׳¡׳¨ ׳‘׳“׳₪׳•׳¡','׳׳¦׳ ׳׳™׳‘׳¨ ׳—׳¡׳¨.','ג“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'missing',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-progression','׳×׳¨׳“׳׳×','׳”׳©׳׳ ׳×׳¨׳“׳׳× ׳׳¡׳₪׳¨׳™׳.','נ“ˆ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'progression',difficulty:'medium',totalQ:10}))
 
 // WORD (14)
-games.push(g('word-scramble-easy','מילים מבולבלות קל','סדר מילים קלות.','📝','שפה','word',{difficulty:'easy',totalQ:12}))
-games.push(g('word-scramble-med','מילים מבולבלות','סדר מילים בעברית.','📝','שפה','word',{difficulty:'medium',totalQ:12}))
-games.push(g('word-scramble-hard','מילים מבולבלות קשה','סדר מילים קשות.','📝','שפה','word',{difficulty:'hard',totalQ:10}))
-games.push(g('word-missing','אות חסרה','מצא אות חסרה.','❓','שפה','word',{mode:'missing',totalQ:15}))
-games.push(g('word-rhyme','חרוזים','האם מילים נחרזות.','🎵','שפה','logic',{mode:'rhyme',totalQ:15}))
-games.push(g('word-opposite','הפכים','מצא הפך.','↔️','שפה','word',{mode:'opposite',totalQ:12}))
-games.push(g('word-category','קטגוריה','מיין לקטגוריות.','🏷️','שפה','logic',{mode:'category',totalQ:15}))
-games.push(g('word-beginning','התחלה','מילה שמתחילה באות.','🔤','שפה','word',{mode:'beginning',totalQ:12}))
-games.push(g('word-ending','סוף','מילה שמסתיימת באות.','🔚','שפה','word',{mode:'ending',totalQ:12}))
-games.push(g('word-longest','הארוכה','בחר מילה ארוכה.','📏','שפה','logic',{mode:'longest',totalQ:15}))
-games.push(g('word-anagram-3','אנגרם 3','סדר 3 אותיות.','🔡','שפה','word',{mode:'anagram',length:3,totalQ:15}))
-games.push(g('word-anagram-4','אנגרם 4','סדר 4 אותיות.','🔡','שפה','word',{mode:'anagram',length:4,totalQ:12}))
-games.push(g('word-anagram-5','אנגרם 5','סדר 5 אותיות.','🔡','שפה','word',{mode:'anagram',length:5,totalQ:10}))
-games.push(g('word-syllable','הברות','ספור הברות.','🔢','שפה','logic',{mode:'syllable',totalQ:15}))
+games.push(g('word-scramble-easy','׳׳™׳׳™׳ ׳׳‘׳•׳׳‘׳׳•׳× ׳§׳','׳¡׳“׳¨ ׳׳™׳׳™׳ ׳§׳׳•׳×.','נ“','׳©׳₪׳”','word',{difficulty:'easy',totalQ:12}))
+games.push(g('word-scramble-med','׳׳™׳׳™׳ ׳׳‘׳•׳׳‘׳׳•׳×','׳¡׳“׳¨ ׳׳™׳׳™׳ ׳‘׳¢׳‘׳¨׳™׳×.','נ“','׳©׳₪׳”','word',{difficulty:'medium',totalQ:12}))
+games.push(g('word-scramble-hard','׳׳™׳׳™׳ ׳׳‘׳•׳׳‘׳׳•׳× ׳§׳©׳”','׳¡׳“׳¨ ׳׳™׳׳™׳ ׳§׳©׳•׳×.','נ“','׳©׳₪׳”','word',{difficulty:'hard',totalQ:10}))
+games.push(g('word-missing','׳׳•׳× ׳—׳¡׳¨׳”','׳׳¦׳ ׳׳•׳× ׳—׳¡׳¨׳”.','ג“','׳©׳₪׳”','word',{mode:'missing',totalQ:15}))
+games.push(g('word-rhyme','׳—׳¨׳•׳–׳™׳','׳”׳׳ ׳׳™׳׳™׳ ׳ ׳—׳¨׳–׳•׳×.','נµ','׳©׳₪׳”','logic',{mode:'rhyme',totalQ:15}))
+games.push(g('word-opposite','׳”׳₪׳›׳™׳','׳׳¦׳ ׳”׳₪׳.','ג†”ן¸','׳©׳₪׳”','word',{mode:'opposite',totalQ:12}))
+games.push(g('word-category','׳§׳˜׳’׳•׳¨׳™׳”','׳׳™׳™׳ ׳׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ·ן¸','׳©׳₪׳”','logic',{mode:'category',totalQ:15}))
+games.push(g('word-beginning','׳”׳×׳—׳׳”','׳׳™׳׳” ׳©׳׳×׳—׳™׳׳” ׳‘׳׳•׳×.','נ”₪','׳©׳₪׳”','word',{mode:'beginning',totalQ:12}))
+games.push(g('word-ending','׳¡׳•׳£','׳׳™׳׳” ׳©׳׳¡׳×׳™׳™׳׳× ׳‘׳׳•׳×.','נ”','׳©׳₪׳”','word',{mode:'ending',totalQ:12}))
+games.push(g('word-longest','׳”׳׳¨׳•׳›׳”','׳‘׳—׳¨ ׳׳™׳׳” ׳׳¨׳•׳›׳”.','נ“','׳©׳₪׳”','logic',{mode:'longest',totalQ:15}))
+games.push(g('word-anagram-3','׳׳ ׳’׳¨׳ 3','׳¡׳“׳¨ 3 ׳׳•׳×׳™׳•׳×.','נ”¡','׳©׳₪׳”','word',{mode:'anagram',length:3,totalQ:15}))
+games.push(g('word-anagram-4','׳׳ ׳’׳¨׳ 4','׳¡׳“׳¨ 4 ׳׳•׳×׳™׳•׳×.','נ”¡','׳©׳₪׳”','word',{mode:'anagram',length:4,totalQ:12}))
+games.push(g('word-anagram-5','׳׳ ׳’׳¨׳ 5','׳¡׳“׳¨ 5 ׳׳•׳×׳™׳•׳×.','נ”¡','׳©׳₪׳”','word',{mode:'anagram',length:5,totalQ:10}))
+games.push(g('word-syllable','׳”׳‘׳¨׳•׳×','׳¡׳₪׳•׳¨ ׳”׳‘׳¨׳•׳×.','נ”¢','׳©׳₪׳”','logic',{mode:'syllable',totalQ:15}))
 
 // COLOR (8)
-games.push(g('color-name','שם הצבע','זהה שם הצבע.','🎨','עיבוד ויזואלי','colorChallenge',{mode:'name',totalQ:15}))
-games.push(g('color-match','התאמת צבע','האם המילה תואמת.','🎨','שליטה עצמית','colorChallenge',{mode:'match',totalQ:15}))
-games.push(g('color-mismatch','אי-התאמה','האם המילה לא תואמת.','🎭','שליטה עצמית','colorChallenge',{mode:'mismatch',totalQ:15}))
-games.push(g('color-count','ספירת צבעים','ספור צבעים.','🌈','קשב','counting',{mode:'color',totalQ:12}))
-games.push(g('color-find','מצא צבע','מצא צבע שונה.','🔍','ראייה פריפרית','focusFind',{mode:'color',totalQ:15}))
-games.push(g('color-sequence','רצף צבעים','זכור רצף צבעים.','🌈','זיכרון','memoryColors',{count:6,flashMs:1800}))
-games.push(g('color-shade','גוון','מצא גוון שונה.','👁️','הבחנה','focusFind',{mode:'shade',totalQ:15}))
-games.push(g('color-mix','ערבוב','תוצאת ערבוב צבעים.','🎨','ידע','logic',{mode:'colormix',totalQ:12}))
+games.push(g('color-name','׳©׳ ׳”׳¦׳‘׳¢','׳–׳”׳” ׳©׳ ׳”׳¦׳‘׳¢.','נ¨','׳¢׳™׳‘׳•׳“ ׳•׳™׳–׳•׳׳׳™','colorChallenge',{mode:'name',totalQ:15}))
+games.push(g('color-match','׳”׳×׳׳׳× ׳¦׳‘׳¢','׳”׳׳ ׳”׳׳™׳׳” ׳×׳•׳׳׳×.','נ¨','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','colorChallenge',{mode:'match',totalQ:15}))
+games.push(g('color-mismatch','׳׳™-׳”׳×׳׳׳”','׳”׳׳ ׳”׳׳™׳׳” ׳׳ ׳×׳•׳׳׳×.','נ­','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','colorChallenge',{mode:'mismatch',totalQ:15}))
+games.push(g('color-count','׳¡׳₪׳™׳¨׳× ׳¦׳‘׳¢׳™׳','׳¡׳₪׳•׳¨ ׳¦׳‘׳¢׳™׳.','נˆ','׳§׳©׳‘','counting',{mode:'color',totalQ:12}))
+games.push(g('color-find','׳׳¦׳ ׳¦׳‘׳¢','׳׳¦׳ ׳¦׳‘׳¢ ׳©׳•׳ ׳”.','נ”','׳¨׳׳™׳™׳” ׳₪׳¨׳™׳₪׳¨׳™׳×','focusFind',{mode:'color',totalQ:15}))
+games.push(g('color-sequence','׳¨׳¦׳£ ׳¦׳‘׳¢׳™׳','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳¦׳‘׳¢׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','memoryColors',{count:6,flashMs:1800}))
+games.push(g('color-shade','׳’׳•׳•׳','׳׳¦׳ ׳’׳•׳•׳ ׳©׳•׳ ׳”.','נ‘ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'shade',totalQ:15}))
+games.push(g('color-mix','׳¢׳¨׳‘׳•׳‘','׳×׳•׳¦׳׳× ׳¢׳¨׳‘׳•׳‘ ׳¦׳‘׳¢׳™׳.','נ¨','׳™׳“׳¢','logic',{mode:'colormix',totalQ:12}))
 
 // LOGIC (12)
-games.push(g('logic-true-false','נכון או לא','נכון או לא נכון.','✅','לוגיקה','logic',{mode:'truefalse',totalQ:15}))
-games.push(g('logic-heavier','מי כבד','מי כבד יותר.','⚖️','לוגיקה','logic',{mode:'heavier',totalQ:12}))
-games.push(g('logic-odd-num','שונה במספרים','מצא מספר שונה.','🔍','לוגיקה','focusFind',{mode:'oddNumber',totalQ:15}))
-games.push(g('logic-odd-shape','שונה בצורות','מצא צורה שונה.','🔍','לוגיקה','focusFind',{mode:'oddShape',totalQ:15}))
-games.push(g('logic-sort','מיון','ספר בסדר.','📊','לוגיקה','logic',{mode:'sort',totalQ:10}))
-games.push(g('logic-categorize','קטגוריזציה','מיין פריטים.','🏷️','לוגיקה','logic',{mode:'categorize',totalQ:12}))
-games.push(g('logic-math-riddle','חידת חשבון','חידות חשבון.','🧩','לוגיקה','logic',{mode:'riddle',totalQ:12}))
-games.push(g('logic-bigger-smaller','גדול או קטן','השווה מהר.','⚖️','לוגיקה','comparison',{totalQ:20}))
-games.push(g('logic-approx','הערכה','הערך תשובה.','🎯','לוגיקה','logic',{mode:'approx',totalQ:12}))
-games.push(g('logic-priority','סדר פעולות','סדר פעולות.','📐','לוגיקה','math',{mode:'priority',max:50,timePerQ:15,totalQ:10}))
-games.push(g('logic-sequence','סדר לוגי','הפריט הבא.','🔀','לוגיקה','pattern',{type:'logic',difficulty:'medium',totalQ:10}))
-games.push(g('logic-deduction','הסקה','הסק מנתונים.','🕵️','לוגיקה','logic',{mode:'deduction',totalQ:10}))
+games.push(g('logic-true-false','׳ ׳›׳•׳ ׳׳• ׳׳','׳ ׳›׳•׳ ׳׳• ׳׳ ׳ ׳›׳•׳.','ג…','׳׳•׳’׳™׳§׳”','logic',{mode:'truefalse',totalQ:15}))
+games.push(g('logic-heavier','׳׳™ ׳›׳‘׳“','׳׳™ ׳›׳‘׳“ ׳™׳•׳×׳¨.','ג–ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'heavier',totalQ:12}))
+games.push(g('logic-odd-num','׳©׳•׳ ׳” ׳‘׳׳¡׳₪׳¨׳™׳','׳׳¦׳ ׳׳¡׳₪׳¨ ׳©׳•׳ ׳”.','נ”','׳׳•׳’׳™׳§׳”','focusFind',{mode:'oddNumber',totalQ:15}))
+games.push(g('logic-odd-shape','׳©׳•׳ ׳” ׳‘׳¦׳•׳¨׳•׳×','׳׳¦׳ ׳¦׳•׳¨׳” ׳©׳•׳ ׳”.','נ”','׳׳•׳’׳™׳§׳”','focusFind',{mode:'oddShape',totalQ:15}))
+games.push(g('logic-sort','׳׳™׳•׳','׳¡׳₪׳¨ ׳‘׳¡׳“׳¨.','נ“','׳׳•׳’׳™׳§׳”','logic',{mode:'sort',totalQ:10}))
+games.push(g('logic-categorize','׳§׳˜׳’׳•׳¨׳™׳–׳¦׳™׳”','׳׳™׳™׳ ׳₪׳¨׳™׳˜׳™׳.','נ·ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'categorize',totalQ:12}))
+games.push(g('logic-math-riddle','׳—׳™׳“׳× ׳—׳©׳‘׳•׳','׳—׳™׳“׳•׳× ׳—׳©׳‘׳•׳.','נ§©','׳׳•׳’׳™׳§׳”','logic',{mode:'riddle',totalQ:12}))
+games.push(g('logic-bigger-smaller','׳’׳“׳•׳ ׳׳• ׳§׳˜׳','׳”׳©׳•׳•׳” ׳׳”׳¨.','ג–ן¸','׳׳•׳’׳™׳§׳”','comparison',{totalQ:20}))
+games.push(g('logic-approx','׳”׳¢׳¨׳›׳”','׳”׳¢׳¨׳ ׳×׳©׳•׳‘׳”.','נ¯','׳׳•׳’׳™׳§׳”','logic',{mode:'approx',totalQ:12}))
+games.push(g('logic-priority','׳¡׳“׳¨ ׳₪׳¢׳•׳׳•׳×','׳¡׳“׳¨ ׳₪׳¢׳•׳׳•׳×.','נ“','׳׳•׳’׳™׳§׳”','math',{mode:'priority',max:50,timePerQ:15,totalQ:10}))
+games.push(g('logic-sequence','׳¡׳“׳¨ ׳׳•׳’׳™','׳”׳₪׳¨׳™׳˜ ׳”׳‘׳.','נ”€','׳׳•׳’׳™׳§׳”','pattern',{type:'logic',difficulty:'medium',totalQ:10}))
+games.push(g('logic-deduction','׳”׳¡׳§׳”','׳”׳¡׳§ ׳׳ ׳×׳•׳ ׳™׳.','נ•µן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'deduction',totalQ:10}))
 
 // COUNTING (6)
-games.push(g('count-dots','ספירת נקודות','ספור נקודות.','🔵','קשב','counting',{mode:'dots',max:12,totalQ:15}))
-games.push(g('count-shapes','ספירת צורות','ספור צורות.','🔷','קשב','counting',{mode:'shapes',max:10,totalQ:15}))
-games.push(g('count-fast','ספירה מהירה','ספור מהר.','⚡','קשב','counting',{mode:'fast',max:15,totalQ:15}))
-games.push(g('count-grouped','ספירה קבוצתית','ספור קבוצות.','📦','קשב','counting',{mode:'grouped',max:20,totalQ:12}))
-games.push(g('count-compare','השוואת כמויות','איזו קבוצה גדולה.','⚖️','קשב','counting',{mode:'compare',totalQ:15}))
-games.push(g('count-remember','ספור וזכור','זכור ספירות.','🧠','זיכרון','counting',{mode:'remember',totalQ:10}))
+games.push(g('count-dots','׳¡׳₪׳™׳¨׳× ׳ ׳§׳•׳“׳•׳×','׳¡׳₪׳•׳¨ ׳ ׳§׳•׳“׳•׳×.','נ”µ','׳§׳©׳‘','counting',{mode:'dots',max:12,totalQ:15}))
+games.push(g('count-shapes','׳¡׳₪׳™׳¨׳× ׳¦׳•׳¨׳•׳×','׳¡׳₪׳•׳¨ ׳¦׳•׳¨׳•׳×.','נ”·','׳§׳©׳‘','counting',{mode:'shapes',max:10,totalQ:15}))
+games.push(g('count-fast','׳¡׳₪׳™׳¨׳” ׳׳”׳™׳¨׳”','׳¡׳₪׳•׳¨ ׳׳”׳¨.','ג¡','׳§׳©׳‘','counting',{mode:'fast',max:15,totalQ:15}))
+games.push(g('count-grouped','׳¡׳₪׳™׳¨׳” ׳§׳‘׳•׳¦׳×׳™׳×','׳¡׳₪׳•׳¨ ׳§׳‘׳•׳¦׳•׳×.','נ“¦','׳§׳©׳‘','counting',{mode:'grouped',max:20,totalQ:12}))
+games.push(g('count-compare','׳”׳©׳•׳•׳׳× ׳›׳׳•׳™׳•׳×','׳׳™׳–׳• ׳§׳‘׳•׳¦׳” ׳’׳“׳•׳׳”.','ג–ן¸','׳§׳©׳‘','counting',{mode:'compare',totalQ:15}))
+games.push(g('count-remember','׳¡׳₪׳•׳¨ ׳•׳–׳›׳•׳¨','׳–׳›׳•׳¨ ׳¡׳₪׳™׳¨׳•׳×.','נ§ ','׳–׳™׳›׳¨׳•׳','counting',{mode:'remember',totalQ:10}))
 
 // SEQUENCE + TYPING + EXTRA (14)
-games.push(g('seq-letters','רצף אותיות','השלם רצף אותיות.','🔤','זיכרון','pattern',{type:'letter',difficulty:'easy',totalQ:12}))
-games.push(g('seq-numbers','רצף מספרים','השלם רצף מספרים.','🔢','זיכרון','pattern',{type:'number',difficulty:'easy',totalQ:12}))
-games.push(g('seq-tap-5','הקשה רצף 5','הקש 5 צעדים ברצף.','🔲','זיכרון','sequence',{length:5,speed:600}))
-games.push(g('seq-tap-7','הקשה רצף 7','הקש 7 צעדים ברצף.','🔲','זיכרון','sequence',{length:7,speed:550}))
-games.push(g('seq-tap-9','הקשה רצף 9','הקש 9 צעדים ברצף.','🔲','זיכרון','sequence',{length:9,speed:500}))
-games.push(g('seq-reverse-7','רצף הפוך 7','חזור בסדר הפוך.','🔄','זיכרון','sequence',{length:7,speed:600,reverse:true}))
-games.push(g('seq-missing-3','חסר 3','מצא חסר ברצף 3.','❓','זיכרון','pattern',{type:'missing',difficulty:'easy',totalQ:12}))
-games.push(g('typing-short','הקלדה קצרה','הקלד מילים קצרות.','⌨️','קואורדינציה','typing',{difficulty:'easy',totalWords:12}))
-games.push(g('typing-medium','הקלדה בינונית','הקלד מילים בינוניות.','⌨️','קואורדינציה','typing',{difficulty:'medium',totalWords:12}))
-games.push(g('typing-long','הקלדה ארוכה','הקלד מילים ארוכות.','⌨️','קואורדינציה','typing',{difficulty:'hard',totalWords:10}))
-games.push(g('focus-num','מצא מספר','מצא מספר מסוים.','🔍','קשב','focusFind',{mode:'number',totalQ:15}))
-games.push(g('focus-letter','מצא אות','מצא אות מסוימת.','🔍','קשב','focusFind',{mode:'letter',totalQ:15}))
-games.push(g('focus-vigilance','עירנות','לחץ רק על מטרה מסוימת.','👁️','קשב','focusFind',{mode:'vigilance',totalQ:20}))
-games.push(g('focus-inhibition','עיכוב','אל תלחץ על צבע אדום.','🛑','שליטה עצמית','focusFind',{mode:'inhibition',totalQ:20}))
+games.push(g('seq-letters','׳¨׳¦׳£ ׳׳•׳×׳™׳•׳×','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳×׳™׳•׳×.','נ”₪','׳–׳™׳›׳¨׳•׳','pattern',{type:'letter',difficulty:'easy',totalQ:12}))
+games.push(g('seq-numbers','׳¨׳¦׳£ ׳׳¡׳₪׳¨׳™׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳¡׳₪׳¨׳™׳.','נ”¢','׳–׳™׳›׳¨׳•׳','pattern',{type:'number',difficulty:'easy',totalQ:12}))
+games.push(g('seq-tap-5','׳”׳§׳©׳” ׳¨׳¦׳£ 5','׳”׳§׳© 5 ׳¦׳¢׳“׳™׳ ׳‘׳¨׳¦׳£.','נ”²','׳–׳™׳›׳¨׳•׳','sequence',{length:5,speed:600}))
+games.push(g('seq-tap-7','׳”׳§׳©׳” ׳¨׳¦׳£ 7','׳”׳§׳© 7 ׳¦׳¢׳“׳™׳ ׳‘׳¨׳¦׳£.','נ”²','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:550}))
+games.push(g('seq-tap-9','׳”׳§׳©׳” ׳¨׳¦׳£ 9','׳”׳§׳© 9 ׳¦׳¢׳“׳™׳ ׳‘׳¨׳¦׳£.','נ”²','׳–׳™׳›׳¨׳•׳','sequence',{length:9,speed:500}))
+games.push(g('seq-reverse-7','׳¨׳¦׳£ ׳”׳₪׳•׳ 7','׳—׳–׳•׳¨ ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:600,reverse:true}))
+games.push(g('seq-missing-3','׳—׳¡׳¨ 3','׳׳¦׳ ׳—׳¡׳¨ ׳‘׳¨׳¦׳£ 3.','ג“','׳–׳™׳›׳¨׳•׳','pattern',{type:'missing',difficulty:'easy',totalQ:12}))
+games.push(g('typing-short','׳”׳§׳׳“׳” ׳§׳¦׳¨׳”','׳”׳§׳׳“ ׳׳™׳׳™׳ ׳§׳¦׳¨׳•׳×.','ג¨ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{difficulty:'easy',totalWords:12}))
+games.push(g('typing-medium','׳”׳§׳׳“׳” ׳‘׳™׳ ׳•׳ ׳™׳×','׳”׳§׳׳“ ׳׳™׳׳™׳ ׳‘׳™׳ ׳•׳ ׳™׳•׳×.','ג¨ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{difficulty:'medium',totalWords:12}))
+games.push(g('typing-long','׳”׳§׳׳“׳” ׳׳¨׳•׳›׳”','׳”׳§׳׳“ ׳׳™׳׳™׳ ׳׳¨׳•׳›׳•׳×.','ג¨ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{difficulty:'hard',totalWords:10}))
+games.push(g('focus-num','׳׳¦׳ ׳׳¡׳₪׳¨','׳׳¦׳ ׳׳¡׳₪׳¨ ׳׳¡׳•׳™׳.','נ”','׳§׳©׳‘','focusFind',{mode:'number',totalQ:15}))
+games.push(g('focus-letter','׳׳¦׳ ׳׳•׳×','׳׳¦׳ ׳׳•׳× ׳׳¡׳•׳™׳׳×.','נ”','׳§׳©׳‘','focusFind',{mode:'letter',totalQ:15}))
+games.push(g('focus-vigilance','׳¢׳™׳¨׳ ׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳˜׳¨׳” ׳׳¡׳•׳™׳׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'vigilance',totalQ:20}))
+games.push(g('focus-inhibition','׳¢׳™׳›׳•׳‘','׳׳ ׳×׳׳—׳¥ ׳¢׳ ׳¦׳‘׳¢ ׳׳“׳•׳.','נ›‘','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','focusFind',{mode:'inhibition',totalQ:20}))
+
+// EXPERT BRAIN TRAINING GAMES ג€” N-Back (Working Memory / Fluid Intelligence) ג€” Jaeggi et al. (2008)
+games.push(g('nback-digits-1','N-Back 1 ׳¡׳₪׳¨׳•׳×','׳–׳”׳” ׳¡׳₪׳¨׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 1. ׳׳—׳§׳¨׳™׳ ׳׳¨׳׳™׳ ׳©׳׳™׳׳•׳ N-Back ׳׳©׳₪׳¨ ׳׳× ׳”׳׳™׳ ׳˜׳׳™׳’׳ ׳¦׳™׳” ׳”׳ ׳•׳–׳׳™׳×.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:1,totalQ:20,mode:'digits'}))
+games.push(g('nback-digits-2','N-Back 2 ׳¡׳₪׳¨׳•׳×','׳–׳”׳” ׳¡׳₪׳¨׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 2. ׳׳‘׳—׳ N-Back ׳”׳•׳ ׳׳“׳“ ׳”׳–׳”׳‘ ׳׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳” ׳‘׳׳—׳§׳¨ ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'digits'}))
+games.push(g('nback-digits-3','N-Back 3 ׳¡׳₪׳¨׳•׳×','׳–׳”׳” ׳¡׳₪׳¨׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 3. ׳¨׳׳× ׳§׳•׳©׳™ ׳’׳‘׳•׳”׳” ׳©׳ N-Back ׳׳—׳–׳§׳× ׳׳× ׳—׳•׳׳× ׳”׳§׳“׳-׳׳¦׳—׳™׳×.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'digits'}))
+games.push(g('nback-colors-2','N-Back 2 ׳¦׳‘׳¢׳™׳','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— ׳©׳ 2. ׳׳™׳׳•׳ N-Back ׳¦׳‘׳¢׳™׳ ׳׳₪׳×׳— ׳¢׳™׳‘׳•׳“ ׳•׳™׳–׳•׳׳׳™ ׳•׳–׳™׳›׳¨׳•׳ ׳‘׳׳§׳‘׳™׳.','נ¨','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'colors'}))
+games.push(g('nback-letters-2','N-Back 2 ׳׳•׳×׳™׳•׳×','׳–׳”׳” ׳׳•׳×׳™׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 2. ׳׳©׳׳‘ ׳–׳™׳›׳¨׳•׳ ׳׳˜׳•׳•׳— ׳§׳¦׳¨ ׳¢׳ ׳¢׳™׳‘׳•׳“ ׳׳©׳•׳ ׳™.','נ”₪','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'letters'}))
+games.push(g('nback-dual-2','Dual N-Back 2','׳׳©׳™׳׳× Dual N-Back ג€” ׳¢׳•׳§׳‘ ׳׳—׳¨׳™ ׳©׳ ׳™ ׳׳׳“׳™׳ ׳‘׳•-׳–׳׳ ׳™׳×. ׳׳—׳§׳¨ Jaeggi ׳-2008 ׳”׳¨׳׳” ׳©׳™׳₪׳•׳¨ ׳©׳ 4 ׳ ׳§׳•׳“׳•׳× IQ.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'dual'}))
+
+// EXPERT ג€” Corsi Block Tapping (Spatial Memory) ג€” Corsi (1972)
+games.push(g('corsi-3x3-4','Corsi ׳¨׳©׳× 3x4','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 4 ׳¨׳™׳‘׳•׳¢׳™׳ ׳‘׳¨׳©׳× 3x3. ׳׳‘׳•׳¡׳¡ ׳¢׳ ׳׳‘׳—׳ Corsi ג€” ׳׳“׳“ ׳׳¨׳—׳‘׳™ ׳׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:4,grid:3}))
+games.push(g('corsi-3x3-5','Corsi ׳¨׳©׳× 3x5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳¨׳™׳‘׳•׳¢׳™׳ ׳‘׳¨׳©׳× 3x3. ׳׳₪׳×׳— ׳׳× ׳”׳–׳™׳›׳¨׳•׳ ׳”׳׳¨׳—׳‘׳™ ׳”׳•׳•׳™׳–׳•׳׳׳™ ג€” ׳—׳™׳•׳ ׳™ ׳׳ ׳™׳•׳•׳˜ ׳•׳×׳₪׳™׳¡׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:3}))
+games.push(g('corsi-4x4-6','Corsi ׳¨׳©׳× 4x6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳¨׳™׳‘׳•׳¢׳™׳ ׳‘׳¨׳©׳× 4x4. ׳¨׳׳” ׳׳×׳§׳“׳׳× ׳©׳ Corsi ג€” ׳ ׳׳“׳“׳× ׳¢׳ ׳™׳“׳™ ׳׳“׳¢׳ ׳™ ׳ ׳•׳™׳¨׳•׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:4}))
+games.push(g('corsi-4x4-8','Corsi ׳¨׳©׳× 4x8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳¨׳™׳‘׳•׳¢׳™׳ ׳‘׳¨׳©׳× 4x4. ׳§׳™׳‘׳•׳׳× ׳”׳¡׳₪׳׳ ׳”׳׳¨׳—׳‘׳™ ׳”׳׳§׳¡׳™׳׳׳™׳× ג€” ׳׳׳׳¥ ׳׳× ׳”׳§׳•׳¨׳˜׳§׳¡ ׳”׳§׳“׳-׳׳¦׳—׳™.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:4}))
+
+// EXPERT ג€” Task Switching (Cognitive Flexibility) ג€” Rogers & Monsell (1995)
+games.push(g('taskswitch-even','׳׳¢׳‘׳¨ ׳–׳•׳’׳™/׳’׳“׳•׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳–׳•׳’׳™ ׳׳–׳™׳”׳•׳™ ׳’׳“׳•׳ ׳-10. ׳׳•׳“׳“ ׳׳× ׳¢׳׳•׳× ׳”׳׳¢׳‘׳¨ ג€” ׳”׳׳—׳™׳¨ ׳”׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™ ׳©׳ ׳”׳—׳׳₪׳× ׳׳©׳™׳׳•׳×.','נ”„','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20}))
+games.push(g('taskswitch-fast','׳׳¢׳‘׳¨ ׳׳”׳™׳¨','׳׳¢׳‘׳¨ ׳׳©׳™׳׳•׳× ׳׳”׳™׳¨. ׳”׳׳¦׳× ׳׳¢׳‘׳¨׳™ ׳׳©׳™׳׳•׳× ׳׳©׳₪׳¨׳× ׳©׳׳™׳˜׳” ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳× ׳‘׳—׳™׳™׳ ׳”׳™׳•׳׳™׳•׳׳™׳™׳.','ג¡','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:30}))
+games.push(g('taskswitch-color-shape','׳¦׳‘׳¢ ׳׳• ׳¦׳•׳¨׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¦׳‘׳¢ ׳׳–׳™׳”׳•׳™ ׳¦׳•׳¨׳”. ׳׳•׳“׳“ ׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳× ג€” ׳”׳™׳›׳•׳׳× ׳׳”׳×׳׳™׳ ׳׳× ׳”׳׳¡׳˜׳¨׳˜׳’׳™׳” ׳׳׳¦׳‘.','נ¨','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:25}))
+
+// EXPERT ג€” Visual Search (Selective Attention) ג€” Treisman & Gelade (1980)
+games.push(g('vissearch-t','׳—׳™׳₪׳•׳© T','׳׳¦׳ ׳׳× ׳”׳׳•׳× T ׳‘׳™׳ L-׳™׳. ׳׳‘׳•׳¡׳¡ ׳¢׳ Feature Integration Theory ג€” ׳—׳™׳₪׳•׳© ׳×׳›׳•׳ ׳•׳× ׳׳¢׳•׳׳× ׳—׳™׳₪׳•׳© ׳§׳•׳ ׳’׳³׳•׳ ׳§׳¦׳™׳”.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:15,distractors:15}))
+games.push(g('vissearch-x','׳—׳™׳₪׳•׳© X','׳׳¦׳ ׳׳× ׳”׳׳•׳× X ׳‘׳™׳ V-׳™׳ ׳•-Z-׳™׳. ׳—׳™׳₪׳•׳© ׳₪׳•׳₪-׳׳׳•׳˜ ׳₪׳©׳•׳˜ ג€” ׳—׳•׳©׳£ ׳׳× ׳׳ ׳’׳ ׳•׳ ׳”׳§׳©׳‘ ׳”׳₪׳¨׳”-׳׳˜׳ ׳ ׳˜׳™׳‘׳™.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:15,distractors:20}))
+games.push(g('vissearch-o','׳—׳™׳₪׳•׳© O','׳׳¦׳ O ׳‘׳™׳ Q-׳™׳. ׳“׳•׳¨׳© ׳—׳™׳₪׳•׳© ׳§׳•׳ ׳’׳³׳•׳ ׳§׳¦׳™׳” ג€” ׳¢׳™׳‘׳•׳“ ׳¡׳“׳¨׳×׳™ ׳©׳ ׳׳¡׳₪׳¨ ׳×׳›׳•׳ ׳•׳× ׳‘׳׳§׳‘׳™׳.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:15,distractors:25}))
+games.push(g('vissearch-hard','׳—׳™׳₪׳•׳© ׳§׳©׳”','׳׳¦׳ ׳׳× ׳”׳™׳¢׳“ ׳‘׳™׳ 30 ׳׳₪׳¨׳™׳¢׳™׳. ׳¨׳׳” ׳׳×׳§׳“׳׳× ג€” ׳׳•׳“׳“׳× ׳׳× ׳¡׳™׳‘׳•׳׳× ׳”׳§׳©׳‘ ׳”׳¡׳׳§׳˜׳™׳‘׳™ ׳‘׳׳—׳¥.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:12,distractors:30}))
+
+// EXPERT ג€” Go/No-Go (Inhibition Control) ג€” Continuous Performance Test (CPT)
+games.push(g('gongo-basic','Go / No-Go','׳׳—׳¥ ׳¨׳§ ׳›׳׳©׳¨ ׳¨׳•׳׳™׳ Go. ׳׳‘׳—׳ CPT ג€” ׳׳•׳“׳“ ׳§׳©׳‘ ׳׳×׳׳©׳ ׳•׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳” ׳‘׳™׳׳“׳™׳ ׳•׳‘׳׳‘׳•׳’׳¨׳™׳.','ג‹','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20}))
+games.push(g('gongo-fast','Go / No-Go ׳׳”׳™׳¨','׳’׳¨׳¡׳” ׳׳”׳™׳¨׳” ׳¢׳ ׳₪׳—׳•׳× ׳–׳׳ ׳×׳’׳•׳‘׳”. ׳׳׳׳ ׳׳× ׳׳¢׳’׳ ׳”׳¢׳¦׳™׳¨׳” ׳”׳§׳“׳-׳׳¦׳—׳™-׳‘׳–׳׳™ ׳‘׳¨׳§׳”.','ג‹','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:30}))
+games.push(g('gongo-color','Go / No-Go ׳¦׳‘׳¢','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¦׳‘׳¢ ׳׳¡׳•׳™׳. ׳׳©׳׳‘ ׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™ ׳¢׳ ׳׳ ׳’׳ ׳•׳ ׳¢׳™׳›׳•׳‘ ג€” ׳‘׳“׳•׳§ ׳¢׳¦׳׳™.','נ¨','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:25}))
+
+// EXPERT ג€” Dual Task (Divided Attention)
+games.push(g('dualtask-basic','׳׳©׳™׳׳” ׳›׳₪׳•׳׳”','׳‘׳¦׳¢ ׳©׳×׳™ ׳׳©׳™׳׳•׳× ׳‘׳•-׳–׳׳ ׳™׳×. ׳׳•׳“׳“ ׳׳× ׳™׳›׳•׳׳× ׳—׳׳•׳§׳× ׳”׳§׳©׳‘ ג€” ׳—׳™׳•׳ ׳™ ׳׳ ׳”׳™׳’׳” ׳•׳¨׳™׳‘׳•׳™ ׳׳©׳™׳׳•׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:15}))
+games.push(g('dualtask-hard','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳§׳©׳”','׳’׳¨׳¡׳” ׳׳×׳§׳“׳׳× ׳©׳ Dual Task. ׳“׳•׳¨׳© ׳¢׳™׳‘׳•׳“ ׳׳§׳‘׳™׳ ׳©׳ ׳©׳ ׳™ ׳׳¡׳׳•׳׳™׳ ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳™׳.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:20}))
+
+// EXPERT ג€” Mental Rotation (Spatial Reasoning) ג€” Shepard & Metzler (1971)
+games.push(g('mentrot-easy','׳¡׳™׳‘׳•׳‘ ׳׳ ׳˜׳׳™ ׳§׳','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳–׳”׳•׳× ׳׳¡׳•׳‘׳‘׳•׳×. ׳׳—׳§׳¨ Shepard & Metzler ׳”׳¨׳׳” ׳©׳¡׳™׳‘׳•׳‘ ׳׳ ׳˜׳׳™ ׳¢׳•׳§׳‘ ׳׳—׳¨׳™ ׳–׳׳ ׳¡׳™׳‘׳•׳‘ ׳₪׳™׳–׳™.','נ”„','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:15}))
+games.push(g('mentrot-hard','׳¡׳™׳‘׳•׳‘ ׳׳ ׳˜׳׳™ ׳§׳©׳”','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳׳¡׳•׳‘׳‘׳•׳× ׳‘׳–׳•׳•׳™׳•׳× ׳§׳©׳•׳×. ׳׳₪׳×׳— ׳׳× ׳”׳׳¢׳¨׳›׳× ׳”׳“׳•׳¨׳¡׳•-׳׳–׳’׳™׳×׳™׳× ג€” ׳׳—׳¨׳׳™׳× ׳¢׳ ׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×.','נ”„','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:20}))
+
+// EXPERT ג€” Stop Signal (Response Inhibition) ג€” Logan (1994)
+games.push(g('stopsignal-basic','׳¡׳™׳׳ ׳¢׳¦׳•׳¨','׳”׳’׳‘ ׳‘׳׳”׳™׳¨׳•׳× ג€” ׳׳ ׳¢׳¦׳•׳¨ ׳›׳׳©׳¨ ׳¨׳•׳׳™׳ ׳׳“׳•׳. ׳׳•׳“׳“ ׳׳× ׳׳”׳™׳¨׳•׳× ׳׳ ׳’׳ ׳•׳ ׳”׳¢׳¦׳™׳¨׳” ׳‘׳׳•׳—.','נ›‘','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20}))
+games.push(g('stopsignal-fast','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳”׳™׳¨','׳’׳¨׳¡׳” ׳׳”׳™׳¨׳” ג€” ׳₪׳—׳•׳× ׳–׳׳ ׳׳¢׳¦׳•׳¨. ׳׳•׳“׳“׳× ׳׳× ׳’׳‘׳•׳ ׳”׳™׳›׳•׳׳× ׳׳”׳₪׳¡׳™׳§ ׳₪׳¢׳•׳׳” ׳©׳›׳‘׳¨ ׳”׳—׳׳”.','נ›‘','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:25}))
+
+// EXPERT ג€” Flanker Task (Attention Filtering) ג€” Eriksen & Eriksen (1974)
+games.push(g('flanker-basic','׳׳©׳™׳׳× ׳₪׳׳ ׳§׳¨','׳–׳”׳” ׳׳× ׳›׳™׳•׳•׳ ׳”׳—׳¥ ׳”׳׳¨׳›׳–׳™. ׳”׳—׳™׳¦׳™׳ ׳”׳׳§׳™׳₪׳™׳ ׳™׳›׳•׳׳™׳ ׳׳”׳×׳ ׳’׳“ ׳׳• ׳׳”׳×׳׳™׳. ׳׳•׳“׳“ ׳₪׳™׳׳˜׳¨׳¦׳™׳” ׳©׳ ׳׳₪׳¨׳™׳¢׳™׳.','ג¡ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20}))
+games.push(g('flanker-hard','׳₪׳׳ ׳§׳¨ ׳§׳©׳”','׳’׳¨׳¡׳” ׳׳×׳§׳“׳׳× ג€” ׳₪׳—׳•׳× ׳”׳‘׳“׳׳™׳ ׳‘׳™׳ ׳×׳ ׳׳™׳. ׳׳₪׳×׳— ׳׳× ׳™׳›׳•׳׳× ׳”׳”׳×׳¢׳׳׳•׳× ׳׳’׳™׳¨׳•׳™׳™׳ ׳׳¨׳¢׳™׳©׳™׳.','ג¡ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:25}))
+
+// EXPERT ג€” Keep Track (Working Memory Updating) ג€” Yntema (1963)
+games.push(g('keeptrack-3','׳׳¢׳§׳‘ 3 ׳§׳˜׳’׳•׳¨׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳׳—׳¨׳•׳ ׳‘-3 ׳§׳˜׳’׳•׳¨׳™׳•׳×. ׳׳•׳“׳“ ׳¢׳“׳›׳•׳ ׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳” ג€” ׳”׳™׳›׳•׳׳× ׳׳¢׳“׳›׳ ׳׳™׳“׳¢ ׳¨׳׳•׳•׳ ׳˜׳™.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:3}))
+games.push(g('keeptrack-4','׳׳¢׳§׳‘ 4 ׳§׳˜׳’׳•׳¨׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳׳—׳¨׳•׳ ׳‘-4 ׳§׳˜׳’׳•׳¨׳™׳•׳×. ׳¨׳׳” ׳׳×׳§׳“׳׳× ׳©׳ Keep Track ג€” ׳׳׳׳¥ ׳׳× ׳”׳§׳“׳-׳׳¦׳— ׳”׳“׳•׳¨׳¡׳•-׳׳˜׳¨׳׳™.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:4}))
+games.push(g('keeptrack-5','׳׳¢׳§׳‘ 5 ׳§׳˜׳’׳•׳¨׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳׳—׳¨׳•׳ ׳‘-5 ׳§׳˜׳’׳•׳¨׳™׳•׳×. ׳׳‘׳—׳ Keep Track ׳§׳׳׳¡׳™ ׳׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳” ׳¢׳ ׳¢׳“׳›׳•׳ ׳׳×׳׳©׳.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:10,categories:5}))
+
+// EXPERT ג€” Additional Math (Executive Functions)
+games.push(g('math-priority','׳¡׳“׳¨ ׳₪׳¢׳•׳׳•׳×','׳₪׳×׳•׳¨ ׳×׳¨׳’׳™׳׳™׳ ׳¢׳ ׳¡׳“׳¨ ׳₪׳¢׳•׳׳•׳×. ׳׳•׳“׳“ ׳™׳›׳•׳׳× ׳׳ ׳™׳₪׳•׳׳¦׳™׳” ׳׳ ׳˜׳׳™׳× ׳©׳ ׳›׳׳׳™׳ ג€” ׳—׳׳§ ׳׳”׳׳™׳ ׳˜׳׳™׳’׳ ׳¦׳™׳” ׳”׳ ׳•׳–׳׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'priority',max:20,timePerQ:12,totalQ:10}))
+games.push(g('math-square-expert','׳¨׳™׳‘׳•׳¢׳™׳ ׳׳×׳§׳“׳','׳—׳©׳‘ ׳¨׳™׳‘׳•׳¢׳™׳ ׳‘׳׳”׳™׳¨׳•׳×. ׳׳₪׳×׳—׳× ׳–׳™׳›׳¨׳•׳ ׳©׳‘׳‘׳™ ׳©׳ ׳˜׳‘׳׳׳•׳× ׳›׳₪׳ ג€” ׳™׳¡׳•׳“׳•׳× ׳—׳©׳‘׳•׳ ׳׳ ׳˜׳׳™.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'square',max:25,timePerQ:6,totalQ:15}))
+
+// EXPERT ג€” Advanced Pattern / Reasoning
+// EXPERT ג€” Advanced Memory
+// EXPERT ג€” Advanced Logic & Reasoning
+games.push(g('logic-riddle-expert','׳—׳™׳“׳•׳× ׳—׳›׳׳•׳× ׳׳×׳§׳“׳׳•׳×','׳₪׳×׳•׳¨ ׳—׳™׳“׳•׳× ׳׳•׳’׳™׳•׳× ׳׳₪׳•׳¨׳¡׳׳•׳×. ׳׳₪׳×׳—׳•׳× ׳—׳©׳™׳‘׳” ׳”׳™׳₪׳•׳×׳˜׳™׳×-׳“׳“׳•׳§׳˜׳™׳‘׳™׳× ג€” ׳׳™׳•׳׳ ׳•׳× ׳‘׳¡׳™׳¡׳™׳× ׳‘׳׳“׳¢.','נ§©','׳׳•׳’׳™׳§׳”','logic',{mode:'riddle',totalQ:15}))
+
+// EXPERT ג€” Reaction & Speed (Processing Speed)
+games.push(g('reaction-shape-expert','׳×׳’׳•׳‘׳× ׳¦׳•׳¨׳” ׳׳×׳§׳“׳׳×','׳׳—׳¥ ׳›׳׳©׳¨ ׳¦׳•׳¨׳” ׳׳¡׳•׳™׳׳× ׳׳•׳₪׳™׳¢׳”. ׳׳©׳׳‘׳× ׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳ ׳¢׳ ׳׳”׳™׳¨׳•׳× ׳×׳’׳•׳‘׳” ׳׳•׳˜׳•׳¨׳™׳×.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{}))
+
+// EXPERT ג€” Advanced Focus
+games.push(g('focus-conjunction','׳—׳™׳₪׳•׳© ׳§׳•׳ ׳’׳³׳•׳ ׳§׳¦׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳¢׳ ׳©׳™׳׳•׳‘ ׳©׳ ׳©׳×׳™ ׳×׳›׳•׳ ׳•׳×. ׳׳•׳“׳“ ׳—׳™׳₪׳•׳© ׳§׳•׳ ׳’׳³׳•׳ ׳§׳¦׳™׳” ג€” ׳“׳•׳¨׳© ׳§׳©׳‘ ׳׳׳•׳§׳“ ׳•׳¡׳“׳¨׳×׳™.','נ”','׳§׳©׳‘ ׳׳׳•׳§׳“','focusFind',{mode:'conjunction',totalQ:15}))
+games.push(g('focus-sustained','׳§׳©׳‘ ׳׳×׳׳©׳','׳©׳׳•׳¨ ׳¢׳ ׳¨׳™׳›׳•׳– ׳׳׳•׳¨׳ ׳–׳׳. ׳׳•׳“׳“ ׳§׳©׳‘ ׳׳×׳׳©׳ (vigilance) ג€” ׳—׳™׳•׳ ׳™ ׳׳׳©׳™׳׳•׳× ׳׳•׳ ׳•׳˜׳•׳ ׳™׳•׳×.','נ‘ן¸','׳§׳©׳‘ ׳׳×׳׳©׳','focusFind',{mode:'sustained',totalQ:25}))
+
+// EXPERT ג€” Word & Language
+games.push(g('word-anagram-expert','׳׳ ׳’׳¨׳ ׳׳×׳§׳“׳','׳¡׳“׳¨ ׳׳•׳×׳™׳•׳× ׳׳‘׳•׳׳‘׳׳•׳×. ׳׳₪׳×׳—׳× ׳™׳›׳•׳׳× ׳׳ ׳™׳₪׳•׳׳¦׳™׳” ׳׳ ׳˜׳׳™׳× ׳©׳ ׳¦׳•׳¨׳•׳× ׳׳©׳•׳ ׳™׳•׳×.','נ§©','׳©׳₪׳”','word',{mode:'anagram',length:5,totalQ:15}))
+
+// EXPERT ג€” Advanced Sequence
+games.push(g('seq-alternating','׳¨׳¦׳£ ׳׳×׳—׳׳£','׳”׳©׳׳ ׳¨׳¦׳£ ׳¢׳ ׳“׳₪׳•׳¡ ׳׳×׳—׳׳£. ׳׳•׳“׳“ ׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳ ׳׳•׳¨׳›׳‘׳™׳ ג€” ׳—׳©׳™׳‘׳” ׳׳‘׳¡׳˜׳¨׳§׳˜׳™׳×.','נ”€','׳–׳™׳›׳¨׳•׳','pattern',{type:'alternating',difficulty:'medium',totalQ:12}))
+games.push(g('seq-double','׳¨׳¦׳£ ׳›׳₪׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¢׳ ׳›׳₪׳•׳׳•׳×. ׳׳₪׳×׳— ׳—׳©׳™׳‘׳” ׳™׳—׳¡׳™׳× ׳•׳—׳™׳–׳•׳™ ׳׳¡׳₪׳¨׳™ ג€” ׳׳™׳•׳׳ ׳•׳× ׳׳×׳׳˜׳™׳×.','נ”€','׳–׳™׳›׳¨׳•׳','pattern',{type:'double',difficulty:'medium',totalQ:12}))
+games.push(g('seq-skip','׳¨׳¦׳£ ׳“׳™׳׳•׳’','׳”׳©׳׳ ׳¨׳¦׳£ ׳¢׳ ׳“׳™׳׳•׳’ ׳§׳‘׳•׳¢. ׳׳•׳“׳“ ׳™׳›׳•׳׳× ׳׳–׳”׳•׳× ׳׳‘׳ ׳” ׳׳ ׳¨׳¦׳™׳£ ג€” ׳—׳©׳™׳‘׳” ׳׳׳’׳‘׳¨׳™׳×.','נ”€','׳–׳™׳›׳¨׳•׳','pattern',{type:'skip',difficulty:'hard',totalQ:10}))
+
+// EXPERT ג€” Comparison & Decision Making
+games.push(g('compare-fast','׳”׳©׳•׳•׳׳” ׳׳”׳™׳¨׳”','׳”׳—׳׳˜ ׳׳™ ׳’׳“׳•׳ ׳™׳•׳×׳¨ ׳‘׳׳”׳™׳¨׳•׳×. ׳׳•׳“׳“ ׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“ ׳׳¡׳₪׳¨׳™ ג€” ׳׳“׳“ ׳‘׳¡׳™׳¡׳™ ׳©׳ ׳¢׳™׳‘׳•׳“ ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{totalQ:25}))
+games.push(g('compare-equal','׳©׳•׳•׳™׳ ׳׳• ׳׳','׳”׳—׳׳˜ ׳׳ ׳©׳ ׳™ ׳׳¡׳₪׳¨׳™׳ ׳©׳•׳•׳™׳ ׳‘׳׳”׳™׳¨׳•׳×. ׳׳₪׳×׳—׳× ׳“׳™׳•׳§ ׳‘׳”׳©׳•׳•׳׳” ג€” ׳׳™׳•׳׳ ׳•׳× ׳—׳©׳‘׳•׳ ׳™׳×.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{totalQ:20}))
+
+// BULK ADDITION ג€” Math & Numbers
+games.push(g('math-time','׳—׳™׳©׳•׳‘ ׳©׳¢׳”','׳—׳©׳‘ ׳›׳׳” ׳©׳¢׳•׳× ׳¢׳‘׳¨׳• ׳׳• ׳™׳¢׳‘׳¨׳•.','נ•','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'time',timePerQ:12,totalQ:10}))
+games.push(g('math-money','׳—׳™׳©׳•׳‘ ׳›׳¡׳£','׳—׳©׳‘ ׳¢׳•׳“׳£ ׳•׳׳—׳™׳¨׳™׳.','נ’°','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'money',timePerQ:12,totalQ:10}))
+games.push(g('math-fractions','׳©׳‘׳¨׳™׳','׳”׳©׳•׳•׳” ׳•׳—׳‘׳¨ ׳©׳‘׳¨׳™׳ ׳₪׳©׳•׳˜׳™׳.','ֲ½','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'fraction',timePerQ:15,totalQ:10}))
+games.push(g('math-decimal','׳׳¡׳₪׳¨׳™׳ ׳¢׳©׳¨׳•׳ ׳™׳™׳','׳—׳©׳‘ ׳¢׳ ׳ ׳§׳•׳“׳” ׳¢׳©׳¨׳•׳ ׳™׳×.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'decimal',timePerQ:12,totalQ:10}))
+games.push(g('math-triple','׳—׳©׳‘׳•׳ ׳׳©׳•׳׳©','׳©׳׳•׳© ׳₪׳¢׳•׳׳•׳× ׳‘׳¨׳¦׳£.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{ops:['+','-','*'],max:20,timePerQ:15,totalQ:10}))
+games.push(g('math-avg','׳׳׳•׳¦׳¢','׳—׳©׳‘ ׳׳׳•׳¦׳¢ ׳©׳ 3ג€“4 ׳׳¡׳₪׳¨׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'avg',timePerQ:12,totalQ:10}))
+games.push(g('math-minmax','׳׳™׳ ׳™׳׳•׳/׳׳§׳¡׳™׳׳•׳','׳׳¦׳ ׳׳× ׳”׳’׳“׳•׳ ׳׳• ׳”׳§׳˜׳ ׳‘׳§׳‘׳•׳¦׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'minmax',timePerQ:10,totalQ:12}))
+games.push(g('math-double','׳›׳₪׳•׳׳”','׳—׳©׳‘ ׳›׳₪׳•׳׳” ׳©׳ ׳׳¡׳₪׳¨׳™׳.','ג–ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'double',timePerQ:10,totalQ:12}))
+games.push(g('math-half','׳—׳¦׳™','׳—׳©׳‘ ׳—׳¦׳™ ׳׳׳¡׳₪׳¨.','ֲ½','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'half',timePerQ:8,totalQ:12}))
+games.push(g('math-round','׳¢׳™׳’׳•׳','׳¢׳’׳ ׳׳¡׳₪׳¨׳™׳ ׳׳¢׳©׳¨׳•׳× ׳”׳§׳¨׳•׳‘׳”.','ג­•','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'round',timePerQ:8,totalQ:12}))
+
+// BULK ADDITION ג€” Memory
+games.push(g('mem-digits-12','׳–׳™׳›׳¨׳•׳ 12 ׳¡׳₪׳¨׳•׳×','׳–׳›׳•׳¨ 12 ׳¡׳₪׳¨׳•׳×.','נ”¢','׳–׳™׳›׳¨׳•׳ ׳¡׳₪׳¨׳×׳™','memoryDigits',{count:12,flashMs:3000}))
+games.push(g('mem-letters-8','׳–׳™׳›׳¨׳•׳ 8 ׳׳•׳×׳™׳•׳×','׳–׳›׳•׳¨ 8 ׳׳•׳×׳™׳•׳×.','נ” ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryDigits',{count:8,flashMs:2000,mode:'letters'}))
+games.push(g('mem-colors-10','׳–׳™׳›׳¨׳•׳ 10 ׳¦׳‘׳¢׳™׳','׳–׳›׳•׳¨ 10 ׳¦׳‘׳¢׳™׳.','נ¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:10,flashMs:2500}))
+games.push(g('mem-mixed-5','׳–׳™׳›׳¨׳•׳ ׳׳¢׳•׳¨׳‘ 5','׳–׳›׳•׳¨ ׳¡׳₪׳¨׳•׳× ׳•׳׳•׳×׳™׳•׳× ׳‘׳™׳—׳“.','נ§©','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','memoryDigits',{count:5,flashMs:2000,mode:'mixed'}))
+games.push(g('mem-reverse-7','׳¨׳¦׳£ ׳”׳₪׳•׳ 7','׳—׳–׳•׳¨ ׳¢׳ 7 ׳¦׳¢׳“׳™׳ ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','sequence',{length:7,speed:550,reverse:true}))
+games.push(g('mem-reverse-9','׳¨׳¦׳£ ׳”׳₪׳•׳ 9','׳—׳–׳•׳¨ ׳¢׳ 9 ׳¦׳¢׳“׳™׳ ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','sequence',{length:9,speed:500,reverse:true}))
+
+// BULK ADDITION ג€” Pattern & Logic
+games.push(g('pattern-num-hard','׳“׳₪׳•׳¡ ׳׳¡׳₪׳¨׳™׳ ׳§׳©׳”','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳׳¡׳₪׳¨׳™׳ ׳׳•׳¨׳›׳‘.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'number',difficulty:'hard',totalQ:10}))
+games.push(g('pattern-color-hard','׳“׳₪׳•׳¡ ׳¦׳‘׳¢׳™׳ ׳§׳©׳”','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳¦׳‘׳¢׳™׳ ׳׳•׳¨׳›׳‘.','נ¨','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'color',difficulty:'hard',totalQ:10}))
+games.push(g('pattern-shape-hard','׳“׳₪׳•׳¡ ׳¦׳•׳¨׳•׳× ׳§׳©׳”','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳¦׳•׳¨׳•׳× ׳׳•׳¨׳›׳‘.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'shape',difficulty:'hard',totalQ:10}))
+games.push(g('pattern-triple','׳“׳₪׳•׳¡ ׳׳©׳•׳׳©','׳“׳₪׳•׳¡ ׳¢׳ ׳©׳׳•׳©׳” ׳—׳•׳§׳™׳.','נ”€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'triple',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-fib','׳₪׳™׳‘׳•׳ ׳׳¦׳³׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳™׳‘׳•׳ ׳׳¦׳³׳™.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'fibonacci',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-geo','׳“׳₪׳•׳¡ ׳’׳׳•׳׳˜׳¨׳™','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳›׳₪׳•׳׳•׳× ׳’׳׳•׳׳˜׳¨׳™׳•׳×.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'geometric',difficulty:'medium',totalQ:10}))
+games.push(g('logic-deduction-hard','׳”׳¡׳§׳” ׳§׳©׳”','׳”׳¡׳§ ׳׳ ׳×׳•׳ ׳™׳ ׳׳•׳¨׳›׳‘׳™׳.','נ•µן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'deduction',totalQ:12}))
+games.push(g('logic-grid','׳׳•׳’׳™׳§׳” ׳’׳¨׳™׳“','׳׳׳ ׳˜׳‘׳׳× ׳׳•׳’׳™׳§׳” ׳₪׳©׳•׳˜׳”.','נ“','׳׳•׳’׳™׳§׳”','logic',{mode:'grid',totalQ:8}))
+games.push(g('logic-truth','׳˜׳‘׳׳× ׳׳׳×','׳”׳¢׳¨׳ ׳׳ ׳˜׳¢׳ ׳” ׳×׳׳™׳“ ׳ ׳›׳•׳ ׳”.','ג…','׳׳•׳’׳™׳§׳”','logic',{mode:'truth',totalQ:12}))
+games.push(g('logic-riddle-hard','׳—׳™׳“׳•׳× ׳§׳©׳•׳×','׳₪׳×׳•׳¨ ׳—׳™׳“׳•׳× ׳׳•׳’׳™׳•׳× ׳§׳©׳•׳×.','נ§©','׳׳•׳’׳™׳§׳”','logic',{mode:'riddle',totalQ:12}))
+
+// BULK ADDITION ג€” Word & Language
+games.push(g('word-synonym','׳׳™׳׳™׳ ׳ ׳¨׳“׳₪׳•׳×','׳׳¦׳ ׳׳™׳׳” ׳ ׳¨׳“׳₪׳×.','נ”—','׳©׳₪׳”','word',{mode:'synonym',totalQ:12}))
+games.push(g('word-definition','׳”׳’׳“׳¨׳”','׳‘׳—׳¨ ׳׳× ׳”׳”׳’׳“׳¨׳” ׳”׳ ׳›׳•׳ ׳”.','נ“–','׳©׳₪׳”','word',{mode:'definition',totalQ:12}))
+games.push(g('word-compound','׳׳™׳׳™׳ ׳׳©׳•׳׳‘׳•׳×','׳—׳‘׳¨ ׳©׳×׳™ ׳׳™׳׳™׳ ׳׳׳™׳׳” ׳׳—׳×.','ג•','׳©׳₪׳”','word',{mode:'compound',totalQ:12}))
+games.push(g('word-palindrome','׳₪׳׳™׳ ׳“׳¨׳•׳','׳–׳”׳” ׳׳ ׳׳™׳׳” ׳”׳™׳ ׳₪׳׳™׳ ׳“׳¨׳•׳.','נ”','׳©׳₪׳”','word',{mode:'palindrome',totalQ:15}))
+games.push(g('word-prefix','׳§׳™׳“׳•׳׳×','׳”׳©׳׳ ׳׳™׳׳” ׳׳₪׳™ ׳§׳™׳“׳•׳׳×.','ג•','׳©׳₪׳”','word',{mode:'prefix',totalQ:12}))
+games.push(g('word-suffix','׳¡׳™׳•׳׳×','׳”׳©׳׳ ׳׳™׳׳” ׳׳₪׳™ ׳¡׳™׳•׳׳×.','ג¡ן¸','׳©׳₪׳”','word',{mode:'suffix',totalQ:12}))
+games.push(g('word-syllable-hard','׳”׳‘׳¨׳•׳× ׳§׳©׳”','׳¡׳₪׳•׳¨ ׳”׳‘׳¨׳•׳× ׳‘׳׳™׳׳™׳ ׳׳¨׳•׳›׳•׳×.','נ”¢','׳©׳₪׳”','logic',{mode:'syllable',totalQ:15}))
+
+// BULK ADDITION ג€” Color & Visual
+games.push(g('color-name-hard','׳©׳ ׳”׳¦׳‘׳¢ ׳§׳©׳”','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳‘׳’׳•׳•׳ ׳™׳ ׳“׳•׳׳™׳.','נ¨','׳¢׳™׳‘׳•׳“ ׳•׳™׳–׳•׳׳׳™','colorChallenge',{mode:'name',difficulty:'hard',totalQ:12}))
+games.push(g('color-match-hard','׳”׳×׳׳׳× ׳¦׳‘׳¢ ׳§׳©׳”','׳”׳׳ ׳”׳׳™׳׳” ׳×׳•׳׳׳× ׳‘׳§׳•׳©׳™ ׳’׳‘׳•׳”.','נ¨','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','colorChallenge',{mode:'match',difficulty:'hard',totalQ:12}))
+games.push(g('color-shade-hard','׳’׳•׳•׳ ׳§׳©׳”','׳׳¦׳ ׳’׳•׳•׳ ׳©׳•׳ ׳” ׳׳׳•׳“ ׳“׳•׳׳”.','נ‘ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'shade',difficulty:'hard',totalQ:12}))
+games.push(g('color-mix-hard','׳¢׳¨׳‘׳•׳‘ ׳§׳©׳”','׳×׳•׳¦׳׳× ׳¢׳¨׳‘׳•׳‘ ׳©׳ 3 ׳¦׳‘׳¢׳™׳.','נ¨','׳™׳“׳¢','logic',{mode:'colormix',difficulty:'hard',totalQ:10}))
+
+// BULK ADDITION ג€” Counting & Focus
+games.push(g('count-moving','׳¡׳₪׳™׳¨׳× ׳ ׳¢׳™׳','׳¡׳₪׳•׳¨ ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳ ׳¢׳™׳.','נƒ','׳§׳©׳‘','counting',{mode:'moving',max:15,totalQ:10}))
+games.push(g('count-overlap','׳¡׳₪׳™׳¨׳× ׳—׳•׳₪׳₪׳™׳','׳¡׳₪׳•׳¨ ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳—׳•׳₪׳₪׳™׳.','נ”µ','׳§׳©׳‘','counting',{mode:'overlap',max:12,totalQ:10}))
+games.push(g('count-remember-hard','׳¡׳₪׳•׳¨ ׳•׳–׳›׳•׳¨ ׳§׳©׳”','׳–׳›׳•׳¨ 3 ׳¡׳₪׳™׳¨׳•׳× ׳‘׳¨׳¦׳£.','נ§ ','׳–׳™׳›׳¨׳•׳','counting',{mode:'remember',totalQ:8}))
+games.push(g('focus-pair','׳׳¦׳ ׳–׳•׳’','׳׳¦׳ ׳–׳•׳’׳•׳× ׳–׳”׳™׳ ׳‘׳¨׳©׳×.','נ‘¯','׳§׳©׳‘','focusFind',{mode:'pair',totalQ:12}))
+games.push(g('focus-duplicate','׳׳¦׳ ׳›׳₪׳•׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳©׳׳•׳₪׳™׳¢ ׳₪׳¢׳׳™׳™׳.','נ”','׳§׳©׳‘','focusFind',{mode:'duplicate',totalQ:12}))
+games.push(g('focus-missing-grid','׳—׳¡׳¨ ׳‘׳¨׳©׳×','׳׳¦׳ ׳׳¡׳₪׳¨ ׳—׳¡׳¨ ׳‘׳¨׳©׳×.','ג“','׳§׳©׳‘','focusFind',{mode:'missingGrid',totalQ:12}))
+games.push(g('focus-tracking-multi','׳׳¢׳§׳‘ ׳׳¨׳•׳‘׳”','׳¢׳§׳•׳‘ ׳׳—׳¨׳™ 3 ׳׳˜׳¨׳•׳× ׳‘׳•-׳–׳׳ ׳™׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'trackingMulti',totalQ:10}))
+
+// BULK ADDITION ג€” Reaction & Aim
+games.push(g('react-letter','׳×׳’׳•׳‘׳” ׳׳׳•׳×','׳׳—׳¥ ׳›׳׳©׳¨ ׳”׳׳•׳× ׳”׳׳™׳•׳¢׳“׳× ׳׳•׳₪׳™׳¢׳”.','נ”₪','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'letter'}))
+games.push(g('react-size','׳×׳’׳•׳‘׳” ׳׳’׳•׳“׳','׳׳—׳¥ ׳›׳׳©׳¨ ׳”׳¢׳™׳’׳•׳ ׳”׳’׳“׳•׳ ׳׳•׳₪׳™׳¢.','נ”µ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'size'}))
+games.push(g('aim-precision','׳“׳™׳•׳§','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳§׳˜׳ ׳” ׳‘׳׳¨׳—׳§ ׳’׳“׳•׳.','נ¯','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'precision',targets:15,targetSize:25}))
+games.push(g('aim-burst','׳₪׳¨׳¥','׳”׳§׳© ׳¢׳ ׳›׳׳” ׳׳˜׳¨׳•׳× ׳‘׳‘׳× ׳׳—׳×.','נ’¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'burst',targets:20,clusters:3}))
+games.push(g('aim-dodge','׳”׳×׳—׳׳§׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳™ ׳׳₪׳’׳•׳¢ ׳‘׳׳₪׳’׳¢׳™׳.','נ«','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'dodge',targets:15,distractors:10}))
+
+// BULK ADDITION ג€” Typing & Sequence
+games.push(g('typing-numbers','׳”׳§׳׳“׳× ׳׳¡׳₪׳¨׳™׳','׳”׳§׳׳“ ׳¨׳¦׳₪׳™ ׳׳¡׳₪׳¨׳™׳.','נ”¢','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'numbers',totalWords:15}))
+games.push(g('typing-sentences','׳”׳§׳׳“׳× ׳׳©׳₪׳˜׳™׳','׳”׳§׳׳“ ׳׳©׳₪׳˜׳™׳ ׳§׳¦׳¨׳™׳.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'sentences',totalWords:8}))
+games.push(g('typing-speed','׳׳”׳™׳¨׳•׳× ׳”׳§׳׳“׳”','׳”׳§׳׳“ ׳›׳׳” ׳©׳™׳•׳×׳¨ ׳׳™׳׳™׳ ׳‘׳“׳§׳”.','ג¡','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'speed',duration:60}))
+games.push(g('seq-11','׳¨׳¦׳£ 11','׳—׳–׳•׳¨ ׳¢׳ 11 ׳¦׳¢׳“׳™׳.','נ”²','׳–׳™׳›׳¨׳•׳','sequence',{length:11,speed:450}))
+games.push(g('seq-alternating-reverse','׳¨׳¦׳£ ׳׳×׳—׳׳£ ׳”׳₪׳•׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳׳×׳—׳׳£ ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”€','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:600,reverse:true,alternating:true}))
+
+// BULK ADDITION ג€” Comparison & N-Back & Corsi
+games.push(g('compare-negative','׳”׳©׳•׳•׳׳” ׳©׳׳™׳׳™׳™׳','׳”׳©׳•׳•׳” ׳׳¡׳₪׳¨׳™׳ ׳©׳׳™׳׳™׳™׳.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'negative',totalQ:20}))
+games.push(g('compare-fraction','׳”׳©׳•׳•׳׳× ׳©׳‘׳¨׳™׳','׳”׳©׳•׳•׳” ׳©׳‘׳¨׳™׳ ׳‘׳׳”׳™׳¨׳•׳×.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'fraction',totalQ:15}))
+games.push(g('nback-digits-4','N-Back 4 ׳¡׳₪׳¨׳•׳×','׳–׳”׳” ׳¡׳₪׳¨׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 4.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:4,totalQ:20,mode:'digits'}))
+games.push(g('nback-shapes-2','N-Back 2 ׳¦׳•׳¨׳•׳×','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 2.','נ”·','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'shapes'}))
+games.push(g('nback-colors-3','N-Back 3 ׳¦׳‘׳¢׳™׳','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— ׳©׳ 3.','נ¨','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'colors'}))
+games.push(g('corsi-5x5-5','Corsi ׳¨׳©׳× 5x5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 5x5.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:5}))
+games.push(g('corsi-backward-4','Corsi ׳”׳₪׳•׳ 4','׳—׳–׳•׳¨ ׳¢׳ 4 ׳‘׳¨׳©׳× ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:4,grid:3,reverse:true}))
+games.push(g('corsi-3x3-7','Corsi ׳¨׳©׳× 3x7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 3x3.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:3}))
+
+// BULK ADDITION ג€” Visual Search & Go/No-Go & Stop Signal
+games.push(g('vissearch-conjunction','׳—׳™׳₪׳•׳© ׳§׳•׳ ׳’׳³׳•׳ ׳§׳¦׳™׳”','׳׳¦׳ ׳¦׳•׳¨׳” ׳‘׳¦׳‘׳¢ ׳׳¡׳•׳™׳ ׳‘׳™׳ ׳׳₪׳¨׳™׳¢׳™׳.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:12,distractors:20,mode:'conjunction'}))
+games.push(g('vissearch-popout','׳—׳™׳₪׳•׳© Pop-Out','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳•׳׳˜ ׳‘׳™׳ ׳׳₪׳¨׳™׳¢׳™׳.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:15,distractors:15,mode:'popout'}))
+games.push(g('gongo-numbers','Go/No-Go ׳׳¡׳₪׳¨׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳¡׳₪׳¨׳™׳ ׳–׳•׳’׳™׳™׳.','נ”¢','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'numbers'}))
+games.push(g('gongo-shapes','Go/No-Go ׳¦׳•׳¨׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¦׳•׳¨׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ”·','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'shapes'}))
+games.push(g('stopsignal-colors','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¦׳‘׳¢׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳”׳¦׳‘׳¢ ׳”׳׳“׳•׳ ׳׳•׳₪׳™׳¢.','נ›‘','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'colors'}))
+games.push(g('stopsignal-sounds','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¦׳׳™׳׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳”׳¦׳׳™׳ ׳”׳ ׳›׳•׳ ׳׳•׳₪׳™׳¢.','נ””','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'sounds'}))
+
+// BULK ADDITION ג€” Flanker & Keep Track & Mental Rotation & Task Switch & Dual Task
+games.push(g('flanker-colors','׳₪׳׳ ׳§׳¨ ׳¦׳‘׳¢׳™׳','׳–׳”׳” ׳׳× ׳”׳¦׳‘׳¢ ׳”׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ¨','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'colors'}))
+games.push(g('flanker-numbers','׳₪׳׳ ׳§׳¨ ׳׳¡׳₪׳¨׳™׳','׳–׳”׳” ׳׳× ׳”׳׳¡׳₪׳¨ ׳”׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”¢','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'numbers'}))
+games.push(g('keeptrack-6','׳׳¢׳§׳‘ 6 ׳§׳˜׳’׳•׳¨׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳׳—׳¨׳•׳ ׳‘-6 ׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:10,categories:6}))
+games.push(g('mentrot-mirror','׳¡׳™׳‘׳•׳‘ ׳׳ ׳˜׳׳™ ׳׳¨׳׳”','׳–׳”׳” ׳׳ ׳¦׳•׳¨׳” ׳”׳™׳ ׳×׳׳•׳ ׳× ׳׳¨׳׳”.','נ×','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:15,mode:'mirror'}))
+games.push(g('mentrot-3d','׳¡׳™׳‘׳•׳‘ ׳×׳׳×-׳׳׳“׳™','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳×׳׳×-׳׳׳“׳™׳•׳× ׳׳¡׳•׳‘׳‘׳•׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:12,mode:'3d'}))
+games.push(g('taskswitch-math','׳׳¢׳‘׳¨ ׳—׳©׳‘׳•׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳—׳™׳‘׳•׳¨ ׳׳›׳₪׳.','נ§®','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'math'}))
+games.push(g('taskswitch-memory','׳׳¢׳₪׳¨ ׳–׳™׳›׳¨׳•׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¦׳‘׳¢ ׳׳–׳™׳›׳¨׳•׳ ׳׳™׳§׳•׳.','נ§ ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'memory'}))
+games.push(g('dualtask-math-memory','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳—׳©׳‘׳•׳+׳–׳™׳›׳¨׳•׳','׳—׳©׳‘ ׳•׳–׳›׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:12,mode:'mathMemory'}))
+games.push(g('dualtask-reaction-pattern','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳×׳’׳•׳‘׳”+׳“׳₪׳•׳¡','׳”׳’׳‘ ׳•׳–׳”׳” ׳“׳₪׳•׳¡ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:12,mode:'reactionPattern'}))
+
+// BULK ADDITION 2 ג€” More Math Variants
+games.push(g('math-abs','׳¢׳¨׳ ׳׳•׳—׳׳˜','׳—׳©׳‘ ׳¢׳¨׳ ׳׳•׳—׳׳˜.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'abs',timePerQ:10,totalQ:12}))
+games.push(g('math-modulo','׳׳•׳“׳•׳׳•','׳—׳©׳‘ ׳©׳׳¨׳™׳× ׳׳—׳׳•׳§׳”.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'modulo',timePerQ:10,totalQ:12}))
+games.push(g('math-power','׳—׳–׳§׳•׳×','׳—׳©׳‘ ׳—׳–׳§׳•׳× ׳₪׳©׳•׳˜׳•׳×.','ג¡','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'power',timePerQ:12,totalQ:10}))
+games.push(g('math-factorial','׳¢׳¦׳¨׳×','׳—׳©׳‘ ׳¢׳¦׳¨׳× ׳¢׳“ 7.','ג—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'factorial',timePerQ:12,totalQ:10}))
+games.push(g('math-gcd','׳׳—׳׳§ ׳׳©׳•׳×׳£ ׳׳§׳¡׳™׳׳׳™','׳׳¦׳ ׳׳× ׳”-MCD.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'gcd',timePerQ:15,totalQ:10}))
+games.push(g('math-lcm','׳›׳₪׳•׳׳” ׳׳©׳•׳×׳₪׳× ׳׳™׳ ׳™׳׳׳™׳×','׳׳¦׳ ׳׳× ׳”-KMM.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'lcm',timePerQ:15,totalQ:10}))
+games.push(g('math-area','׳©׳˜׳—','׳—׳©׳‘ ׳©׳˜׳— ׳©׳ ׳¨׳™׳‘׳•׳¢/׳׳׳‘׳/׳׳©׳•׳׳©.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'area',timePerQ:12,totalQ:10}))
+games.push(g('math-perimeter','׳”׳™׳§׳£','׳—׳©׳‘ ׳”׳™׳§׳£ ׳©׳ ׳¦׳•׳¨׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'perimeter',timePerQ:12,totalQ:10}))
+games.push(g('math-percentage','׳׳—׳•׳– ׳׳×׳•׳','׳—׳©׳‘ ׳׳—׳•׳– ׳׳×׳•׳ ׳׳¡׳₪׳¨.','%','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'percentage',timePerQ:12,totalQ:12}))
+games.push(g('math-ratio','׳™׳—׳¡','׳₪׳©׳˜ ׳™׳—׳¡ ׳₪׳©׳•׳˜.','ג–ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ratio',timePerQ:12,totalQ:10}))
+
+// BULK ADDITION 2 ג€” Reaction Variants
+games.push(g('react-sound','׳×׳’׳•׳‘׳” ׳׳¦׳׳™׳','׳׳—׳¥ ׳›׳׳©׳¨ ׳©׳•׳׳¢׳™׳ ׳¦׳׳™׳ ׳׳¡׳•׳™׳.','נ””','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'sound'}))
+games.push(g('react-double-click','׳׳—׳™׳¦׳” ׳›׳₪׳•׳׳”','׳׳—׳¥ ׳₪׳¢׳׳™׳™׳ ׳‘׳׳”׳™׳¨׳•׳× ׳¢׳ ׳”׳׳˜׳¨׳”.','נ‘†','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'doubleClick'}))
+games.push(g('react-hold','׳׳—׳™׳¦׳” ׳׳׳•׳©׳›׳×','׳׳—׳¥ ׳•׳”׳—׳–׳§ ׳¢׳“ ׳©׳”׳׳•׳¨ ׳›׳‘׳”.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'hold'}))
+games.push(g('react-release','׳©׳—׳¨׳•׳¨','׳©׳—׳¨׳¨ ׳›׳©׳”׳׳•׳¨ ׳ ׳“׳׳§.','נ‘‹','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'release'}))
+
+// BULK ADDITION 2 ג€” Memory Variants
+games.push(g('mem-positions-4','׳–׳™׳›׳¨׳•׳ ׳׳™׳§׳•׳׳™׳ 4','׳–׳›׳•׳¨ 4 ׳׳™׳§׳•׳׳™׳ ׳‘׳¨׳©׳×.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','memoryColors',{count:4,flashMs:1500,mode:'positions'}))
+games.push(g('mem-positions-6','׳–׳™׳›׳¨׳•׳ ׳׳™׳§׳•׳׳™׳ 6','׳–׳›׳•׳¨ 6 ׳׳™׳§׳•׳׳™׳ ׳‘׳¨׳©׳×.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','memoryColors',{count:6,flashMs:2000,mode:'positions'}))
+games.push(g('mem-symbols-4','׳–׳™׳›׳¨׳•׳ ׳¡׳™׳׳ ׳™׳ 4','׳–׳›׳•׳¨ 4 ׳¡׳™׳׳ ׳™׳.','נ”£','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryDigits',{count:4,flashMs:1500,mode:'symbols'}))
+games.push(g('mem-symbols-6','׳–׳™׳›׳¨׳•׳ ׳¡׳™׳׳ ׳™׳ 6','׳–׳›׳•׳¨ 6 ׳¡׳™׳׳ ׳™׳.','נ”£','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryDigits',{count:6,flashMs:2000,mode:'symbols'}))
+games.push(g('mem-sound-3','׳–׳™׳›׳¨׳•׳ ׳¦׳׳™׳׳™׳ 3','׳–׳›׳•׳¨ 3 ׳¦׳׳™׳׳™׳ ׳׳₪׳™ ׳¡׳“׳¨.','נ””','׳–׳™׳›׳¨׳•׳ ׳©׳׳™׳¢׳×׳™','memoryColors',{count:3,flashMs:2500,mode:'sounds'}))
+games.push(g('mem-sound-5','׳–׳™׳›׳¨׳•׳ ׳¦׳׳™׳׳™׳ 5','׳–׳›׳•׳¨ 5 ׳¦׳׳™׳׳™׳ ׳׳₪׳™ ׳¡׳“׳¨.','נ””','׳–׳™׳›׳¨׳•׳ ׳©׳׳™׳¢׳×׳™','memoryColors',{count:5,flashMs:3000,mode:'sounds'}))
+
+// BULK ADDITION 2 ג€” Pattern Variants
+games.push(g('pattern-prime','׳“׳₪׳•׳¡ ׳¨׳׳©׳•׳ ׳™׳™׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳׳¡׳₪׳¨׳™׳ ׳¨׳׳©׳•׳ ׳™׳™׳.','נ”¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'prime',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-squares','׳“׳₪׳•׳¡ ׳¨׳™׳‘׳•׳¢׳™׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳¨׳™׳‘׳•׳¢׳™׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'squares',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-cubes','׳“׳₪׳•׳¡ ׳§׳•׳‘׳™׳•׳×','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳§׳•׳‘׳™׳•׳×.','נ§','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'cubes',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-mirror','׳“׳₪׳•׳¡ ׳׳¨׳׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳™׳׳˜׳¨׳™.','נ×','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'mirror',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-alternating-hard','׳“׳₪׳•׳¡ ׳׳×׳—׳׳£ ׳§׳©׳”','׳“׳₪׳•׳¡ ׳׳×׳—׳׳£ ׳׳•׳¨׳›׳‘.','נ”€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'alternating',difficulty:'hard',totalQ:10}))
+
+// BULK ADDITION 2 ג€” Word Variants
+games.push(g('word-antonym','׳ ׳™׳’׳•׳“׳™׳','׳׳¦׳ ׳׳™׳׳” ׳ ׳™׳’׳•׳“׳™׳×.','ג†”ן¸','׳©׳₪׳”','word',{mode:'antonym',totalQ:12}))
+games.push(g('word-plural','׳¨׳‘׳™׳','׳”׳₪׳•׳ ׳׳™׳׳” ׳׳¨׳‘׳™׳.','נ‘¥','׳©׳₪׳”','word',{mode:'plural',totalQ:12}))
+games.push(g('word-singular','׳™׳—׳™׳“','׳”׳₪׳•׳ ׳׳™׳׳” ׳׳™׳—׳™׳“.','נ‘₪','׳©׳₪׳”','word',{mode:'singular',totalQ:12}))
+games.push(g('word-feminine','׳ ׳§׳‘׳”','׳”׳₪׳•׳ ׳©׳ ׳¢׳¦׳ ׳׳ ׳§׳‘׳”.','ג™€ן¸','׳©׳₪׳”','word',{mode:'feminine',totalQ:10}))
+games.push(g('word-masculine','׳–׳›׳¨','׳”׳₪׳•׳ ׳©׳ ׳¢׳¦׳ ׳׳–׳›׳¨.','ג™‚ן¸','׳©׳₪׳”','word',{mode:'masculine',totalQ:10}))
+games.push(g('word-consonant','׳¢׳™׳¦׳•׳¨׳™׳','׳׳¦׳ ׳¢׳™׳¦׳•׳¨ ׳׳™׳•׳×׳¨.','נ”₪','׳©׳₪׳”','word',{mode:'consonant',totalQ:15}))
+games.push(g('word-vowel','׳×׳ ׳•׳¢׳•׳×','׳׳¦׳ ׳×׳ ׳•׳¢׳” ׳—׳¡׳¨׳”.','נ”₪','׳©׳₪׳”','word',{mode:'vowel',totalQ:15}))
+
+// BULK ADDITION 2 ג€” Logic Variants
+games.push(g('logic-analogy','׳׳ ׳׳•׳’׳™׳”','׳”׳©׳׳ ׳׳ ׳׳•׳’׳™׳” ׳׳•׳’׳™׳×.','נ”—','׳׳•׳’׳™׳§׳”','logic',{mode:'analogy',totalQ:12}))
+games.push(g('logic-series','׳¡׳“׳¨׳” ׳׳•׳’׳™׳×','׳”׳©׳׳ ׳¡׳“׳¨׳” ׳׳•׳’׳™׳× ׳©׳ ׳₪׳¨׳™׳˜׳™׳.','נ“','׳׳•׳’׳™׳§׳”','logic',{mode:'series',totalQ:12}))
+games.push(g('logic-classification','׳¡׳™׳•׳•׳’','׳׳™׳™׳ ׳₪׳¨׳™׳˜׳™׳ ׳׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ·ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'classification',totalQ:12}))
+games.push(g('logic-inference','׳”׳¡׳§׳”','׳”׳¡׳§ ׳׳¡׳§׳ ׳” ׳׳ ׳×׳•׳ ׳™׳.','נ§ ','׳׳•׳’׳™׳§׳”','logic',{mode:'inference',totalQ:12}))
+games.push(g('logic-deduction','׳“׳“׳•׳§׳¦׳™׳”','׳”׳¡׳§ ׳׳¡׳§׳ ׳” ׳“׳“׳•׳§׳˜׳™׳‘׳™׳×.','נ•µן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'deduction',totalQ:12}))
+
+// BULK ADDITION 2 ג€” Focus Variants
+games.push(g('focus-hidden','׳׳¦׳ ׳׳•׳¡׳×׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳•׳¡׳×׳¨ ׳‘׳¨׳©׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'hidden',totalQ:12}))
+games.push(g('focus-similarity','׳“׳׳™׳•׳','׳׳¦׳ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳“׳•׳׳” ׳‘׳™׳•׳×׳¨.','נ”','׳§׳©׳‘','focusFind',{mode:'similarity',totalQ:12}))
+games.push(g('focus-difference','׳©׳•׳ ׳™','׳׳¦׳ ׳׳× ׳”׳”׳‘׳“׳ ׳‘׳™׳ ׳©׳×׳™ ׳×׳׳•׳ ׳•׳×.','נ”','׳§׳©׳‘','focusFind',{mode:'difference',totalQ:10}))
+games.push(g('focus-shadow','׳¦׳','׳–׳”׳” ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¦׳ ׳©׳׳•.','נ‘₪','׳§׳©׳‘','focusFind',{mode:'shadow',totalQ:10}))
+games.push(g('focus-rotation','׳¡׳™׳‘׳•׳‘','׳–׳”׳” ׳₪׳¨׳™׳˜ ׳׳¡׳•׳‘׳‘.','נ”„','׳§׳©׳‘','focusFind',{mode:'rotation',totalQ:12}))
+
+// BULK ADDITION 2 ג€” Typing Variants
+games.push(g('typing-reverse','׳”׳§׳׳“׳” ׳”׳₪׳•׳›׳”','׳”׳§׳׳“ ׳׳™׳׳” ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'reverse',totalWords:12}))
+games.push(g('typing-memory','׳”׳§׳׳“׳” ׳׳–׳™׳›׳¨׳•׳','׳¨׳׳” ׳׳™׳׳” ׳•׳”׳§׳׳“ ׳׳•׳×׳” ׳׳–׳™׳›׳¨׳•׳.','נ§ ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'memory',totalWords:10}))
+games.push(g('typing-numbers-hard','׳”׳§׳׳“׳× ׳׳¡׳₪׳¨׳™׳ ׳§׳©׳”','׳”׳§׳׳“ ׳¨׳¦׳₪׳™ ׳׳¡׳₪׳¨׳™׳ ׳׳¨׳•׳›׳™׳.','נ”¢','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'numbers',difficulty:'hard',totalWords:15}))
+
+// BULK ADDITION 2 ג€” Counting Variants
+games.push(g('count-bouncing','׳¡׳₪׳™׳¨׳× ׳§׳•׳₪׳¦׳™׳','׳¡׳₪׳•׳¨ ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳©׳§׳•׳₪׳¦׳™׳.','נ€','׳§׳©׳‘','counting',{mode:'bouncing',max:15,totalQ:10}))
+games.push(g('count-blinking','׳¡׳₪׳™׳¨׳× ׳׳”׳‘׳”׳‘׳™׳','׳¡׳₪׳•׳¨ ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳©׳׳•׳₪׳™׳¢׳™׳ ׳•׳ ׳¢׳׳׳™׳.','נ’¡','׳§׳©׳‘','counting',{mode:'blinking',max:15,totalQ:10}))
+
+// BULK ADDITION 2 ג€” Aim Variants
+games.push(g('aim-expanding','׳׳˜׳¨׳” ׳׳×׳₪׳©׳˜׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳©׳׳×׳₪׳©׳˜׳×.','נ¯','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'expanding',targets:15,initialSize:30}))
+games.push(g('aim-fade','׳׳˜׳¨׳” ׳׳×׳₪׳“׳”','׳”׳§׳© ׳׳₪׳ ׳™ ׳©׳”׳׳˜׳¨׳” ׳ ׳¢׳׳׳×.','נ’¨','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'fade',targets:15,duration:2}))
+games.push(g('aim-split','׳׳˜׳¨׳” ׳׳×׳₪׳¦׳׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳©׳׳×׳₪׳¦׳׳× ׳׳©׳×׳™׳™׳.','גן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'split',targets:10,splits:2}))
+
+// BULK ADDITION 2 ג€” N-Back & Corsi Variants
+games.push(g('nback-dual-3','Dual N-Back 3','Dual N-Back ׳‘׳¨׳׳” 3 ג€” ׳§׳•׳©׳™ ׳׳§׳¡׳™׳׳׳™.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'dual'}))
+games.push(g('nback-spatial-2','N-Back ׳׳¨׳—׳‘׳™ 2','׳–׳›׳•׳¨ ׳׳™׳§׳•׳׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— 2.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','nback',{n:2,totalQ:20,mode:'spatial'}))
+games.push(g('corsi-5x5-7','Corsi 5x5 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 5x5.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:5}))
+games.push(g('corsi-backward-5','Corsi ׳”׳₪׳•׳ 5','׳—׳–׳•׳¨ ׳¢׳ 5 ׳‘׳¨׳©׳× ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:3,reverse:true}))
+games.push(g('corsi-backward-6','Corsi ׳”׳₪׳•׳ 6','׳—׳–׳•׳¨ ׳¢׳ 6 ׳‘׳¨׳©׳× ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:4,reverse:true}))
+
+// BULK ADDITION 2 ג€” Visual Search & Stop Signal
+games.push(g('vissearch-feature','׳—׳™׳₪׳•׳© ׳׳₪׳™ ׳×׳›׳•׳ ׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¦׳‘׳¢ ׳•׳¦׳•׳¨׳” ׳™׳—׳“.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:12,distractors:25,mode:'feature'}))
+games.push(g('stopsignal-numbers','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳¡׳₪׳¨׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳¡׳₪׳¨ ׳׳™-׳–׳•׳’׳™.','נ›‘','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'numbers'}))
+games.push(g('stopsignal-letters','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳•׳×׳™׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳× ׳ ׳©׳™׳×.','נ›‘','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'letters'}))
+
+// BULK ADDITION 2 ג€” Flanker & Keep Track & Mental Rotation
+games.push(g('flanker-size','׳₪׳׳ ׳§׳¨ ׳’׳•׳“׳','׳–׳”׳” ׳׳× ׳”׳’׳•׳“׳ ׳”׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'size'}))
+games.push(g('flanker-orientation','׳₪׳׳ ׳§׳¨ ׳›׳™׳•׳•׳','׳–׳”׳” ׳׳× ׳”׳›׳™׳•׳•׳ ׳”׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג¡ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'orientation'}))
+games.push(g('keeptrack-2','׳׳¢׳§׳‘ 2 ׳§׳˜׳’׳•׳¨׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳׳—׳¨׳•׳ ׳‘-2 ׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:15,categories:2}))
+games.push(g('keeptrack-7','׳׳¢׳§׳‘ 7 ׳§׳˜׳’׳•׳¨׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳׳—׳¨׳•׳ ׳‘-7 ׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:8,categories:7}))
+games.push(g('mentrot-180','׳¡׳™׳‘׳•׳‘ 180','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳׳¡׳•׳‘׳‘׳•׳× ׳‘-180 ׳׳¢׳׳•׳×.','נ”„','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:15,angle:180}))
+games.push(g('mentrot-270','׳¡׳™׳‘׳•׳‘ 270','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳׳¡׳•׳‘׳‘׳•׳× ׳‘-270 ׳׳¢׳׳•׳×.','נ”„','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:12,angle:270}))
+
+// BULK ADDITION 2 ג€” Task Switch & Dual Task
+games.push(g('taskswitch-size-color','׳’׳•׳“׳ ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳’׳•׳“׳ ׳׳–׳™׳”׳•׳™ ׳¦׳‘׳¢.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'sizeColor'}))
+games.push(g('taskswitch-number-letter','׳׳¡׳₪׳¨ ׳׳• ׳׳•׳×','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳¡׳₪׳¨ ׳׳׳•׳×.','נ”₪','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'numberLetter'}))
+games.push(g('dualtask-counting-pattern','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳¡׳₪׳™׳¨׳”+׳“׳₪׳•׳¡','׳¡׳₪׳•׳¨ ׳•׳–׳”׳” ׳“׳₪׳•׳¡ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:12,mode:'countingPattern'}))
+games.push(g('dualtask-aim-memory','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳–׳™׳›׳¨׳•׳','׳›׳•׳•׳ ׳•׳–׳›׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimMemory'}))
+
+// BULK ADDITION 2 ג€” Go/No-Go Variants
+games.push(g('gongo-alternating','Go/No-Go ׳׳×׳—׳׳£','׳”׳›׳׳ ׳׳©׳×׳ ׳” ׳›׳ 5 ׳ ׳™׳¡׳™׳•׳ ׳•׳×.','נ”„','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'alternating'}))
+games.push(g('gongo-letters','Go/No-Go ׳׳•׳×׳™׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳×׳™׳•׳× ׳ ׳©׳™׳•׳×.','נ”₪','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'letters'}))
+
+// BULK ADDITION 3 ג€” New Categories
+games.push(g('math-tangent','׳׳©׳™׳§','׳—׳©׳‘ ׳–׳•׳•׳™׳× ׳׳©׳™׳§ ׳׳׳©׳•׳׳©.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'tangent',timePerQ:15,totalQ:10}))
+games.push(g('math-cosine','׳§׳•׳¡׳™׳ ׳•׳¡','׳—׳©׳‘ ׳§׳•׳¡׳™׳ ׳•׳¡ ׳©׳ ׳–׳•׳•׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cosine',timePerQ:15,totalQ:10}))
+games.push(g('math-sine','׳¡׳™׳ ׳•׳¡','׳—׳©׳‘ ׳¡׳™׳ ׳•׳¡ ׳©׳ ׳–׳•׳•׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sine',timePerQ:15,totalQ:10}))
+games.push(g('math-pythagoras','׳₪׳™׳×׳’׳•׳¨׳¡','׳—׳©׳‘ ׳¦׳׳¢ ׳‘׳׳©׳•׳׳© ׳™׳©׳¨-׳–׳•׳•׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'pythagoras',timePerQ:12,totalQ:10}))
+games.push(g('math-volume','׳ ׳₪׳—','׳—׳©׳‘ ׳ ׳₪׳— ׳©׳ ׳×׳™׳‘׳”/׳›׳“׳•׳¨/׳’׳׳™׳.','נ§','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'volume',timePerQ:15,totalQ:10}))
+games.push(g('math-surface','׳©׳˜׳— ׳₪׳ ׳™׳','׳—׳©׳‘ ׳©׳˜׳— ׳₪׳ ׳™׳ ׳©׳ ׳×׳™׳‘׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'surface',timePerQ:15,totalQ:10}))
+games.push(g('math-angle','׳–׳•׳•׳™׳×','׳—׳©׳‘ ׳–׳•׳•׳™׳× ׳‘׳׳©׳•׳׳© ׳׳• ׳‘׳׳¨׳•׳‘׳¢.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'angle',timePerQ:12,totalQ:10}))
+games.push(g('math-probability','׳”׳¡׳×׳‘׳¨׳•׳×','׳—׳©׳‘ ׳”׳¡׳×׳‘׳¨׳•׳× ׳©׳ ׳׳™׳¨׳•׳¢ ׳₪׳©׳•׳˜.','נ²','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'probability',timePerQ:15,totalQ:10}))
+games.push(g('math-combination','׳¦׳™׳¨׳•׳₪׳™׳','׳—׳©׳‘ ׳׳¡׳₪׳¨ ׳¦׳™׳¨׳•׳₪׳™׳ ׳׳₪׳©׳¨׳™׳™׳.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'combination',timePerQ:15,totalQ:10}))
+games.push(g('math-permutation','׳×׳׳•׳¨׳•׳×','׳—׳©׳‘ ׳׳¡׳₪׳¨ ׳×׳׳•׳¨׳•׳× ׳׳₪׳©׳¨׳™׳•׳×.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'permutation',timePerQ:15,totalQ:10}))
+
+games.push(g('mem-faces-3','׳–׳™׳›׳¨׳•׳ ׳₪׳ ׳™׳ 3','׳–׳›׳•׳¨ 3 ׳₪׳ ׳™׳.','נ‘₪','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'faces'}))
+games.push(g('mem-faces-5','׳–׳™׳›׳¨׳•׳ ׳₪׳ ׳™׳ 5','׳–׳›׳•׳¨ 5 ׳₪׳ ׳™׳.','נ‘₪','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'faces'}))
+games.push(g('mem-objects-4','׳–׳™׳›׳¨׳•׳ ׳—׳₪׳¦׳™׳ 4','׳–׳›׳•׳¨ 4 ׳—׳₪׳¦׳™׳.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:4,flashMs:1500,mode:'objects'}))
+games.push(g('mem-objects-6','׳–׳™׳›׳¨׳•׳ ׳—׳₪׳¦׳™׳ 6','׳–׳›׳•׳¨ 6 ׳—׳₪׳¦׳™׳.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:6,flashMs:2000,mode:'objects'}))
+games.push(g('mem-directions-4','׳–׳™׳›׳¨׳•׳ ׳›׳™׳•׳•׳ ׳™׳ 4','׳–׳›׳•׳¨ 4 ׳›׳™׳•׳•׳ ׳™׳.','ג¬†ן¸','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','memoryColors',{count:4,flashMs:1500,mode:'directions'}))
+games.push(g('mem-directions-6','׳–׳™׳›׳¨׳•׳ ׳›׳™׳•׳•׳ ׳™׳ 6','׳–׳›׳•׳¨ 6 ׳›׳™׳•׳•׳ ׳™׳.','ג¬†ן¸','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','memoryColors',{count:6,flashMs:2000,mode:'directions'}))
+
+games.push(g('pattern-arithmetic','׳“׳₪׳•׳¡ ׳—׳©׳‘׳•׳ ׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳—׳©׳‘׳•׳ ׳™.','נ§®','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'arithmetic',difficulty:'easy',totalQ:12}))
+games.push(g('pattern-harmonic','׳“׳₪׳•׳¡ ׳”׳¨׳׳•׳ ׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳”׳¨׳׳•׳ ׳™.','נµ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'harmonic',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-exponential','׳“׳₪׳•׳¡ ׳׳¢׳¨׳™׳›׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳¢׳¨׳™׳›׳™.','נ“ˆ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'exponential',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-logarithmic','׳“׳₪׳•׳¡ ׳׳•׳’׳¨׳™׳×׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳’׳¨׳™׳×׳׳™.','נ“‰','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'logarithmic',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-rotation','׳“׳₪׳•׳¡ ׳¡׳™׳‘׳•׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳™׳‘׳•׳‘׳™.','נ”„','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'rotation',difficulty:'medium',totalQ:10}))
+
+games.push(g('word-abbreviation','׳¨׳׳©׳™ ׳×׳™׳‘׳•׳×','׳₪׳×׳— ׳¨׳׳©׳™ ׳×׳™׳‘׳•׳×.','נ”₪','׳©׳₪׳”','word',{mode:'abbreviation',totalQ:12}))
+games.push(g('word-acronym','׳׳§׳¨׳•׳ ׳™׳','׳–׳”׳” ׳׳§׳¨׳•׳ ׳™׳ ׳ ׳₪׳•׳¦׳™׳.','נ”₪','׳©׳₪׳”','word',{mode:'acronym',totalQ:12}))
+games.push(g('word-etymology','׳׳˜׳™׳׳•׳׳•׳’׳™׳”','׳ ׳—׳© ׳׳§׳•׳¨ ׳”׳׳™׳׳”.','נ“–','׳©׳₪׳”','word',{mode:'etymology',totalQ:10}))
+games.push(g('word-homophone','׳”׳•׳׳•׳₪׳•׳','׳–׳”׳” ׳׳™׳׳™׳ ׳©׳ ׳©׳׳¢׳•׳× ׳׳•׳×׳• ׳“׳‘׳¨.','נ”₪','׳©׳₪׳”','word',{mode:'homophone',totalQ:15}))
+games.push(g('word-collocation','׳¦׳™׳¨׳•׳£ ׳׳™׳׳™׳','׳”׳©׳׳ ׳¦׳™׳¨׳•׳£ ׳׳™׳׳™׳ ׳ ׳₪׳•׳¥.','נ”—','׳©׳₪׳”','word',{mode:'collocation',totalQ:12}))
+
+games.push(g('color-gradient','׳”׳“׳¨׳’׳× ׳¦׳‘׳¢','׳–׳”׳” ׳¦׳‘׳¢ ׳‘׳׳׳¦׳¢ ׳©׳ ׳”׳“׳¨׳’׳”.','נ¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'gradient',totalQ:12}))
+games.push(g('color-complementary','׳¦׳‘׳¢ ׳׳©׳׳™׳','׳׳¦׳ ׳׳× ׳”׳¦׳‘׳¢ ׳”׳׳©׳׳™׳.','נ¨','׳™׳“׳¢','logic',{mode:'complementary',totalQ:12}))
+games.push(g('color-temperature','׳˜׳׳₪׳¨׳˜׳•׳¨׳× ׳¦׳‘׳¢','׳”׳—׳׳˜ ׳׳ ׳¦׳‘׳¢ ׳—׳ ׳׳• ׳§׳¨.','נ¡ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'temperature',totalQ:15}))
+
+games.push(g('count-speed','׳¡׳₪׳™׳¨׳× ׳׳”׳™׳¨׳•׳×','׳¡׳₪׳•׳¨ ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳©׳׳•׳₪׳™׳¢׳™׳ ׳‘׳׳”׳™׳¨׳•׳×.','ג¡','׳§׳©׳‘','counting',{mode:'speed',max:20,totalQ:10}))
+games.push(g('count-grouped-hard','׳¡׳₪׳™׳¨׳” ׳§׳‘׳•׳¦׳×׳™׳× ׳§׳©׳”','׳¡׳₪׳•׳¨ ׳§׳‘׳•׳¦׳•׳× ׳׳•׳¨׳›׳‘׳•׳×.','נ“¦','׳§׳©׳‘','counting',{mode:'grouped',max:30,totalQ:10}))
+
+games.push(g('aim-swarm','׳ ׳—׳™׳ ׳׳˜׳¨׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳•׳× ׳¨׳‘׳•׳× ׳‘׳–׳׳ ׳§׳¦׳¨.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'swarm',targets:30,duration:15}))
+games.push(g('aim-teleport','׳׳˜׳¨׳” ׳׳•׳₪׳™׳¢׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳©׳׳•׳₪׳™׳¢׳” ׳•׳ ׳¢׳׳׳×.','ג¨','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'teleport',targets:15,appearMs:800}))
+
+games.push(g('typing-alternating','׳”׳§׳׳“׳” ׳׳×׳—׳׳₪׳×','׳”׳§׳׳“ ׳‘׳™׳“ ׳©׳׳׳ ׳•׳׳– ׳™׳׳™׳ ׳׳¡׳™׳¨׳•׳’׳™׳.','נ”„','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'alternating',totalWords:12}))
+games.push(g('typing-rhythm','׳”׳§׳׳“׳” ׳‘׳§׳¦׳‘','׳”׳§׳׳“ ׳׳₪׳™ ׳§׳¦׳‘ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'rhythm',totalWords:10}))
+
+games.push(g('seq-13','׳¨׳¦׳£ 13','׳—׳–׳•׳¨ ׳¢׳ 13 ׳¦׳¢׳“׳™׳.','נ”²','׳–׳™׳›׳¨׳•׳','sequence',{length:13,speed:400}))
+games.push(g('seq-15','׳¨׳¦׳£ 15','׳—׳–׳•׳¨ ׳¢׳ 15 ׳¦׳¢׳“׳™׳.','נ”²','׳–׳™׳›׳¨׳•׳','sequence',{length:15,speed:350}))
+
+games.push(g('nback-letters-3','N-Back 3 ׳׳•׳×׳™׳•׳×','׳–׳”׳” ׳׳•׳×׳™׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 3.','נ”₪','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'letters'}))
+games.push(g('nback-positions-2','N-Back 2 ׳׳™׳§׳•׳׳™׳','׳–׳”׳” ׳׳™׳§׳•׳׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— ׳©׳ 2.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','nback',{n:2,totalQ:20,mode:'positions'}))
+
+// BULK ADDITION 4 ג€” More Unique Games
+games.push(g('math-matrix-2x2','׳׳˜׳¨׳™׳¦׳” 2x2','׳—׳©׳‘ ׳“׳˜׳¨׳׳™׳ ׳ ׳˜׳” ׳©׳ ׳׳˜׳¨׳™׳¦׳” 2x2.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'matrix2x2',timePerQ:15,totalQ:10}))
+games.push(g('math-vector','׳•׳§׳˜׳•׳¨','׳—׳©׳‘ ׳׳•׳¨׳ ׳•׳§׳˜׳•׳¨.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'vector',timePerQ:15,totalQ:10}))
+games.push(g('math-logarithm','׳׳•׳’׳¨׳™׳×׳','׳—׳©׳‘ ׳׳•׳’׳¨׳™׳×׳ ׳₪׳©׳•׳˜.','נ“‰','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'logarithm',timePerQ:15,totalQ:10}))
+games.push(g('math-exponent','׳׳¢׳¨׳™׳','׳—׳©׳‘ ׳׳¢׳¨׳™׳ ׳₪׳©׳•׳˜.','נ“ˆ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'exponent',timePerQ:15,totalQ:10}))
+games.push(g('math-derivative','׳ ׳’׳–׳¨׳×','׳—׳©׳‘ ׳ ׳’׳–׳¨׳× ׳₪׳©׳•׳˜׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'derivative',timePerQ:18,totalQ:8}))
+games.push(g('math-integral','׳׳™׳ ׳˜׳’׳¨׳','׳—׳©׳‘ ׳׳™׳ ׳˜׳’׳¨׳ ׳₪׳©׳•׳˜.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'integral',timePerQ:18,totalQ:8}))
+
+games.push(g('mem-emojis-4','׳–׳™׳›׳¨׳•׳ ׳׳™׳׳•׳’׳³׳™׳ 4','׳–׳›׳•׳¨ 4 ׳׳™׳׳•׳’׳³׳™׳.','נ˜€','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:4,flashMs:1500,mode:'emojis'}))
+games.push(g('mem-emojis-6','׳–׳™׳›׳¨׳•׳ ׳׳™׳׳•׳’׳³׳™׳ 6','׳–׳›׳•׳¨ 6 ׳׳™׳׳•׳’׳³׳™׳.','נ˜€','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:6,flashMs:2000,mode:'emojis'}))
+games.push(g('mem-shapes-4','׳–׳™׳›׳¨׳•׳ ׳¦׳•׳¨׳•׳× 4','׳–׳›׳•׳¨ 4 ׳¦׳•׳¨׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳•׳×.','נ”·','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:4,flashMs:1500,mode:'shapes'}))
+games.push(g('mem-shapes-6','׳–׳™׳›׳¨׳•׳ ׳¦׳•׳¨׳•׳× 6','׳–׳›׳•׳¨ 6 ׳¦׳•׳¨׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳•׳×.','נ”·','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:6,flashMs:2000,mode:'shapes'}))
+games.push(g('mem-animals-3','׳–׳™׳›׳¨׳•׳ ׳—׳™׳•׳× 3','׳–׳›׳•׳¨ 3 ׳—׳™׳•׳×.','נ¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'animals'}))
+games.push(g('mem-animals-5','׳–׳™׳›׳¨׳•׳ ׳—׳™׳•׳× 5','׳–׳›׳•׳¨ 5 ׳—׳™׳•׳×.','נ¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'animals'}))
+
+games.push(g('pattern-fraction','׳“׳₪׳•׳¡ ׳©׳‘׳¨׳™׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳©׳‘׳¨׳™׳.','ֲ½','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'fraction',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-decimal','׳“׳₪׳•׳¡ ׳¢׳©׳¨׳•׳ ׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳׳¡׳₪׳¨׳™׳ ׳¢׳©׳¨׳•׳ ׳™׳™׳.','נ”¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'decimal',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-negative','׳“׳₪׳•׳¡ ׳©׳׳™׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳׳¡׳₪׳¨׳™׳ ׳©׳׳™׳׳™׳™׳.','נ§','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'negative',difficulty:'hard',totalQ:10}))
+games.push(g('pattern-power','׳“׳₪׳•׳¡ ׳—׳–׳§׳•׳×','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳—׳–׳§׳•׳×.','ג¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'power',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-root','׳“׳₪׳•׳¡ ׳©׳•׳¨׳©׳™׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳©׳•׳¨׳©׳™׳.','גˆ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'root',difficulty:'hard',totalQ:8}))
+
+games.push(g('word-crossword','׳×׳©׳‘׳¥ ׳׳™׳׳™׳','׳׳׳ ׳×׳©׳‘׳¥ ׳׳™׳׳™׳ ׳₪׳©׳•׳˜.','נ“','׳©׳₪׳”','word',{mode:'crossword',totalQ:8}))
+games.push(g('word-wordsearch','׳—׳™׳₪׳•׳© ׳׳™׳׳™׳','׳׳¦׳ ׳׳™׳׳™׳ ׳‘׳¨׳©׳× ׳׳•׳×׳™׳•׳×.','נ”','׳©׳₪׳”','word',{mode:'wordsearch',totalQ:10}))
+games.push(g('word-hangman','׳”׳¦׳׳¢','׳ ׳—׳© ׳׳™׳׳” ׳׳₪׳™ ׳׳•׳×׳™׳•׳×.','נ×¢','׳©׳₪׳”','word',{mode:'hangman',totalQ:8}))
+games.push(g('word-wordle','׳•׳•׳¨׳“׳','׳ ׳—׳© ׳׳™׳׳” ׳‘-6 ׳ ׳™׳¡׳™׳•׳ ׳•׳×.','נ©','׳©׳₪׳”','word',{mode:'wordle',totalQ:5}))
+games.push(g('word-anagram-6','׳׳ ׳’׳¨׳ 6','׳¡׳“׳¨ 6 ׳׳•׳×׳™׳•׳×.','נ”¡','׳©׳₪׳”','word',{mode:'anagram',length:6,totalQ:8}))
+
+games.push(g('color-hex','׳§׳•׳“ ׳¦׳‘׳¢','׳–׳”׳” ׳§׳•׳“ HEX ׳©׳ ׳¦׳‘׳¢.','נ¨','׳™׳“׳¢','logic',{mode:'hex',totalQ:12}))
+games.push(g('color-rgb','RGB','׳”׳׳¨ ׳¦׳‘׳¢ ׳-RGB.','נ¨','׳™׳“׳¢','logic',{mode:'rgb',totalQ:12}))
+games.push(g('color-hsl','HSL','׳”׳׳¨ ׳¦׳‘׳¢ ׳-HSL.','נ¨','׳™׳“׳¢','logic',{mode:'hsl',totalQ:10}))
+
+games.push(g('focus-symmetry','׳¡׳™׳׳˜׳¨׳™׳”','׳–׳”׳” ׳׳ ׳¦׳•׳¨׳” ׳¡׳™׳׳˜׳¨׳™׳×.','נ×','׳§׳©׳‘','focusFind',{mode:'symmetry',totalQ:12}))
+games.push(g('focus-proportion','׳₪׳¨׳•׳₪׳•׳¨׳¦׳™׳”','׳©׳₪׳•׳˜ ׳׳ ׳₪׳¨׳•׳₪׳•׳¨׳¦׳™׳•׳× ׳©׳•׳•׳×.','ג–ן¸','׳§׳©׳‘','focusFind',{mode:'proportion',totalQ:12}))
+games.push(g('focus-perspective','׳₪׳¨׳¡׳₪׳§׳˜׳™׳‘׳”','׳–׳”׳” ׳׳™׳–׳• ׳§׳• ׳”׳›׳™ ׳׳¨׳•׳.','נ“','׳§׳©׳‘','focusFind',{mode:'perspective',totalQ:10}))
+
+games.push(g('aim-snake','׳›׳•׳•׳ ׳× ׳ ׳—׳©','׳¢׳§׳•׳‘ ׳׳—׳¨׳™ ׳׳˜׳¨׳” ׳©׳ ׳¢׳” ׳›׳׳• ׳ ׳—׳©.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'snake',targets:15,duration:30}))
+games.push(g('aim-whack','׳”׳›׳” ׳‘׳—׳₪׳¨׳₪׳¨׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳•׳× ׳©׳׳•׳₪׳™׳¢׳•׳× ׳׳—׳•׳¨׳™׳.','נ”¨','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'whack',targets:20,duration:30}))
+games.push(g('aim-spinner','׳¡׳₪׳™׳ ׳¨','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳©׳׳¡׳×׳•׳‘׳‘׳×.','נ¯','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'spinner',targets:15,duration:30}))
+
+games.push(g('typing-backwards','׳”׳§׳׳“׳” ׳׳—׳•׳¨׳”','׳”׳§׳׳“ ׳׳™׳׳” ׳׳™׳׳™׳ ׳׳©׳׳׳.','נ”','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'backwards',totalWords:10}))
+games.push(g('typing-one-hand','׳™׳“ ׳׳—׳×','׳”׳§׳׳“ ׳¨׳§ ׳‘׳׳•׳×׳™׳•׳× ׳©׳ ׳™׳“ ׳׳—׳×.','ג‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'oneHand',totalWords:10}))
+
+games.push(g('seq-colors-5','׳¨׳¦׳£ ׳¦׳‘׳¢׳™׳ 5','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳©׳ 5 ׳¦׳‘׳¢׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:5,speed:600,mode:'colors'}))
+games.push(g('seq-colors-7','׳¨׳¦׳£ ׳¦׳‘׳¢׳™׳ 7','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳©׳ 7 ׳¦׳‘׳¢׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:550,mode:'colors'}))
+games.push(g('seq-sounds-5','׳¨׳¦׳£ ׳¦׳׳™׳׳™׳ 5','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳©׳ 5 ׳¦׳׳™׳׳™׳.','נ””','׳–׳™׳›׳¨׳•׳','sequence',{length:5,speed:700,mode:'sounds'}))
+games.push(g('seq-sounds-7','׳¨׳¦׳£ ׳¦׳׳™׳׳™׳ 7','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳©׳ 7 ׳¦׳׳™׳׳™׳.','נ””','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:650,mode:'sounds'}))
+
+games.push(g('corsi-5x5-8','Corsi 5x5 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 5x5.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:5}))
+games.push(g('corsi-5x5-9','Corsi 5x5 Span 9','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 9 ׳‘׳¨׳©׳× 5x5.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:9,grid:5}))
+games.push(g('corsi-backward-7','Corsi ׳”׳₪׳•׳ 7','׳—׳–׳•׳¨ ׳¢׳ 7 ׳‘׳¨׳©׳× ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:4,reverse:true}))
+
+games.push(g('flanker-arrows','׳₪׳׳ ׳§׳¨ ׳—׳™׳¦׳™׳','׳–׳”׳” ׳׳× ׳›׳™׳•׳•׳ ׳”׳—׳¥ ׳”׳׳¨׳›׳–׳™.','ג¡ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'arrows'}))
+games.push(g('flanker-letters','׳₪׳׳ ׳§׳¨ ׳׳•׳×׳™׳•׳×','׳–׳”׳” ׳׳× ׳”׳׳•׳× ׳”׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”₪','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'letters'}))
+
+games.push(g('taskswitch-parity','׳–׳•׳’׳™ ׳׳™-׳–׳•׳’׳™','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳–׳•׳’׳™ ׳׳’׳•׳“׳.','נ”¢','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'parity'}))
+games.push(g('taskswitch-vowel','׳×׳ ׳•׳¢׳” ׳¢׳™׳¦׳•׳¨','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳×׳ ׳•׳¢׳” ׳׳¢׳™׳¦׳•׳¨.','נ”₪','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'vowel'}))
+
+games.push(g('dualtask-typing-counting','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳”׳§׳׳“׳”+׳¡׳₪׳™׳¨׳”','׳”׳§׳׳“ ׳•׳¡׳₪׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'typingCounting'}))
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+
+// BULK ADDITION 5 ג€” Final Wave
+games.push(g('math-sequences','׳¡׳“׳¨׳•׳×','׳”׳©׳׳ ׳¡׳“׳¨׳” ׳—׳©׳‘׳•׳ ׳™׳× ׳׳• ׳’׳׳•׳׳˜׳¨׳™׳×.','נ“ˆ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sequences',timePerQ:15,totalQ:10}))
+games.push(g('math-convergence','׳”׳×׳›׳ ׳¡׳•׳×','׳”׳—׳׳˜ ׳׳ ׳¡׳“׳¨׳” ׳׳×׳›׳ ׳¡׳× ׳׳• ׳׳×׳‘׳“׳¨׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'convergence',timePerQ:15,totalQ:8}))
+games.push(g('math-approximation','׳”׳¢׳¨׳›׳” ׳׳ ׳˜׳׳™׳×','׳”׳¢׳¨׳ ׳×׳•׳¦׳׳” ׳׳¢׳¨׳ ׳”׳§׳¨׳•׳‘ ׳‘׳™׳•׳×׳¨.','נ¯','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'approximation',timePerQ:12,totalQ:12}))
+games.push(g('math-binary','׳‘׳™׳ ׳׳¨׳™','׳”׳׳¨ ׳׳¡׳₪׳¨ ׳¢׳©׳¨׳•׳ ׳™ ׳׳‘׳™׳ ׳׳¨׳™.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'binary',timePerQ:12,totalQ:10}))
+games.push(g('math-hexadecimal','׳”׳§׳¡׳“׳¦׳™׳׳׳™','׳”׳׳¨ ׳׳¡׳₪׳¨ ׳¢׳©׳¨׳•׳ ׳™ ׳׳”׳§׳¡׳“׳¦׳™׳׳׳™.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'hexadecimal',timePerQ:12,totalQ:10}))
+
+games.push(g('mem-numbers-letters-3','׳–׳™׳›׳¨׳•׳ ׳׳¡׳₪׳¨׳™׳ ׳•׳׳•׳×׳™׳•׳× 3','׳–׳›׳•׳¨ 3 ׳׳¡׳₪׳¨׳™׳ ׳•-3 ׳׳•׳×׳™׳•׳×.','נ§©','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','memoryDigits',{count:6,flashMs:2500,mode:'mixed'}))
+games.push(g('mem-numbers-letters-5','׳–׳™׳›׳¨׳•׳ ׳׳¡׳₪׳¨׳™׳ ׳•׳׳•׳×׳™׳•׳× 5','׳–׳›׳•׳¨ 5 ׳׳¡׳₪׳¨׳™׳ ׳•-5 ׳׳•׳×׳™׳•׳×.','נ§©','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','memoryDigits',{count:10,flashMs:3500,mode:'mixed'}))
+
+games.push(g('pattern-interleave','׳“׳₪׳•׳¡ ׳׳©׳•׳׳‘','׳”׳©׳׳ ׳“׳₪׳•׳¡ ׳”׳׳©׳׳‘ ׳©׳ ׳™ ׳—׳•׳§׳™׳.','נ”€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'interleave',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-quadratic','׳“׳₪׳•׳¡ ׳¨׳™׳‘׳•׳¢׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳™׳‘׳•׳¢׳™.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'quadratic',difficulty:'hard',totalQ:8}))
+games.push(g('pattern-cubic','׳“׳₪׳•׳¡ ׳§׳•׳‘׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳§׳•׳‘׳™.','נ§','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'cubic',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-idiom','׳‘׳™׳˜׳•׳™','׳”׳©׳׳ ׳‘׳™׳˜׳•׳™ ׳©׳’׳•׳¨ ׳‘׳¢׳‘׳¨׳™׳×.','נ’¬','׳©׳₪׳”','word',{mode:'idiom',totalQ:12}))
+games.push(g('word-proverb','׳₪׳×׳’׳','׳”׳©׳׳ ׳₪׳×׳’׳ ׳™׳“׳•׳¢.','נ“','׳©׳₪׳”','word',{mode:'proverb',totalQ:10}))
+games.push(g('word-association','׳׳¡׳•׳¦׳™׳׳¦׳™׳”','׳׳¦׳ ׳׳× ׳”׳׳™׳׳” ׳”׳׳§׳•׳©׳¨׳× ׳‘׳™׳•׳×׳¨.','נ”—','׳©׳₪׳”','word',{mode:'association',totalQ:12}))
+
+games.push(g('focus-camouflage','׳”׳¡׳•׳•׳׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳•׳¡׳•׳•׳¨.','נ¦','׳§׳©׳‘','focusFind',{mode:'camouflage',totalQ:10}))
+games.push(g('focus-illusion','׳׳©׳׳™׳”','׳–׳”׳” ׳׳× ׳”׳׳©׳׳™׳” ׳”׳•׳•׳™׳–׳•׳׳׳™׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'illusion',totalQ:10}))
+
+games.push(g('aim-maze','׳›׳•׳•׳ ׳× ׳׳‘׳•׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳•׳× ׳‘׳׳¡׳׳•׳ ׳׳‘׳•׳.','נ€','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'maze',targets:15,duration:30}))
+games.push(g('aim-ripple','׳›׳•׳•׳ ׳× ׳’׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳•׳× ׳©׳ ׳¢׳•׳× ׳‘׳¦׳•׳¨׳× ׳’׳.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'ripple',targets:15,duration:30}))
+
+games.push(g('typing-punctuation','׳”׳§׳׳“׳× ׳¡׳™׳׳ ׳™ ׳₪׳™׳¡׳•׳§','׳”׳§׳׳“ ׳׳©׳₪׳˜׳™׳ ׳¢׳ ׳¡׳™׳׳ ׳™ ׳₪׳™׳¡׳•׳§.','גן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'punctuation',totalWords:10}))
+games.push(g('typing-capitalization','׳”׳§׳׳“׳× ׳׳•׳×׳™׳•׳× ׳’׳“׳•׳׳•׳×','׳”׳§׳׳“ ׳¢׳ ׳׳•׳×׳™׳•׳× ׳’׳“׳•׳׳•׳× ׳‘׳׳§׳•׳׳•׳× ׳”׳ ׳›׳•׳ ׳™׳.','נ”₪','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'capitalization',totalWords:10}))
+
+games.push(g('seq-alternating-colors','׳¨׳¦׳£ ׳¦׳‘׳¢׳™׳ ׳׳×׳—׳׳£','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¦׳‘׳¢׳™׳ ׳׳×׳—׳׳£.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:600,mode:'alternatingColors'}))
+games.push(g('seq-double-reverse','׳¨׳¦׳£ ׳›׳₪׳•׳ ׳”׳₪׳•׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳›׳₪׳•׳ ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”€','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:600,mode:'doubleReverse'}))
+
+games.push(g('nback-colors-4','N-Back 4 ׳¦׳‘׳¢׳™׳','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— ׳©׳ 4.','נ¨','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:4,totalQ:20,mode:'colors'}))
+games.push(g('nback-spatial-3','N-Back 3 ׳׳¨׳—׳‘׳™','׳–׳”׳” ׳׳™׳§׳•׳׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— ׳©׳ 3.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','nback',{n:3,totalQ:20,mode:'spatial'}))
+
+games.push(g('corsi-5x5-10','Corsi 5x5 Span 10','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 10 ׳‘׳¨׳©׳× 5x5.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:10,grid:5}))
+games.push(g('corsi-backward-8','Corsi ׳”׳₪׳•׳ 8','׳—׳–׳•׳¨ ׳¢׳ 8 ׳‘׳¨׳©׳× ׳‘׳¡׳“׳¨ ׳”׳₪׳•׳.','נ”„','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:5,reverse:true}))
+
+games.push(g('flanker-shapes','׳₪׳׳ ׳§׳¨ ׳¦׳•׳¨׳•׳×','׳–׳”׳” ׳׳× ׳”׳¦׳•׳¨׳” ׳”׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”·','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'shapes'}))
+games.push(g('flanker-symbols','׳₪׳׳ ׳§׳¨ ׳¡׳™׳׳ ׳™׳','׳–׳”׳” ׳׳× ׳”׳¡׳™׳׳ ׳”׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”£','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'symbols'}))
+
+games.push(g('taskswitch-magnitude','׳’׳•׳“׳ ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳’׳•׳“׳ ׳׳¦׳‘׳¢.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'magnitude'}))
+games.push(g('taskswitch-position','׳׳™׳§׳•׳ ׳׳• ׳¦׳•׳¨׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳™׳§׳•׳ ׳׳¦׳•׳¨׳”.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'position'}))
+
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+games.push(g('dualtask-pattern-counting','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳“׳₪׳•׳¡+׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳“׳₪׳•׳¡ ׳•׳¡׳₪׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'patternCounting'}))
+
+games.push(g('gongo-sounds','Go/No-Go ׳¦׳׳™׳׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¦׳׳™׳׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ””','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'sounds'}))
+games.push(g('gongo-colors-shapes','Go/No-Go ׳¦׳‘׳¢׳™׳ ׳•׳¦׳•׳¨׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¦׳™׳¨׳•׳₪׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ¨','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'colorShape'}))
+
+// BULK ADDITION 6 ג€” Extra Math
+games.push(g('math-roman','׳¨׳•׳׳׳™','׳”׳׳¨ ׳׳¡׳₪׳¨ ׳¢׳©׳¨׳•׳ ׳™ ׳׳¨׳•׳׳׳™.','נ›ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'roman',timePerQ:12,totalQ:10}))
+games.push(g('math-fibonacci','׳₪׳™׳‘׳•׳ ׳׳¦׳³׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳™׳‘׳•׳ ׳׳¦׳³׳™.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'fibonacci',timePerQ:12,totalQ:10}))
+games.push(g('math-triangle','׳׳©׳•׳׳©','׳—׳©׳‘ ׳¦׳׳¢ ׳׳• ׳–׳•׳•׳™׳× ׳‘׳׳©׳•׳׳©.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'triangle',timePerQ:15,totalQ:10}))
+games.push(g('math-circle','׳׳¢׳’׳','׳—׳©׳‘ ׳¨׳“׳™׳•׳¡ ׳׳• ׳§׳•׳˜׳¨.','ג­•','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'circle',timePerQ:12,totalQ:10}))
+games.push(g('math-equation-linear','׳׳©׳•׳•׳׳” ׳׳™׳ ׳׳¨׳™׳×','׳₪׳×׳•׳¨ ׳׳©׳•׳•׳׳” ׳׳™׳ ׳׳¨׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'linear',timePerQ:15,totalQ:10}))
+
+// BULK ADDITION 6 ג€” Extra Memory
+games.push(g('mem-fruits-3','׳–׳™׳›׳¨׳•׳ ׳₪׳™׳¨׳•׳× 3','׳–׳›׳•׳¨ 3 ׳₪׳™׳¨׳•׳×.','נ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'fruits'}))
+games.push(g('mem-fruits-5','׳–׳™׳›׳¨׳•׳ ׳₪׳™׳¨׳•׳× 5','׳–׳›׳•׳¨ 5 ׳₪׳™׳¨׳•׳×.','נ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'fruits'}))
+games.push(g('mem-vegetables-3','׳–׳™׳›׳¨׳•׳ ׳™׳¨׳§׳•׳× 3','׳–׳›׳•׳¨ 3 ׳™׳¨׳§׳•׳×.','נ¥•','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'vegetables'}))
+games.push(g('mem-vegetables-5','׳–׳™׳›׳¨׳•׳ ׳™׳¨׳§׳•׳× 5','׳–׳›׳•׳¨ 5 ׳™׳¨׳§׳•׳×.','נ¥•','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'vegetables'}))
+
+// BULK ADDITION 6 ג€” Extra Pattern
+games.push(g('pattern-odd','׳“׳₪׳•׳¡ ׳׳™-׳–׳•׳’׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳׳¡׳₪׳¨׳™׳ ׳׳™-׳–׳•׳’׳™׳™׳.','נ”¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'odd',difficulty:'easy',totalQ:12}))
+games.push(g('pattern-even','׳“׳₪׳•׳¡ ׳–׳•׳’׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳©׳ ׳׳¡׳₪׳¨׳™׳ ׳–׳•׳’׳™׳™׳.','נ”¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'even',difficulty:'easy',totalQ:12}))
+games.push(g('pattern-prime-hard','׳“׳₪׳•׳¡ ׳¨׳׳©׳•׳ ׳™׳™׳ ׳§׳©׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳׳©׳•׳ ׳™׳™׳ ׳׳•׳¨׳›׳‘.','נ”¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'primeHard',difficulty:'hard',totalQ:8}))
+
+// BULK ADDITION 6 ג€” Extra Word
+games.push(g('word-synonym-hard','׳׳™׳׳™׳ ׳ ׳¨׳“׳₪׳•׳× ׳§׳©׳”','׳׳¦׳ ׳׳™׳׳” ׳ ׳¨׳“׳₪׳× ׳׳•׳¨׳›׳‘׳×.','נ”—','׳©׳₪׳”','word',{mode:'synonym',difficulty:'hard',totalQ:10}))
+games.push(g('word-antonym-hard','׳ ׳™׳’׳•׳“׳™׳ ׳§׳©׳”','׳׳¦׳ ׳׳™׳׳” ׳ ׳™׳’׳•׳“׳™׳× ׳׳•׳¨׳›׳‘׳×.','ג†”ן¸','׳©׳₪׳”','word',{mode:'antonym',difficulty:'hard',totalQ:10}))
+games.push(g('word-anagram-7','׳׳ ׳’׳¨׳ 7','׳¡׳“׳¨ 7 ׳׳•׳×׳™׳•׳×.','נ”¡','׳©׳₪׳”','word',{mode:'anagram',length:7,totalQ:6}))
+
+// BULK ADDITION 6 ג€” Extra Focus
+games.push(g('focus-depth','׳¢׳•׳׳§','׳©׳₪׳•׳˜ ׳׳™׳–׳• ׳¦׳•׳¨׳” ׳§׳¨׳•׳‘׳” ׳™׳•׳×׳¨.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'depth',totalQ:12}))
+games.push(g('focus-motion','׳×׳ ׳•׳¢׳”','׳¢׳§׳•׳‘ ׳׳—׳¨׳™ ׳׳•׳‘׳™׳™׳§׳˜ ׳ ׳¢.','נƒ','׳§׳©׳‘','focusFind',{mode:'motion',totalQ:10}))
+
+// BULK ADDITION 6 ג€” Extra Aim
+games.push(g('aim-orbit','׳׳¡׳׳•׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳¡׳׳•׳ ׳׳¢׳’׳׳™.','נ×','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'orbit',targets:15,duration:30}))
+games.push(g('aim-bounce','׳”׳§׳₪׳¦׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳©׳׳§׳₪׳™׳¦׳” ׳׳§׳™׳¨׳•׳×.','נ€','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'bounce',targets:15,duration:30}))
+
+// BULK ADDITION 6 ג€” Extra Typing
+games.push(g('typing-foreign','׳”׳§׳׳“׳× ׳׳™׳׳™׳ ׳–׳¨׳•׳×','׳”׳§׳׳“ ׳׳™׳׳™׳ ׳‘׳׳ ׳’׳׳™׳×.','נ‡¬נ‡§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'foreign',totalWords:10}))
+games.push(g('typing-numbers-words','׳”׳§׳׳“׳× ׳׳¡׳₪׳¨׳™׳ ׳‘׳׳™׳׳™׳','׳”׳§׳׳“ ׳׳¡׳₪׳¨׳™׳ ׳›׳׳™׳׳™׳.','נ”¢','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'numbersWords',totalWords:10}))
+
+// BULK ADDITION 6 ג€” Extra Sequence
+games.push(g('seq-triple','׳¨׳¦׳£ ׳׳©׳•׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 3 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:9,speed:500,mode:'triple'}))
+games.push(g('seq-random','׳¨׳¦׳£ ׳׳§׳¨׳׳™','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳׳§׳¨׳׳™ ׳©׳ ׳¦׳‘׳¢׳™׳.','נ²','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:550,mode:'random'}))
+
+// BULK ADDITION 6 ג€” Extra N-Back
+games.push(g('nback-digits-5','N-Back 5 ׳¡׳₪׳¨׳•׳×','׳–׳”׳” ׳¡׳₪׳¨׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 5.','נ”¢','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:5,totalQ:20,mode:'digits'}))
+games.push(g('nback-letters-4','N-Back 4 ׳׳•׳×׳™׳•׳×','׳–׳”׳” ׳׳•׳×׳™׳•׳× ׳—׳•׳–׳¨׳•׳× ׳‘׳¨׳•׳•׳— ׳©׳ 4.','נ”₪','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:4,totalQ:20,mode:'letters'}))
+
+// BULK ADDITION 6 ג€” Extra Corsi
+games.push(g('corsi-6x6-4','Corsi 6x6 Span 4','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 4 ׳‘׳¨׳©׳× 6x6.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:4,grid:6}))
+games.push(g('corsi-6x6-5','Corsi 6x6 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 6x6.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:6}))
+
+// BULK ADDITION 6 ג€” Extra Flanker
+games.push(g('flanker-emojis','׳₪׳׳ ׳§׳¨ ׳׳™׳׳•׳’׳³׳™׳','׳–׳”׳” ׳׳× ׳”׳׳™׳׳•׳’׳³׳™ ׳”׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ˜€','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'emojis'}))
+games.push(g('flanker-colors-hard','׳₪׳׳ ׳§׳¨ ׳¦׳‘׳¢׳™׳ ׳§׳©׳”','׳–׳”׳” ׳¦׳‘׳¢ ׳“׳•׳׳” ׳׳׳•׳“ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ¨','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'colorsHard'}))
+
+// BULK ADDITION 6 ג€” Extra Task Switch
+games.push(g('taskswitch-emotion','׳¨׳’׳© ׳׳• ׳¦׳•׳¨׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¨׳’׳© ׳׳–׳™׳”׳•׳™ ׳¦׳•׳¨׳”.','נ˜','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'emotion'}))
+games.push(g('taskswitch-direction','׳›׳™׳•׳•׳ ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳›׳™׳•׳•׳ ׳׳¦׳‘׳¢.','ג¡ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'direction'}))
+
+// BULK ADDITION 6 ג€” Extra Dual Task
+games.push(g('dualtask-aim-counting','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳¡׳₪׳™׳¨׳”','׳›׳•׳•׳ ׳•׳¡׳₪׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimCounting'}))
+games.push(g('dualtask-reaction-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳×׳’׳•׳‘׳”+׳”׳§׳׳“׳”','׳”׳’׳‘ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'reactionTyping'}))
+
+// BULK ADDITION 6 ג€” Extra Go/No-Go
+games.push(g('gongo-emojis','Go/No-Go ׳׳™׳׳•׳’׳³׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳™׳׳•׳’׳³׳™׳ ׳©׳׳—׳™׳.','נ˜€','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'emojis'}))
+games.push(g('gongo-positions','Go/No-Go ׳׳™׳§׳•׳׳™׳','׳׳—׳¥ ׳¨׳§ ׳›׳©׳”׳׳˜׳¨׳” ׳‘׳¦׳“ ׳™׳׳™׳.','ג¡ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'positions'}))
+
+// BULK ADDITION 6 ג€” Extra Stop Signal
+games.push(g('stopsignal-emojis','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳™׳׳•׳’׳³׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳™׳׳•׳’׳³׳™ ׳¢׳¦׳•׳‘.','נ˜¢','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'emojis'}))
+games.push(g('stopsignal-sizes','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳’׳“׳׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳¢׳™׳’׳•׳ ׳’׳“׳•׳.','נ”µ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'sizes'}))
+
+// BULK ADDITION 6 ג€” Extra Keep Track
+games.push(g('keeptrack-8','׳׳¢׳§׳‘ 8 ׳§׳˜׳’׳•׳¨׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™׳˜ ׳”׳׳—׳¨׳•׳ ׳‘-8 ׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:6,categories:8}))
+games.push(g('keeptrack-colors','׳׳¢׳§׳‘ ׳¦׳‘׳¢׳™׳','׳–׳›׳¨ ׳׳× ׳”׳¦׳‘׳¢ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ¨','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:4,mode:'colors'}))
+
+// BULK ADDITION 6 ג€” Extra Mental Rotation
+games.push(g('mentrot-90','׳¡׳™׳‘׳•׳‘ 90','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳׳¡׳•׳‘׳‘׳•׳× ׳‘-90 ׳׳¢׳׳•׳×.','נ”„','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:15,angle:90}))
+games.push(g('mentrot-45','׳¡׳™׳‘׳•׳‘ 45','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳׳¡׳•׳‘׳‘׳•׳× ׳‘-45 ׳׳¢׳׳•׳×.','נ”„','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:15,angle:45}))
+
+// BULK ADDITION 6 ג€” Extra Visual Search
+games.push(g('vissearch-horizontal','׳—׳™׳₪׳•׳© ׳׳•׳₪׳§׳™','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳©׳•׳¨׳” ׳׳•׳₪׳§׳™׳×.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:15,distractors:20,mode:'horizontal'}))
+games.push(g('vissearch-vertical','׳—׳™׳₪׳•׳© ׳׳ ׳›׳™','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳¢׳׳•׳“׳” ׳׳ ׳›׳™׳×.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:15,distractors:20,mode:'vertical'}))
+
+// BULK ADDITION 6 ג€” Extra Comparison
+games.push(g('compare-decimal','׳”׳©׳•׳•׳׳× ׳¢׳©׳¨׳•׳ ׳™׳™׳','׳”׳©׳•׳•׳” ׳׳¡׳₪׳¨׳™׳ ׳¢׳©׳¨׳•׳ ׳™׳™׳.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'decimal',totalQ:15}))
+games.push(g('compare-percentage','׳”׳©׳•׳•׳׳× ׳׳—׳•׳–׳™׳','׳”׳©׳•׳•׳” ׳׳—׳•׳–׳™׳ ׳‘׳׳”׳™׳¨׳•׳×.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'percentage',totalQ:15}))
+
+// BULK ADDITION 7 ג€” Mega Wave
+games.push(g('math-quadratic','׳¨׳™׳‘׳•׳¢׳™','׳₪׳×׳•׳¨ ׳׳©׳•׳•׳׳” ׳¨׳™׳‘׳•׳¢׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'quadratic',timePerQ:18,totalQ:8}))
+games.push(g('math-cubic','׳§׳•׳‘׳™','׳₪׳×׳•׳¨ ׳׳©׳•׳•׳׳” ׳§׳•׳‘׳™׳× ׳₪׳©׳•׳˜׳”.','נ§','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cubic',timePerQ:20,totalQ:6}))
+games.push(g('math-logic-puzzle','׳—׳™׳“׳× ׳׳•׳’׳™׳§׳”','׳₪׳×׳•׳¨ ׳—׳™׳“׳× ׳׳•׳’׳™׳§׳” ׳§׳׳׳¡׳™׳×.','נ§©','׳׳•׳’׳™׳§׳”','math',{mode:'logicPuzzle',timePerQ:20,totalQ:6}))
+games.push(g('math-geometry-proof','׳”׳•׳›׳—׳” ׳’׳׳•׳׳˜׳¨׳™׳×','׳”׳•׳›׳— ׳˜׳¢׳ ׳” ׳’׳׳•׳׳˜׳¨׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'geometryProof',timePerQ:25,totalQ:4}))
+games.push(g('math-number-theory','׳×׳•׳¨׳× ׳”׳׳¡׳₪׳¨׳™׳','׳₪׳×׳•׳¨ ׳‘׳¢׳™׳” ׳‘׳×׳•׳¨׳× ׳”׳׳¡׳₪׳¨׳™׳.','נ”¢','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'numberTheory',timePerQ:18,totalQ:8}))
+
+games.push(g('mem-music-notes-3','׳–׳™׳›׳¨׳•׳ ׳×׳•׳•׳™׳ 3','׳–׳›׳•׳¨ 3 ׳×׳•׳•׳™׳ ׳׳•׳–׳™׳§׳׳™׳™׳.','נµ','׳–׳™׳›׳¨׳•׳ ׳©׳׳™׳¢׳×׳™','memoryColors',{count:3,flashMs:2000,mode:'musicNotes'}))
+games.push(g('mem-music-notes-5','׳–׳™׳›׳¨׳•׳ ׳×׳•׳•׳™׳ 5','׳–׳›׳•׳¨ 5 ׳×׳•׳•׳™׳ ׳׳•׳–׳™׳§׳׳™׳™׳.','נµ','׳–׳™׳›׳¨׳•׳ ׳©׳׳™׳¢׳×׳™','memoryColors',{count:5,flashMs:2500,mode:'musicNotes'}))
+
+games.push(g('pattern-dna','׳“׳₪׳•׳¡ DNA','׳”׳©׳׳ ׳¨׳¦׳£ DNA ׳₪׳©׳•׳˜.','נ§¬','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'dna',difficulty:'medium',totalQ:8}))
+games.push(g('pattern-binary','׳“׳₪׳•׳¡ ׳‘׳™׳ ׳׳¨׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳‘׳™׳ ׳׳¨׳™.','נ”¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'binary',difficulty:'medium',totalQ:10}))
+games.push(g('pattern-morse','׳“׳₪׳•׳¡ ׳׳•׳¨׳¡','׳₪׳¢׳ ׳— ׳¨׳¦׳£ ׳׳•׳¨׳¡.','נ“¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'morse',difficulty:'hard',totalQ:8}))
+
+games.push(g('word-palindrome-hard','׳₪׳׳™׳ ׳“׳¨׳•׳ ׳§׳©׳”','׳–׳”׳” ׳₪׳׳™׳ ׳“׳¨׳•׳ ׳‘׳׳ ׳’׳׳™׳×.','נ”','׳©׳₪׳”','word',{mode:'palindrome',difficulty:'hard',totalQ:10}))
+games.push(g('word-lipogram','׳׳™׳₪׳•׳’׳¨׳','׳׳¦׳ ׳׳™׳׳” ׳׳׳ ׳׳•׳× ׳׳¡׳•׳™׳׳×.','נ«','׳©׳₪׳”','word',{mode:'lipogram',totalQ:10}))
+
+games.push(g('focus-optical-illusion','׳׳©׳׳™׳” ׳׳•׳₪׳˜׳™׳×','׳–׳”׳” ׳׳× ׳”׳׳©׳׳™׳” ׳”׳׳•׳₪׳˜׳™׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'opticalIllusion',totalQ:10}))
+games.push(g('focus-ambiguity','׳“׳•-׳׳©׳׳¢׳•׳×','׳–׳”׳” ׳₪׳¨׳™׳˜ ׳¢׳ ׳©׳ ׳™ ׳₪׳¨׳©׳ ׳•׳™׳•׳×.','נ­','׳§׳©׳‘','focusFind',{mode:'ambiguity',totalQ:10}))
+
+games.push(g('aim-zigzag','׳–׳™׳’׳–׳’','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳–׳™׳’׳–׳’.','ג¡','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'zigzag',targets:15,duration:30}))
+games.push(g('aim-spiral','׳¡׳₪׳™׳¨׳׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳₪׳™׳¨׳׳”.','נ€','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'spiral',targets:15,duration:30}))
+
+games.push(g('typing-blind','׳”׳§׳׳“׳” ׳¢׳™׳•׳•׳¨׳×','׳”׳§׳׳“ ׳׳‘׳׳™ ׳׳¨׳׳•׳× ׳׳× ׳”׳׳•׳×׳™׳•׳×.','נ™ˆ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'blind',totalWords:8}))
+games.push(g('typing-shuffled','׳”׳§׳׳“׳” ׳׳¢׳•׳¨׳‘׳×','׳”׳§׳׳“ ׳׳™׳׳™׳ ׳©׳׳•׳×׳™׳•׳×׳™׳”׳ ׳׳¢׳•׳¨׳‘׳•׳×.','נ”€','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'shuffled',totalWords:10}))
+
+games.push(g('seq-quad','׳¨׳¦׳£ ׳¨׳‘׳™׳¢׳™','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 4 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:8,speed:500,mode:'quad'}))
+games.push(g('seq-pent','׳¨׳¦׳£ ׳—׳׳™׳©׳™','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 5 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:10,speed:450,mode:'pent'}))
+
+games.push(g('nback-dual-4','Dual N-Back 4','Dual N-Back ׳‘׳¨׳׳” 4.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:4,totalQ:20,mode:'dual'}))
+games.push(g('nback-triple-2','Triple N-Back 2','Triple N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'triple'}))
+
+games.push(g('corsi-6x6-6','Corsi 6x6 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 6x6.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:6}))
+games.push(g('corsi-6x6-7','Corsi 6x6 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 6x6.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:6}))
+
+games.push(g('flanker-mixed','׳₪׳׳ ׳§׳¨ ׳׳¢׳•׳¨׳‘','׳©׳™׳׳•׳‘ ׳©׳ ׳—׳™׳¦׳™׳, ׳׳¡׳₪׳¨׳™׳ ׳•׳¦׳‘׳¢׳™׳.','נ¨','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'mixed'}))
+games.push(g('flanker-inverted','׳₪׳׳ ׳§׳¨ ׳”׳₪׳•׳','׳–׳”׳” ׳׳× ׳”׳¡׳•׳‘׳‘ ׳›׳©׳”׳׳¨׳›׳– ׳§׳‘׳•׳¢.','נ”„','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'inverted'}))
+
+games.push(g('taskswitch-auditory','׳¦׳׳™׳ ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¦׳׳™׳ ׳׳¦׳‘׳¢.','נµ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'auditory'}))
+games.push(g('taskswitch-tactile','׳׳’׳¢ ׳׳• ׳¦׳•׳¨׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳’׳¢ ׳׳¦׳•׳¨׳”.','ג‹','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'tactile'}))
+
+games.push(g('dualtask-memory-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳”׳§׳׳“׳”','׳–׳›׳•׳¨ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryTyping'}))
+games.push(g('dualtask-reaction-counting','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳×׳’׳•׳‘׳”+׳¡׳₪׳™׳¨׳”','׳”׳’׳‘ ׳•׳¡׳₪׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'reactionCounting'}))
+
+games.push(g('gongo-animals','Go/No-Go ׳—׳™׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳—׳™׳•׳× ׳˜׳•׳¨׳₪׳•׳×.','נ¦','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'animals'}))
+games.push(g('gongo-fruits','Go/No-Go ׳₪׳™׳¨׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳₪׳™׳¨׳•׳× ׳׳“׳•׳׳™׳.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'fruits'}))
+
+games.push(g('stopsignal-directions','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳›׳™׳•׳•׳ ׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳”׳—׳¥ ׳׳¦׳‘׳™׳¢ ׳©׳׳׳׳”.','ג¬…ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'directions'}))
+games.push(g('stopsignal-letters-hard','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳•׳×׳™׳•׳× ׳§׳©׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳× ׳ ׳“׳™׳¨׳”.','נ”₪','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'lettersHard'}))
+
+games.push(g('keeptrack-numbers','׳׳¢׳§׳‘ ׳׳¡׳₪׳¨׳™׳','׳–׳›׳¨ ׳׳× ׳”׳׳¡׳₪׳¨ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”¢','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'numbers'}))
+games.push(g('keeptrack-letters','׳׳¢׳§׳‘ ׳׳•׳×׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳׳•׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”₪','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'letters'}))
+
+games.push(g('mentrot-3d-hard','׳¡׳™׳‘׳•׳‘ ׳×׳׳×-׳׳׳“׳™ ׳§׳©׳”','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳×׳׳×-׳׳׳“׳™׳•׳× ׳׳•׳¨׳›׳‘׳•׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'3dHard'}))
+games.push(g('mentrot-composite','׳¡׳™׳‘׳•׳‘ ׳׳•׳¨׳›׳‘','׳–׳”׳” ׳¦׳•׳¨׳” ׳׳•׳¨׳›׳‘׳× ׳׳¡׳•׳‘׳‘׳×.','נ§©','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:12,mode:'composite'}))
+
+games.push(g('vissearch-radial','׳—׳™׳₪׳•׳© ׳¨׳“׳™׳׳׳™','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳׳¢׳’׳׳™׳ ׳§׳•׳ ׳¦׳ ׳˜׳¨׳™׳™׳.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:12,distractors:25,mode:'radial'}))
+games.push(g('vissearch-scattered','׳—׳™׳₪׳•׳© ׳׳₪׳•׳–׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳¨׳©׳× ׳׳ ׳׳׳•׳¨׳’׳ ׳×.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:12,distractors:25,mode:'scattered'}))
+
+games.push(g('compare-roman','׳”׳©׳•׳•׳׳× ׳¨׳•׳׳׳™׳','׳”׳©׳•׳•׳” ׳׳¡׳₪׳¨׳™׳ ׳¨׳•׳׳™׳™׳.','נ›ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'roman',totalQ:15}))
+games.push(g('compare-fraction-hard','׳”׳©׳•׳•׳׳× ׳©׳‘׳¨׳™׳ ׳§׳©׳”','׳”׳©׳•׳•׳” ׳©׳‘׳¨׳™׳ ׳׳•׳¨׳›׳‘׳™׳.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'fractionHard',totalQ:12}))
+
+games.push(g('color-anagram','׳׳ ׳’׳¨׳ ׳¦׳‘׳¢׳™׳','׳¡׳“׳¨ ׳¦׳‘׳¢׳™׳ ׳׳₪׳™ ׳¡׳“׳¨ ׳”׳§׳©׳×.','נˆ','׳™׳“׳¢','logic',{mode:'colorAnagram',totalQ:10}))
+games.push(g('color-palette','׳₪׳׳˜׳× ׳¦׳‘׳¢׳™׳','׳‘׳—׳¨ ׳׳× ׳”׳¦׳‘׳¢ ׳”׳—׳¡׳¨ ׳‘׳₪׳׳˜׳”.','נ¨','׳™׳“׳¢','logic',{mode:'palette',totalQ:12}))
+
+games.push(g('logic-sudoku','׳¡׳•׳“׳•׳§׳•','׳₪׳×׳•׳¨ ׳¡׳•׳“׳•׳§׳• 4x4.','נ§©','׳׳•׳’׳™׳§׳”','logic',{mode:'sudoku',totalQ:5}))
+games.push(g('logic-kenken','׳§׳-׳§׳','׳₪׳×׳•׳¨ ׳§׳-׳§׳ 4x4.','נ”¢','׳׳•׳’׳™׳§׳”','logic',{mode:'kenken',totalQ:5}))
+
+games.push(g('count-colors','׳¡׳₪׳™׳¨׳× ׳¦׳‘׳¢׳™׳','׳¡׳₪׳•׳¨ ׳›׳׳” ׳₪׳¢׳׳™׳ ׳׳•׳₪׳™׳¢ ׳›׳ ׳¦׳‘׳¢.','נ¨','׳§׳©׳‘','counting',{mode:'colors',max:20,totalQ:10}))
+games.push(g('count-letters','׳¡׳₪׳™׳¨׳× ׳׳•׳×׳™׳•׳×','׳¡׳₪׳•׳¨ ׳›׳׳” ׳₪׳¢׳׳™׳ ׳׳•׳₪׳™׳¢׳” ׳›׳ ׳׳•׳×.','נ”₪','׳§׳©׳‘','counting',{mode:'letters',max:20,totalQ:10}))
+
+games.push(g('react-sequence','׳×׳’׳•׳‘׳” ׳׳¨׳¦׳£','׳׳—׳¥ ׳›׳©׳”׳¨׳¦׳£ ׳׳¡׳×׳™׳™׳.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'sequence'}))
+games.push(g('react-rhythm','׳×׳’׳•׳‘׳” ׳׳§׳¦׳‘','׳׳—׳¥ ׳‘׳§׳¦׳‘ ׳”׳׳•׳–׳™׳§׳׳™.','נ¥','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'rhythm'}))
+
+// BULK ADDITION 8 ג€” Ultra Wave
+games.push(g('math-polygon','׳׳¦׳•׳׳¢','׳—׳©׳‘ ׳–׳•׳•׳™׳•׳× ׳₪׳ ׳™׳׳™׳•׳× ׳©׳ ׳׳¦׳•׳׳¢.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'polygon',timePerQ:15,totalQ:10}))
+games.push(g('math-sphere','׳›׳“׳•׳¨','׳—׳©׳‘ ׳ ׳₪׳— ׳׳• ׳©׳˜׳— ׳₪׳ ׳™׳ ׳©׳ ׳›׳“׳•׳¨.','נ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sphere',timePerQ:15,totalQ:8}))
+games.push(g('math-cone','׳—׳¨׳•׳˜','׳—׳©׳‘ ׳ ׳₪׳— ׳׳• ׳©׳˜׳— ׳₪׳ ׳™׳ ׳©׳ ׳—׳¨׳•׳˜.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cone',timePerQ:15,totalQ:8}))
+games.push(g('math-cylinder','׳’׳׳™׳','׳—׳©׳‘ ׳ ׳₪׳— ׳׳• ׳©׳˜׳— ׳₪׳ ׳™׳ ׳©׳ ׳’׳׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cylinder',timePerQ:15,totalQ:8}))
+
+games.push(g('mem-flags-3','׳–׳™׳›׳¨׳•׳ ׳“׳’׳׳™׳ 3','׳–׳›׳•׳¨ 3 ׳“׳’׳׳™׳.','נ©','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'flags'}))
+games.push(g('mem-flags-5','׳–׳™׳›׳¨׳•׳ ׳“׳’׳׳™׳ 5','׳–׳›׳•׳¨ 5 ׳“׳’׳׳™׳.','נ©','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'flags'}))
+
+games.push(g('pattern-pascal','׳“׳₪׳•׳¡ ׳₪׳¡׳§׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳©׳•׳׳© ׳₪׳¡׳§׳.','נ”÷','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'pascal',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-bernoulli','׳“׳₪׳•׳¡ ׳‘׳¨׳ ׳•׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳‘׳¨׳ ׳•׳׳™.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'bernoulli',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-scrabble','׳¡׳§׳¨׳‘׳','׳—׳©׳‘ ׳ ׳™׳§׳•׳“ ׳׳™׳׳” ׳‘׳¡׳§׳¨׳‘׳.','נ²','׳©׳₪׳”','word',{mode:'scrabble',totalQ:10}))
+games.push(g('word-boggle','׳‘׳•׳’׳','׳׳¦׳ ׳׳™׳׳™׳ ׳‘׳¨׳©׳× ׳׳•׳×׳™׳•׳×.','נ”','׳©׳₪׳”','word',{mode:'boggle',totalQ:8}))
+
+games.push(g('focus-magic-eye','׳¢׳™׳ ׳§׳¡׳•׳׳”','׳¨׳׳” ׳×׳׳•׳ ׳” ׳ ׳¡׳×׳¨׳× ׳‘׳¢׳™׳ ׳§׳¡׳•׳׳”.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'magicEye',totalQ:5}))
+games.push(g('focus-stereogram','׳¡׳˜׳¨׳™׳׳•׳’׳¨׳','׳¨׳׳” ׳×׳׳•׳¨׳” ׳×׳׳×-׳׳׳“׳™׳×.','נ§','׳§׳©׳‘','focusFind',{mode:'stereogram',totalQ:5}))
+
+games.push(g('aim-pong','׳₪׳•׳ ׳’','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳₪׳•׳ ׳’.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'pong',targets:20,duration:30}))
+games.push(g('aim-breakout','׳‘׳¨׳™׳™׳§׳׳•׳˜','׳”׳§׳© ׳¢׳ ׳׳‘׳ ׳™׳ ׳‘׳‘׳¨׳™׳™׳§׳׳•׳˜.','נ§±','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'breakout',targets:30,duration:30}))
+
+games.push(g('typing-password','׳”׳§׳׳“׳× ׳¡׳™׳¡׳׳׳•׳×','׳”׳§׳׳“ ׳¡׳™׳¡׳׳׳•׳× ׳׳•׳¨׳›׳‘׳•׳×.','נ”’','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'password',totalWords:8}))
+games.push(g('typing-code','׳”׳§׳׳“׳× ׳§׳•׳“','׳”׳§׳׳“ ׳§׳•׳“ ׳×׳›׳ ׳•׳× ׳₪׳©׳•׳˜.','נ’»','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'code',totalWords:5}))
+
+games.push(g('seq-hepta','׳¨׳¦׳£ ׳©׳‘׳™׳¢׳™','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 7 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:7,speed:550,mode:'hepta'}))
+games.push(g('seq-octa','׳¨׳¦׳£ ׳©׳׳™׳ ׳™','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 8 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:8,speed:500,mode:'octa'}))
+
+games.push(g('nback-auditory-2','N-Back 2 ׳©׳׳™׳¢׳×׳™','׳–׳”׳” ׳¦׳׳™׳׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— ׳©׳ 2.','נ””','׳–׳™׳›׳¨׳•׳ ׳©׳׳™׳¢׳×׳™','nback',{n:2,totalQ:20,mode:'auditory'}))
+games.push(g('nback-auditory-3','N-Back 3 ׳©׳׳™׳¢׳×׳™','׳–׳”׳” ׳¦׳׳™׳׳™׳ ׳—׳•׳–׳¨׳™׳ ׳‘׳¨׳•׳•׳— ׳©׳ 3.','נ””','׳–׳™׳›׳¨׳•׳ ׳©׳׳™׳¢׳×׳™','nback',{n:3,totalQ:20,mode:'auditory'}))
+
+games.push(g('corsi-6x6-8','Corsi 6x6 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 6x6.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:6}))
+games.push(g('corsi-6x6-9','Corsi 6x6 Span 9','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 9 ׳‘׳¨׳©׳× 6x6.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:9,grid:6}))
+
+games.push(g('flanker-auditory','׳₪׳׳ ׳§׳¨ ׳©׳׳™׳¢׳×׳™','׳–׳”׳” ׳¦׳׳™׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ””','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'auditory'}))
+games.push(g('flanker-tactile','׳₪׳׳ ׳§׳¨ ׳׳™׳©׳•׳©׳™','׳–׳”׳” ׳׳’׳¢ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג‹','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'tactile'}))
+
+games.push(g('taskswitch-olfactory','׳¨׳™׳— ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¨׳™׳— ׳׳¦׳‘׳¢.','נ‘ƒ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'olfactory'}))
+games.push(g('taskswitch-gustatory','׳˜׳¢׳ ׳׳• ׳¦׳׳™׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳˜׳¢׳ ׳׳¦׳׳™׳.','נ‘…','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'gustatory'}))
+
+games.push(g('dualtask-aim-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳×׳’׳•׳‘׳”','׳›׳•׳•׳ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimReaction'}))
+games.push(g('dualtask-memory-aim','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳›׳•׳•׳ ׳×','׳–׳›׳•׳¨ ׳•׳›׳•׳•׳ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryAim'}))
+
+games.push(g('gongo-vehicles','Go/No-Go ׳›׳׳™ ׳¨׳›׳‘','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳›׳׳™ ׳¨׳›׳‘ ׳׳”׳™׳¨׳™׳.','נ—','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'vehicles'}))
+games.push(g('gongo-instruments','Go/No-Go ׳›׳׳™ ׳ ׳’׳™׳ ׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳›׳׳™ ׳ ׳’׳™׳ ׳” ׳׳™׳×׳¨׳™׳™׳.','נ»','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'instruments'}))
+
+games.push(g('stopsignal-shapes','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¦׳•׳¨׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳¦׳•׳¨׳” ׳׳¡׳•׳™׳׳×.','נ”·','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'shapes'}))
+games.push(g('stopsignal-symbols','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¡׳™׳׳ ׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳¡׳™׳׳ ׳׳¡׳•׳™׳.','נ”£','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'symbols'}))
+
+games.push(g('keeptrack-shapes','׳׳¢׳§׳‘ ׳¦׳•׳¨׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳¦׳•׳¨׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”·','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'shapes'}))
+games.push(g('keeptrack-symbols','׳׳¢׳§׳‘ ׳¡׳™׳׳ ׳™׳','׳–׳›׳¨ ׳׳× ׳”׳¡׳™׳׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”£','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'symbols'}))
+
+games.push(g('mentrot-impossible','׳¡׳™׳‘׳•׳‘ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳¦׳•׳¨׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳•׳× ׳׳‘׳—׳™׳ ׳” ׳’׳׳•׳׳˜׳¨׳™׳×.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossible'}))
+games.push(g('mentrot-necker','׳§׳•׳‘׳™׳™׳× ׳ ׳§׳¨','׳”׳—׳׳£ ׳₪׳¨׳©׳ ׳•׳× ׳©׳ ׳§׳•׳‘׳™׳™׳× ׳ ׳§׳¨.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'necker'}))
+
+games.push(g('vissearch-3d','׳—׳™׳₪׳•׳© ׳×׳׳×-׳׳׳“׳™','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳¡׳¦׳ ׳” ׳×׳׳×-׳׳׳“׳™׳×.','נ§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'3d'}))
+games.push(g('vissearch-depth','׳—׳™׳₪׳•׳© ׳‘׳¢׳•׳׳§','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳¢׳•׳׳§ ׳©׳“׳” ׳¨׳׳™׳™׳”.','נ‘ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'depth'}))
+
+games.push(g('compare-area','׳”׳©׳•׳•׳׳× ׳©׳˜׳—׳™׳','׳”׳©׳•׳•׳” ׳©׳˜׳—׳™׳ ׳©׳ ׳¦׳•׳¨׳•׳×.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'area',totalQ:12}))
+games.push(g('compare-perimeter','׳”׳©׳•׳•׳׳× ׳”׳™׳§׳₪׳™׳','׳”׳©׳•׳•׳” ׳”׳™׳§׳₪׳™׳ ׳©׳ ׳¦׳•׳¨׳•׳×.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'perimeter',totalQ:12}))
+
+games.push(g('color-monochrome','׳׳•׳ ׳•׳›׳¨׳•׳','׳–׳”׳” ׳’׳•׳•׳ ׳™׳ ׳©׳ ׳׳•׳×׳• ׳¦׳‘׳¢.','נ¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'monochrome',totalQ:15}))
+games.push(g('color-neon','׳ ׳™׳׳•׳','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳–׳•׳”׳¨׳™׳.','ג¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'neon',totalQ:15}))
+
+games.push(g('logic-minesweeper','׳©׳•׳׳” ׳׳•׳§׳©׳™׳','׳₪׳×׳•׳¨ ׳©׳•׳׳” ׳׳•׳§׳©׳™׳ 5x5.','נ’£','׳׳•׳’׳™׳§׳”','logic',{mode:'minesweeper',totalQ:5}))
+games.push(g('logic-nonogram','׳ ׳•׳ ׳•׳’׳¨׳','׳₪׳×׳•׳¨ ׳ ׳•׳ ׳•׳’׳¨׳ 5x5.','נ“','׳׳•׳’׳™׳§׳”','logic',{mode:'nonogram',totalQ:5}))
+
+games.push(g('count-dots','׳¡׳₪׳™׳¨׳× ׳ ׳§׳•׳“׳•׳×','׳¡׳₪׳•׳¨ ׳ ׳§׳•׳“׳•׳× ׳‘׳¨׳©׳×.','נ”µ','׳§׳©׳‘','counting',{mode:'dots',max:25,totalQ:10}))
+games.push(g('count-lines','׳¡׳₪׳™׳¨׳× ׳§׳•׳•׳™׳','׳¡׳₪׳•׳¨ ׳§׳•׳•׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ“','׳§׳©׳‘','counting',{mode:'lines',max:20,totalQ:10}))
+
+games.push(g('react-acceleration','׳×׳’׳•׳‘׳” ׳׳”׳׳¦׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳”׳׳¦׳” ׳׳’׳™׳¢׳” ׳׳¡׳£.','ג¡','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'acceleration'}))
+games.push(g('react-deceleration','׳×׳’׳•׳‘׳” ׳׳”׳׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳”׳׳˜׳” ׳׳’׳™׳¢׳” ׳׳¡׳£.','נ›‘','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'deceleration'}))
+
+// BULK ADDITION 9 ג€” Supreme Wave
+games.push(g('math-parabola','׳₪׳¨׳‘׳•׳׳”','׳—׳©׳‘ ׳ ׳§׳•׳“׳× ׳—׳™׳×׳•׳ ׳©׳ ׳₪׳¨׳‘׳•׳׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'parabola',timePerQ:18,totalQ:8}))
+games.push(g('math-ellipse','׳׳׳™׳₪׳¡׳”','׳—׳©׳‘ ׳ ׳§׳•׳“׳•׳× ׳¢׳ ׳׳׳™׳₪׳¡׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ellipse',timePerQ:18,totalQ:8}))
+games.push(g('math-hyperbola','׳”׳™׳₪׳¨׳‘׳•׳׳”','׳—׳©׳‘ ׳ ׳§׳•׳“׳•׳× ׳¢׳ ׳”׳™׳₪׳¨׳‘׳•׳׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'hyperbola',timePerQ:20,totalQ:6}))
+games.push(g('math-trigonometry','׳˜׳¨׳™׳’׳•׳ ׳•׳׳˜׳¨׳™׳”','׳—׳©׳‘ ׳¢׳¨׳ ׳©׳ ׳₪׳•׳ ׳§׳¦׳™׳” ׳˜׳¨׳™׳’׳•׳ ׳•׳׳˜׳¨׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'trigonometry',timePerQ:15,totalQ:10}))
+
+games.push(g('mem-capitals-3','׳–׳™׳›׳¨׳•׳ ׳¢׳¨׳™׳ ׳‘׳™׳¨׳•׳× 3','׳–׳›׳•׳¨ 3 ׳¢׳¨׳™ ׳‘׳™׳¨׳”.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'capitals'}))
+games.push(g('mem-capitals-5','׳–׳™׳›׳¨׳•׳ ׳¢׳¨׳™׳ ׳‘׳™׳¨׳•׳× 5','׳–׳›׳•׳¨ 5 ׳¢׳¨׳™ ׳‘׳™׳¨׳”.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'capitals'}))
+
+games.push(g('pattern-euler','׳“׳₪׳•׳¡ ׳׳•׳™׳׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳™׳׳¨.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'euler',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-catalan','׳“׳₪׳•׳¡ ׳§׳˜׳׳׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳§׳˜׳׳׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'catalan',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-cryptogram','׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳','׳₪׳¢׳ ׳— ׳”׳•׳“׳¢׳” ׳׳•׳¦׳₪׳ ׳×.','נ”','׳©׳₪׳”','word',{mode:'cryptogram',totalQ:5}))
+games.push(g('word-cipher','׳¦׳•׳₪׳','׳₪׳¢׳ ׳— ׳¦׳•׳₪׳ ׳”׳—׳׳₪׳”.','נ”‘','׳©׳₪׳”','word',{mode:'cipher',totalQ:5}))
+
+games.push(g('focus-anaglyph','׳׳ ׳’׳׳™׳£','׳¨׳׳” ׳×׳׳•׳ ׳” ׳×׳׳×-׳׳׳“׳™׳× ׳‘׳׳ ׳’׳׳™׳£.','נ‘“','׳§׳©׳‘','focusFind',{mode:'anaglyph',totalQ:5}))
+games.push(g('focus-autostereogram','׳׳•׳˜׳•׳¡׳˜׳¨׳™׳׳•׳’׳¨׳','׳¨׳׳” ׳×׳׳•׳ ׳” ׳×׳׳×-׳׳׳“׳™׳× ׳׳׳ ׳¢׳–׳¨׳™׳.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'autostereogram',totalQ:5}))
+
+games.push(g('aim-tetris','׳˜׳˜׳¨׳™׳¡','׳”׳§׳© ׳¢׳ ׳׳‘׳ ׳™׳ ׳‘׳˜׳˜׳¨׳™׳¡.','נ§±','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'tetris',targets:20,duration:30}))
+games.push(g('aim-snake-game','׳׳©׳—׳§ ׳ ׳—׳©','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳•׳× ׳‘׳׳©׳—׳§ ׳ ׳—׳©.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'snakeGame',targets:20,duration:30}))
+
+games.push(g('typing-braille','׳‘׳¨׳™׳™׳','׳”׳§׳׳“ ׳‘׳‘׳¨׳™׳™׳.','נ‘†','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'braille',totalWords:5}))
+games.push(g('typing-morse','׳׳•׳¨׳¡','׳”׳§׳׳“ ׳‘׳§׳•׳“ ׳׳•׳¨׳¡.','נ“¡','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'morse',totalWords:5}))
+
+games.push(g('seq-nona','׳¨׳¦׳£ ׳×׳©׳™׳¢׳™','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 9 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:9,speed:450,mode:'nona'}))
+games.push(g('seq-deca','׳¨׳¦׳£ ׳¢׳©׳™׳¨׳™','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 10 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:10,speed:400,mode:'deca'}))
+
+games.push(g('nback-quad-2','Quad N-Back 2','Quad N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'quad'}))
+games.push(g('nback-quad-3','Quad N-Back 3','Quad N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'quad'}))
+
+games.push(g('corsi-7x7-5','Corsi 7x7 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 7x7.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:7}))
+games.push(g('corsi-7x7-6','Corsi 7x7 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 7x7.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:7}))
+
+games.push(g('flanker-gustatory','׳₪׳׳ ׳§׳¨ ׳˜׳¢׳׳™׳','׳–׳”׳” ׳˜׳¢׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ‘…','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'gustatory'}))
+games.push(g('flanker-olfactory','׳₪׳׳ ׳§׳¨ ׳¨׳™׳—׳•׳×','׳–׳”׳” ׳¨׳™׳— ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ‘ƒ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'olfactory'}))
+
+games.push(g('taskswitch-thermal','׳˜׳׳₪׳¨׳˜׳•׳¨׳” ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳˜׳׳₪׳¨׳˜׳•׳¨׳” ׳׳¦׳‘׳¢.','נ¡ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'thermal'}))
+games.push(g('taskswitch-luminous','׳‘׳”׳™׳¨׳•׳× ׳׳• ׳¦׳׳™׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳‘׳”׳™׳¨׳•׳× ׳׳¦׳׳™׳.','נ’¡','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'luminous'}))
+
+games.push(g('dualtask-typing-aim','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳”׳§׳׳“׳”+׳›׳•׳•׳ ׳×','׳”׳§׳׳“ ׳•׳›׳•׳•׳ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'typingAim'}))
+games.push(g('dualtask-counting-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳¡׳₪׳™׳¨׳”+׳×׳’׳•׳‘׳”','׳¡׳₪׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'countingReaction'}))
+
+games.push(g('gongo-planets','Go/No-Go ׳›׳•׳›׳‘׳™ ׳׳›׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳›׳•׳›׳‘׳™ ׳׳›׳× ׳’׳“׳•׳׳™׳.','נ×','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'planets'}))
+games.push(g('gongo-elements','Go/No-Go ׳™׳¡׳•׳“׳•׳× ׳›׳™׳׳™׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳™׳¡׳•׳“׳•׳× ׳׳×׳›׳×׳™׳™׳.','ג—ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'elements'}))
+
+games.push(g('stopsignal-flags','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳“׳’׳׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳“׳’׳ ׳׳¡׳•׳™׳.','נ©','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'flags'}))
+games.push(g('stopsignal-animals','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳—׳™׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳—׳™׳” ׳׳¡׳•׳™׳׳×.','נ¦','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'animals'}))
+
+games.push(g('keeptrack-animals','׳׳¢׳§׳‘ ׳—׳™׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳—׳™׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ¦','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'animals'}))
+games.push(g('keeptrack-fruits','׳׳¢׳§׳‘ ׳₪׳™׳¨׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳₪׳¨׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'fruits'}))
+
+games.push(g('mentrot-penrose','׳׳©׳•׳׳© ׳₪׳ ׳¨׳•׳–','׳–׳”׳” ׳׳ ׳¦׳•׳¨׳” ׳׳₪׳©׳¨׳™׳× ׳׳• ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'penrose'}))
+games.push(g('mentrot-escher','׳׳׳ ׳•׳× ׳׳©׳¨','׳–׳”׳” ׳׳ ׳¦׳•׳¨׳” ׳׳₪׳©׳¨׳™׳× ׳׳• ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ¨','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'escher'}))
+
+games.push(g('vissearch-motion','׳—׳™׳₪׳•׳© ׳‘׳×׳ ׳•׳¢׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳×׳ ׳•׳¢׳”.','נƒ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'motion'}))
+games.push(g('vissearch-color-blind','׳—׳™׳₪׳•׳© ׳¢׳™׳•׳•׳¨ ׳¦׳‘׳¢׳™׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳׳ ׳”׳‘׳—׳ ׳” ׳‘׳¦׳‘׳¢.','נ‘ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'colorBlind'}))
+
+games.push(g('compare-volume','׳”׳©׳•׳•׳׳× ׳ ׳₪׳—׳™׳','׳”׳©׳•׳•׳” ׳ ׳₪׳—׳™׳ ׳©׳ ׳×׳™׳‘׳•׳×.','נ§','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'volume',totalQ:12}))
+games.push(g('compare-surface','׳”׳©׳•׳•׳׳× ׳©׳˜׳—׳™ ׳₪׳ ׳™׳','׳”׳©׳•׳•׳” ׳©׳˜׳—׳™ ׳₪׳ ׳™׳ ׳©׳ ׳×׳™׳‘׳•׳×.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'surface',totalQ:12}))
+
+games.push(g('color-pastel','׳₪׳¡׳˜׳','׳–׳”׳” ׳’׳•׳•׳ ׳™ ׳₪׳¡׳˜׳.','נ¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'pastel',totalQ:15}))
+games.push(g('color-metallic','׳׳˜׳׳׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳˜׳׳׳™׳™׳.','ג¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'metallic',totalQ:15}))
+
+games.push(g('logic-kakuro','׳§׳׳§׳•׳¨׳•','׳₪׳×׳•׳¨ ׳§׳׳§׳•׳¨׳• 4x4.','נ”¢','׳׳•׳’׳™׳§׳”','logic',{mode:'kakuro',totalQ:5}))
+games.push(g('logic-futoshiki','׳₪׳•׳˜׳•׳©׳™׳§׳™','׳₪׳×׳•׳¨ ׳₪׳•׳˜׳•׳©׳™׳§׳™ 4x4.','נ“','׳׳•׳’׳™׳§׳”','logic',{mode:'futoshiki',totalQ:5}))
+
+games.push(g('count-shapes','׳¡׳₪׳™׳¨׳× ׳¦׳•׳¨׳•׳×','׳¡׳₪׳•׳¨ ׳¦׳•׳¨׳•׳× ׳׳•׳¨׳›׳‘׳•׳×.','נ”·','׳§׳©׳‘','counting',{mode:'shapes',max:20,totalQ:10}))
+games.push(g('count-angles','׳¡׳₪׳™׳¨׳× ׳–׳•׳•׳™׳•׳×','׳¡׳₪׳•׳¨ ׳–׳•׳•׳™׳•׳× ׳‘׳×׳׳•׳ ׳”.','נ“','׳§׳©׳‘','counting',{mode:'angles',max:20,totalQ:10}))
+
+games.push(g('react-direction','׳×׳’׳•׳‘׳” ׳׳›׳™׳•׳•׳','׳׳—׳¥ ׳׳₪׳™ ׳›׳™׳•׳•׳ ׳”׳—׳¥.','ג¡ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'direction'}))
+games.push(g('react-color','׳×׳’׳•׳‘׳” ׳׳¦׳‘׳¢','׳׳—׳¥ ׳׳₪׳™ ׳”׳¦׳‘׳¢ ׳”׳׳•׳₪׳™׳¢.','נ¨','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'color'}))
+
+// BULK ADDITION 10 ג€” Ultimate Wave
+games.push(g('math-limits','׳’׳‘׳•׳׳•׳×','׳—׳©׳‘ ׳’׳‘׳•׳׳•׳× ׳©׳ ׳₪׳•׳ ׳§׳¦׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'limits',timePerQ:20,totalQ:6}))
+games.push(g('math-continuity','׳¨׳¦׳™׳₪׳•׳×','׳”׳—׳׳˜ ׳׳ ׳₪׳•׳ ׳§׳¦׳™׳” ׳¨׳¦׳™׳₪׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'continuity',timePerQ:18,totalQ:8}))
+games.push(g('math-differentiability','׳’׳–׳™׳¨׳•׳×','׳”׳—׳׳˜ ׳׳ ׳₪׳•׳ ׳§׳¦׳™׳” ׳ ׳’׳–׳¨׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'differentiability',timePerQ:18,totalQ:8}))
+games.push(g('math-integrability','׳׳™׳ ׳˜׳’׳¨׳‘׳™׳׳™׳•׳×','׳”׳—׳׳˜ ׳׳ ׳₪׳•׳ ׳§׳¦׳™׳” ׳׳™׳ ׳˜׳’׳¨׳‘׳™׳׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'integrability',timePerQ:20,totalQ:6}))
+
+games.push(g('mem-oceans-3','׳–׳™׳›׳¨׳•׳ ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳ 3','׳–׳›׳•׳¨ 3 ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳.','נ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'oceans'}))
+games.push(g('mem-oceans-5','׳–׳™׳›׳¨׳•׳ ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳ 5','׳–׳›׳•׳¨ 5 ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳.','נ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'oceans'}))
+
+games.push(g('pattern-golden','׳“׳₪׳•׳¡ ׳”׳–׳”׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳™׳—׳¡ ׳”׳–׳”׳‘.','ג¨','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'golden',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-fibonacci-hard','׳“׳₪׳•׳¡ ׳₪׳™׳‘׳•׳ ׳׳¦׳³׳™ ׳§׳©׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳™׳‘׳•׳ ׳׳¦׳³׳™ ׳׳•׳¨׳›׳‘.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'fibonacciHard',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-acrostic','׳׳§׳¨׳•׳¡׳˜׳™׳›׳•׳','׳׳¦׳ ׳׳™׳׳” ׳‘׳׳•׳×׳™׳•׳× ׳¨׳׳©׳•׳ ׳•׳×.','נ“','׳©׳₪׳”','word',{mode:'acrostic',totalQ:8}))
+games.push(g('word-ladder','׳¡׳•׳׳ ׳׳™׳׳™׳','׳©׳ ׳” ׳׳™׳׳” ׳׳—׳× ׳׳׳—׳¨׳× ׳‘׳”׳—׳׳₪׳× ׳׳•׳× ׳׳—׳×.','נ×','׳©׳₪׳”','word',{mode:'ladder',totalQ:5}))
+
+games.push(g('focus-persistence','׳×׳׳“׳” ׳•׳™׳–׳•׳׳׳™׳×','׳–׳”׳” ׳©׳™׳ ׳•׳™ ׳§׳˜׳ ׳‘׳×׳׳•׳ ׳” ׳׳׳•׳¨׳ ׳–׳׳.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'persistence',totalQ:5}))
+games.push(g('focus-attentional-blink','Blink ׳§׳©׳‘','׳–׳”׳” ׳©׳ ׳™ ׳׳¡׳₪׳¨׳™׳ ׳‘׳–׳¨׳ ׳׳”׳™׳¨.','ג¡','׳§׳©׳‘','focusFind',{mode:'attentionalBlink',totalQ:10}))
+
+games.push(g('aim-dodge','׳”׳×׳—׳׳§׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳•׳× ׳×׳•׳ ׳›׳“׳™ ׳”׳×׳—׳׳§׳•׳× ׳׳׳›׳©׳•׳׳™׳.','נ«','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'dodge',targets:15,duration:30}))
+games.push(g('aim-catch','׳×׳₪׳™׳¡׳”','׳×׳₪׳•׳¡ ׳׳˜׳¨׳•׳× ׳ ׳•׳₪׳׳•׳×.','נ–ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'catch',targets:20,duration:30}))
+
+games.push(g('typing-stenography','׳¡׳˜׳ ׳•׳’׳¨׳₪׳™׳”','׳”׳§׳׳“ ׳‘׳¡׳˜׳ ׳•׳’׳¨׳₪׳™׳”.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'stenography',totalWords:5}))
+games.push(g('typing-shorthand','׳©׳•׳¨׳˜׳”׳ ׳“','׳”׳§׳׳“ ׳‘׳©׳•׳¨׳˜׳”׳ ׳“.','גן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'shorthand',totalWords:5}))
+
+games.push(g('seq-hendeca','׳¨׳¦׳£ ׳׳—׳“ ׳¢׳©׳¨','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 11 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:11,speed:350,mode:'hendeca'}))
+games.push(g('seq-dodeca','׳¨׳¦׳£ ׳©׳ ׳™׳ ׳¢׳©׳¨','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 12 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:12,speed:300,mode:'dodeca'}))
+
+games.push(g('nback-quint-2','Quint N-Back 2','Quint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'quint'}))
+games.push(g('nback-quint-3','Quint N-Back 3','Quint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'quint'}))
+
+games.push(g('corsi-7x7-7','Corsi 7x7 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 7x7.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:7}))
+games.push(g('corsi-7x7-8','Corsi 7x7 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 7x7.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:7}))
+
+games.push(g('flanker-thermal','׳₪׳׳ ׳§׳¨ ׳˜׳׳₪׳¨׳˜׳•׳¨׳•׳×','׳–׳”׳” ׳˜׳׳₪׳¨׳˜׳•׳¨׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ¡ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'thermal'}))
+games.push(g('flanker-luminous','׳₪׳׳ ׳§׳¨ ׳‘׳”׳™׳¨׳•׳×','׳–׳”׳” ׳‘׳”׳™׳¨׳•׳× ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ’¡','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'luminous'}))
+
+games.push(g('taskswitch-texture','׳׳¨׳§׳ ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳¨׳§׳ ׳׳¦׳‘׳¢.','ג‹','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'texture'}))
+games.push(g('taskswitch-weight','׳׳©׳§׳ ׳׳• ׳¦׳׳™׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳©׳§׳ ׳׳¦׳׳™׳.','ג–ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'weight'}))
+
+games.push(g('dualtask-typing-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳”׳§׳׳“׳”+׳×׳’׳•׳‘׳”','׳”׳§׳׳“ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'typingReaction'}))
+games.push(g('dualtask-aim-counting','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳¡׳₪׳™׳¨׳”','׳›׳•׳•׳ ׳•׳¡׳₪׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimCounting'}))
+
+games.push(g('gongo-mountains','Go/No-Go ׳”׳¨׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳”׳¨׳™׳ ׳’׳‘׳•׳”׳™׳.','נ”ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'mountains'}))
+games.push(g('gongo-rivers','Go/No-Go ׳ ׳”׳¨׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳ ׳”׳¨׳•׳× ׳׳¨׳•׳›׳™׳.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'rivers'}))
+
+games.push(g('stopsignal-planets','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳›׳•׳›׳‘׳™ ׳׳›׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳›׳•׳›׳‘ ׳׳›׳× ׳׳¡׳•׳™׳.','נ×','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'planets'}))
+games.push(g('stopsignal-elements','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳™׳¡׳•׳“׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳™׳¡׳•׳“ ׳›׳™׳׳™ ׳׳¡׳•׳™׳.','ג—ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'elements'}))
+
+games.push(g('keeptrack-planets','׳׳¢׳§׳‘ ׳›׳•׳›׳‘׳™ ׳׳›׳×','׳–׳›׳¨ ׳׳× ׳›׳•׳›׳‘ ׳”׳׳›׳× ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ×','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'planets'}))
+games.push(g('keeptrack-elements','׳׳¢׳§׳‘ ׳™׳¡׳•׳“׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳™׳¡׳•׳“ ׳”׳›׳™׳׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג—ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'elements'}))
+
+games.push(g('mentrot-ambiguous','׳¡׳™׳‘׳•׳‘ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳¦׳•׳¨׳” ׳“׳•-׳׳©׳׳¢׳™׳×.','נ­','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguous'}))
+games.push(g('mentrot-impossible-figure','׳¦׳•׳¨׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳¦׳•׳¨׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳× ׳׳‘׳—׳™׳ ׳” ׳’׳׳•׳׳˜׳¨׳™׳×.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleFigure'}))
+
+games.push(g('vissearch-orthographic','׳—׳™׳₪׳•׳© ׳׳•׳¨׳×׳•׳’׳¨׳₪׳™','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳”׳™׳˜׳ ׳׳•׳¨׳×׳•׳’׳¨׳₪׳™.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'orthographic'}))
+games.push(g('vissearch-isometric','׳—׳™׳₪׳•׳© ׳׳™׳–׳•׳׳˜׳¨׳™','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳”׳™׳˜׳ ׳׳™׳–׳•׳׳˜׳¨׳™.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'isometric'}))
+
+games.push(g('compare-density','׳”׳©׳•׳•׳׳× ׳¦׳₪׳™׳₪׳•׳×','׳”׳©׳•׳•׳” ׳¦׳₪׳™׳₪׳•׳× ׳©׳ ׳—׳•׳׳¨׳™׳.','נ§','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'density',totalQ:10}))
+games.push(g('compare-speed','׳”׳©׳•׳•׳׳× ׳׳”׳™׳¨׳•׳×','׳”׳©׳•׳•׳” ׳׳”׳™׳¨׳•׳™׳•׳× ׳©׳ ׳׳•׳‘׳™׳™׳§׳˜׳™׳.','ג¡','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'speed',totalQ:10}))
+
+games.push(g('color-neon-hard','׳ ׳™׳׳•׳ ׳§׳©׳”','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳–׳•׳”׳¨׳™׳ ׳‘׳׳”׳™׳¨׳•׳× ׳’׳‘׳•׳”׳”.','ג¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'neonHard',totalQ:15}))
+games.push(g('color-pastel-hard','׳₪׳¡׳˜׳ ׳§׳©׳”','׳–׳”׳” ׳’׳•׳•׳ ׳™ ׳₪׳¡׳˜׳ ׳‘׳׳”׳™׳¨׳•׳× ׳’׳‘׳•׳”׳”.','נ¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'pastelHard',totalQ:15}))
+
+games.push(g('logic-hidato','׳”׳™׳“׳׳˜׳•','׳₪׳×׳•׳¨ ׳”׳™׳“׳׳˜׳• 4x4.','נ”¢','׳׳•׳’׳™׳§׳”','logic',{mode:'hidato',totalQ:5}))
+games.push(g('logic-nurikabe','׳ ׳•׳¨׳™׳§׳׳‘׳”','׳₪׳×׳•׳¨ ׳ ׳•׳¨׳™׳§׳׳‘׳” 4x4.','נן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'nurikabe',totalQ:5}))
+
+games.push(g('count-circles','׳¡׳₪׳™׳¨׳× ׳׳¢׳’׳׳™׳','׳¡׳₪׳•׳¨ ׳׳¢׳’׳׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג­•','׳§׳©׳‘','counting',{mode:'circles',max:20,totalQ:10}))
+games.push(g('count-triangles','׳¡׳₪׳™׳¨׳× ׳׳©׳•׳׳©׳™׳','׳¡׳₪׳•׳¨ ׳׳©׳•׳׳©׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ”÷','׳§׳©׳‘','counting',{mode:'triangles',max:20,totalQ:10}))
+
+games.push(g('react-pattern','׳×׳’׳•׳‘׳” ׳׳“׳₪׳•׳¡','׳׳—׳¥ ׳›׳©׳“׳₪׳•׳¡ ׳—׳•׳–׳¨ ׳¢׳ ׳¢׳¦׳׳•.','נ”','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'pattern'}))
+games.push(g('react-inhibition','׳×׳’׳•׳‘׳” ׳¢׳ ׳“׳™׳›׳•׳™','׳׳—׳¥ ׳¨׳§ ׳›׳©׳׳™׳ ׳“׳™׳›׳•׳™.','נ«','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'inhibition'}))
+
+// BULK ADDITION 11 ג€” Grand Finale
+games.push(g('math-maclaurin','׳׳§׳׳•׳¨׳','׳—׳©׳‘ ׳¡׳“׳¨׳× ׳׳§׳׳•׳¨׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'maclaurin',timePerQ:20,totalQ:6}))
+games.push(g('math-taylor','׳˜׳™׳™׳׳•׳¨','׳—׳©׳‘ ׳¡׳“׳¨׳× ׳˜׳™׳™׳׳•׳¨.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'taylor',timePerQ:20,totalQ:6}))
+games.push(g('math-fourier','׳₪׳•׳¨׳™׳”','׳—׳©׳‘ ׳¡׳“׳¨׳× ׳₪׳•׳¨׳™׳” ׳₪׳©׳•׳˜׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'fourier',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-seasons-3','׳–׳™׳›׳¨׳•׳ ׳¢׳•׳ ׳•׳× 3','׳–׳›׳•׳¨ 3 ׳¢׳•׳ ׳•׳×.','נ‚','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'seasons'}))
+games.push(g('mem-seasons-5','׳–׳™׳›׳¨׳•׳ ׳¢׳•׳ ׳•׳× 5','׳–׳›׳•׳¨ 5 ׳¢׳•׳ ׳•׳×.','נ‚','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'seasons'}))
+
+games.push(g('pattern-chaos','׳“׳₪׳•׳¡ ׳›׳׳•׳¡','׳”׳©׳׳ ׳¨׳¦׳£ ׳›׳׳•׳˜׳™ ׳₪׳¡׳‘׳“׳•-׳׳§׳¨׳׳™.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'chaos',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-fractal','׳“׳₪׳•׳¡ ׳₪׳¨׳§׳˜׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳¨׳§׳˜׳׳™.','נ¿','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'fractal',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-rebus','׳¨׳‘׳•׳¡','׳₪׳×׳— ׳¨׳‘׳•׳¡ ׳×׳׳•׳ ׳•׳×.','נ–¼ן¸','׳©׳₪׳”','word',{mode:'rebus',totalQ:8}))
+games.push(g('word-charade','׳©׳¨׳“׳•׳×','׳ ׳—׳© ׳׳™׳׳” ׳׳©׳—׳§׳™ ׳©׳¨׳“׳•׳×.','נ­','׳©׳₪׳”','word',{mode:'charade',totalQ:8}))
+
+games.push(g('focus-change-blindness','׳¢׳™׳•׳•׳¨׳•׳ ׳©׳™׳ ׳•׳™','׳–׳”׳” ׳©׳™׳ ׳•׳™ ׳‘׳¡׳¦׳ ׳” ׳׳׳—׳¨ ׳׳¢׳‘׳¨.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'changeBlindness',totalQ:5}))
+games.push(g('focus-inattentional-blindness','׳¢׳™׳•׳•׳¨׳•׳ ׳׳™-׳§׳©׳‘','׳–׳”׳” ׳₪׳¨׳™׳˜ ׳‘׳׳×׳™ ׳¦׳₪׳•׳™ ׳‘׳¡׳¦׳ ׳”.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'inattentionalBlindness',totalQ:5}))
+
+games.push(g('aim-pinball','׳₪׳™׳ ׳‘׳•׳','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳₪׳™׳ ׳‘׳•׳.','נ”µ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'pinball',targets:20,duration:30}))
+games.push(g('aim-asteroids','׳׳¡׳˜׳¨׳•׳׳™׳“׳™׳','׳”׳§׳© ׳¢׳ ׳׳¡׳˜׳¨׳•׳׳™׳“׳™׳.','ג˜„ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'asteroids',targets:20,duration:30}))
+
+games.push(g('typing-music','׳”׳§׳׳“׳× ׳×׳•׳•׳™׳','׳”׳§׳׳“ ׳×׳•׳•׳™׳ ׳׳•׳–׳™׳§׳׳™׳™׳.','נµ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'music',totalWords:5}))
+games.push(g('typing-notes','׳”׳§׳׳“׳× ׳¡׳™׳׳ ׳™ ׳×׳•','׳”׳§׳׳“ ׳¡׳™׳׳ ׳™ ׳×׳• ׳׳•׳–׳™׳§׳׳™׳™׳.','נ¼','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'notes',totalWords:5}))
+
+games.push(g('seq-triskaideka','׳¨׳¦׳£ ׳©׳׳•׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 13 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:13,speed:300,mode:'triskaideka'}))
+games.push(g('seq-tesserakaideka','׳¨׳¦׳£ ׳׳¨׳‘׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 14 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:14,speed:250,mode:'tesserakaideka'}))
+
+games.push(g('nback-sext-2','Sext N-Back 2','Sext N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'sext'}))
+games.push(g('nback-sext-3','Sext N-Back 3','Sext N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'sext'}))
+
+games.push(g('corsi-8x8-5','Corsi 8x8 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 8x8.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:8}))
+games.push(g('corsi-8x8-6','Corsi 8x8 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 8x8.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:8}))
+
+games.push(g('flanker-weight','׳₪׳׳ ׳§׳¨ ׳׳©׳§׳','׳–׳”׳” ׳׳©׳§׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג–ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'weight'}))
+games.push(g('flanker-texture','׳₪׳׳ ׳§׳¨ ׳׳¨׳§׳','׳–׳”׳” ׳׳¨׳§׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג‹','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'texture'}))
+
+games.push(g('taskswitch-speed','׳׳”׳™׳¨׳•׳× ׳׳• ׳¦׳‘׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳”׳™׳¨׳•׳× ׳׳¦׳‘׳¢.','ג¡','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'speed'}))
+games.push(g('taskswitch-density','׳¦׳₪׳™׳₪׳•׳× ׳׳• ׳¦׳׳™׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¦׳₪׳™׳₪׳•׳× ׳׳¦׳׳™׳.','נ§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'density'}))
+
+games.push(g('dualtask-memory-counting','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳¡׳₪׳™׳¨׳”','׳–׳›׳•׳¨ ׳•׳¡׳₪׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryCounting'}))
+games.push(g('dualtask-typing-memory','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳”׳§׳׳“׳”+׳–׳™׳›׳¨׳•׳','׳”׳§׳׳“ ׳•׳–׳›׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'typingMemory'}))
+
+games.push(g('gongo-continents','Go/No-Go ׳™׳‘׳©׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳™׳‘׳©׳•׳× ׳’׳“׳•׳׳•׳×.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'continents'}))
+games.push(g('gongo-oceans','Go/No-Go ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳ ׳’׳“׳•׳׳™׳.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'oceans'}))
+
+games.push(g('stopsignal-continents','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳™׳‘׳©׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳™׳‘׳©׳× ׳׳¡׳•׳™׳׳×.','נ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'continents'}))
+games.push(g('stopsignal-oceans','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳§׳™׳™׳ ׳•׳¡ ׳׳¡׳•׳™׳.','נ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'oceans'}))
+
+games.push(g('keeptrack-continents','׳׳¢׳§׳‘ ׳™׳‘׳©׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳™׳‘׳©׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'continents'}))
+games.push(g('keeptrack-oceans','׳׳¢׳§׳‘ ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳','׳–׳›׳¨ ׳׳× ׳”׳׳•׳§׳™׳™׳ ׳•׳¡ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'oceans'}))
+
+games.push(g('mentrot-ambiguous-cube','׳§׳•׳‘׳™׳™׳” ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳§׳•׳‘׳™׳™׳” ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousCube'}))
+games.push(g('mentrot-impossible-triangle','׳׳©׳•׳׳© ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳©׳•׳׳© ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleTriangle'}))
+
+games.push(g('vissearch-perspective','׳—׳™׳₪׳•׳© ׳‘׳₪׳¨׳¡׳₪׳§׳˜׳™׳‘׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳₪׳¨׳¡׳₪׳§׳˜׳™׳‘׳” ׳׳•׳¨׳›׳‘׳×.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'perspective'}))
+games.push(g('vissearch-shadow','׳—׳™׳₪׳•׳© ׳‘׳¦׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¦׳׳׳™׳×.','נ‘₪','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'shadow'}))
+
+games.push(g('compare-temperature','׳”׳©׳•׳•׳׳× ׳˜׳׳₪׳¨׳˜׳•׳¨׳•׳×','׳”׳©׳•׳•׳” ׳˜׳׳₪׳¨׳˜׳•׳¨׳•׳× ׳©׳ ׳—׳•׳׳¨׳™׳.','נ¡ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'temperature',totalQ:10}))
+games.push(g('compare-weight','׳”׳©׳•׳•׳׳× ׳׳©׳§׳׳™׳','׳”׳©׳•׳•׳” ׳׳©׳§׳׳™׳ ׳©׳ ׳׳•׳‘׳™׳™׳§׳˜׳™׳.','ג–ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'weight',totalQ:10}))
+
+games.push(g('color-fluorescent','׳₪׳׳•׳׳•׳¨׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳₪׳׳•׳׳•׳¨׳¡׳¦׳ ׳˜׳™׳™׳.','ג¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'fluorescent',totalQ:15}))
+games.push(g('color-iridescent','׳׳™׳¨׳™׳“׳¡׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳™׳¨׳™׳“׳¡׳ ׳˜׳™׳™׳.','נˆ','׳”׳‘׳—׳ ׳”','focusFind',{mode:'iridescent',totalQ:15}))
+
+games.push(g('logic-shikaku','׳©׳™׳§׳׳§׳•','׳₪׳×׳•׳¨ ׳©׳™׳§׳׳§׳• 4x4.','נ“','׳׳•׳’׳™׳§׳”','logic',{mode:'shikaku',totalQ:5}))
+games.push(g('logic-masyu','׳׳¡׳™׳•','׳₪׳×׳•׳¨ ׳׳¡׳™׳• 4x4.','ג­•','׳׳•׳’׳™׳§׳”','logic',{mode:'masyu',totalQ:5}))
+
+games.push(g('count-squares','׳¡׳₪׳™׳¨׳× ׳¨׳™׳‘׳•׳¢׳™׳','׳¡׳₪׳•׳¨ ׳¨׳™׳‘׳•׳¢׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¬','׳§׳©׳‘','counting',{mode:'squares',max:20,totalQ:10}))
+games.push(g('count-rectangles','׳¡׳₪׳™׳¨׳× ׳׳׳‘׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳׳‘׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ“','׳§׳©׳‘','counting',{mode:'rectangles',max:20,totalQ:10}))
+
+games.push(g('react-switch','׳×׳’׳•׳‘׳” ׳׳”׳—׳׳₪׳”','׳׳—׳¥ ׳›׳©׳”׳›׳׳ ׳׳©׳×׳ ׳”.','נ”„','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'switch'}))
+games.push(g('react-dual','׳×׳’׳•׳‘׳” ׳›׳₪׳•׳׳”','׳׳—׳¥ ׳¢׳ ׳©׳ ׳™ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'dual'}))
+
+// BULK ADDITION 12 ג€” Epic Finale
+games.push(g('math-laplace','׳׳₪׳׳¡','׳—׳©׳‘ ׳”׳×׳׳¨׳× ׳׳₪׳׳¡ ׳₪׳©׳•׳˜׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'laplace',timePerQ:25,totalQ:4}))
+games.push(g('math-z-transform','Z-Transform','׳—׳©׳‘ Z-Transform ׳₪׳©׳•׳˜.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'zTransform',timePerQ:25,totalQ:4}))
+games.push(g('math-differential-equation','׳׳©׳•׳•׳׳” ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳×','׳₪׳×׳•׳¨ ׳׳©׳•׳•׳׳” ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳× ׳₪׳©׳•׳˜׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'differentialEquation',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-constellations-3','׳–׳™׳›׳¨׳•׳ ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳ 3','׳–׳›׳•׳¨ 3 ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳.','ג¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'constellations'}))
+games.push(g('mem-constellations-5','׳–׳™׳›׳¨׳•׳ ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳ 5','׳–׳›׳•׳¨ 5 ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳.','ג¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'constellations'}))
+
+games.push(g('pattern-lorenz','׳“׳₪׳•׳¡ ׳׳•׳¨׳ ׳¥','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳¨׳ ׳¥.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'lorenz',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-mandelbrot','׳“׳₪׳•׳¡ ׳׳ ׳“׳׳‘׳¨׳•׳˜','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳ ׳“׳׳‘׳¨׳•׳˜.','נ¿','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'mandelbrot',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-tongue-twister','׳₪׳˜׳₪׳•׳˜׳','׳׳׳•׳¨ ׳׳©׳₪׳˜ ׳׳§׳©׳” ׳‘׳׳©׳•׳.','נ‘…','׳©׳₪׳”','word',{mode:'tongueTwister',totalQ:5}))
+games.push(g('word-riddle','׳—׳™׳“׳”','׳₪׳×׳•׳¨ ׳—׳™׳“׳” ׳׳™׳׳•׳׳™׳×.','נ§©','׳©׳₪׳”','word',{mode:'riddle',totalQ:8}))
+
+games.push(g('focus-subitizing','׳¡׳•׳‘׳™׳˜׳™׳–׳™׳ ׳’','׳–׳”׳” ׳›׳׳•׳× ׳‘׳׳‘׳˜ ׳׳—׳“ ׳׳׳ ׳¡׳₪׳™׳¨׳”.','נ”¢','׳§׳©׳‘','focusFind',{mode:'subitizing',totalQ:15}))
+games.push(g('focus-enumeration','׳׳ ׳™׳™׳” ׳׳”׳™׳¨׳”','׳¡׳₪׳•׳¨ ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳‘׳׳”׳™׳¨׳•׳×.','ג¡','׳§׳©׳‘','focusFind',{mode:'enumeration',totalQ:15}))
+
+games.push(g('aim-galaga','׳’׳׳׳’׳”','׳”׳§׳© ׳¢׳ ׳׳•׳™׳‘׳™׳ ׳‘׳’׳׳׳’׳”.','נ€','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'galaga',targets:20,duration:30}))
+games.push(g('aim-invaders','׳₪׳•׳׳©׳™׳','׳”׳§׳© ׳¢׳ ׳₪׳•׳׳©׳™׳ ׳—׳•׳¦׳ ׳™׳™׳.','נ‘¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'invaders',targets:20,duration:30}))
+
+games.push(g('typing-dna','׳”׳§׳׳“׳× ׳¨׳¦׳£ DNA','׳”׳§׳׳“ ׳¨׳¦׳£ DNA.','נ§¬','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'dna',totalWords:5}))
+games.push(g('typing-protein','׳”׳§׳׳“׳× ׳—׳׳‘׳•׳','׳”׳§׳׳“ ׳¨׳¦׳£ ׳—׳•׳׳¦׳•׳× ׳׳׳™׳ ׳•.','נ§¬','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'protein',totalWords:5}))
+
+games.push(g('seq-pentadeca','׳¨׳¦׳£ ׳—׳׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 15 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:15,speed:250,mode:'pentadeca'}))
+games.push(g('seq-hexadeca','׳¨׳¦׳£ ׳©׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 16 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:16,speed:250,mode:'hexadeca'}))
+
+games.push(g('nback-sept-2','Sept N-Back 2','Sept N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'sept'}))
+games.push(g('nback-sept-3','Sept N-Back 3','Sept N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'sept'}))
+
+games.push(g('corsi-8x8-7','Corsi 8x8 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 8x8.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:8}))
+games.push(g('corsi-8x8-8','Corsi 8x8 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 8x8.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:8}))
+
+games.push(g('flanker-speed','׳₪׳׳ ׳§׳¨ ׳׳”׳™׳¨׳•׳×','׳–׳”׳” ׳׳”׳™׳¨׳•׳× ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג¡','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'speed'}))
+games.push(g('flanker-density','׳₪׳׳ ׳§׳¨ ׳¦׳₪׳™׳₪׳•׳×','׳–׳”׳” ׳¦׳₪׳™׳₪׳•׳× ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'density'}))
+
+games.push(g('taskswitch-continents','׳™׳‘׳©׳•׳× ׳׳• ׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳™׳‘׳©׳•׳× ׳׳׳•׳§׳™׳™׳ ׳•׳¡׳™׳.','נ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'continents'}))
+games.push(g('taskswitch-planets','׳›׳•׳›׳‘׳™ ׳׳›׳× ׳׳• ׳™׳¡׳•׳“׳•׳×','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳›׳•׳›׳‘׳™ ׳׳›׳× ׳׳™׳¡׳•׳“׳•׳×.','נ×','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'planets'}))
+
+games.push(g('dualtask-aim-memory','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳–׳™׳›׳¨׳•׳','׳›׳•׳•׳ ׳•׳–׳›׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimMemory'}))
+games.push(g('dualtask-reaction-aim','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳×׳’׳•׳‘׳”+׳›׳•׳•׳ ׳×','׳”׳’׳‘ ׳•׳›׳•׳•׳ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'reactionAim'}))
+
+games.push(g('gongo-seasons','Go/No-Go ׳¢׳•׳ ׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¢׳•׳ ׳•׳× ׳—׳׳•׳×.','ג˜€ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'seasons'}))
+games.push(g('gongo-constellations','Go/No-Go ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳ ׳‘׳•׳׳˜׳•׳×.','ג¨','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'constellations'}))
+
+games.push(g('stopsignal-seasons','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¢׳•׳ ׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳¢׳•׳ ׳” ׳׳¡׳•׳™׳׳×.','נ‚','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'seasons'}))
+games.push(g('stopsignal-constellations','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳§׳‘׳•׳¦׳× ׳›׳•׳›׳‘׳™׳ ׳׳¡׳•׳™׳׳×.','ג¨','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'constellations'}))
+
+games.push(g('keeptrack-seasons','׳׳¢׳§׳‘ ׳¢׳•׳ ׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳¢׳•׳ ׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ‚','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'seasons'}))
+games.push(g('keeptrack-constellations','׳׳¢׳§׳‘ ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳','׳–׳›׳¨ ׳׳× ׳§׳‘׳•׳¦׳× ׳”׳›׳•׳›׳‘׳™׳ ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג¨','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'constellations'}))
+
+games.push(g('mentrot-ambiguous-prism','׳׳ ׳¡׳¨׳” ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳׳ ׳¡׳¨׳” ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPrism'}))
+games.push(g('mentrot-impossible-staircase','׳׳“׳¨׳’׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳•׳×','׳–׳”׳” ׳׳ ׳׳“׳¨׳’׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳•׳×.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleStaircase'}))
+
+games.push(g('vissearch-reflection','׳—׳™׳₪׳•׳© ׳‘׳©׳™׳§׳•׳£','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳©׳™׳§׳•׳£.','נ×','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'reflection'}))
+games.push(g('vissearch-rotation','׳—׳™׳₪׳•׳© ׳‘׳¡׳™׳‘׳•׳‘','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳‘׳¡׳™׳‘׳•׳‘.','נ”„','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'rotation'}))
+
+games.push(g('compare-distance','׳”׳©׳•׳•׳׳× ׳׳¨׳—׳§׳™׳','׳”׳©׳•׳•׳” ׳׳¨׳—׳§׳™׳ ׳‘׳™׳ ׳׳•׳‘׳™׳™׳§׳˜׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'distance',totalQ:10}))
+games.push(g('compare-angle','׳”׳©׳•׳•׳׳× ׳–׳•׳•׳™׳•׳×','׳”׳©׳•׳•׳” ׳–׳•׳•׳™׳•׳× ׳‘׳™׳ ׳§׳•׳•׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'angle',totalQ:10}))
+
+games.push(g('color-phosphorescent','׳–׳•׳”׳¨ ׳‘׳—׳•׳©׳','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳–׳•׳”׳¨׳™׳ ׳‘׳—׳•׳©׳.','נ™','׳”׳‘׳—׳ ׳”','focusFind',{mode:'phosphorescent',totalQ:15}))
+games.push(g('color-holographic','׳”׳•׳׳•׳’׳¨׳₪׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳”׳•׳׳•׳’׳¨׳₪׳™׳™׳.','ג¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'holographic',totalQ:15}))
+
+games.push(g('logic-skyscrapers','׳’׳•׳¨׳“׳™ ׳©׳—׳§׳™׳','׳₪׳×׳•׳¨ ׳’׳•׳¨׳“׳™ ׳©׳—׳§׳™׳ 4x4.','נ¢','׳׳•׳’׳™׳§׳”','logic',{mode:'skyscrapers',totalQ:5}))
+games.push(g('logic-slitherlink','׳¡׳׳™׳×׳¨׳׳™׳ ׳§','׳₪׳×׳•׳¨ ׳¡׳׳™׳×׳¨׳׳™׳ ׳§ 4x4.','נ”—','׳׳•׳’׳™׳§׳”','logic',{mode:'slitherlink',totalQ:5}))
+
+games.push(g('count-pentagons','׳¡׳₪׳™׳¨׳× ׳׳—׳•׳׳©׳™׳','׳¡׳₪׳•׳¨ ׳׳—׳•׳׳©׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¬ ','׳§׳©׳‘','counting',{mode:'pentagons',max:20,totalQ:10}))
+games.push(g('count-hexagons','׳¡׳₪׳™׳¨׳× ׳׳©׳•׳©׳™׳','׳¡׳₪׳•׳¨ ׳׳©׳•׳©׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¬¡','׳§׳©׳‘','counting',{mode:'hexagons',max:20,totalQ:10}))
+
+games.push(g('react-triple','׳×׳’׳•׳‘׳” ׳׳©׳•׳׳©׳×','׳׳—׳¥ ׳¢׳ ׳©׳׳•׳©׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”÷','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'triple'}))
+games.push(g('react-countdown','׳×׳’׳•׳‘׳” ׳¡׳₪׳™׳¨׳” ׳׳׳—׳•׳¨','׳׳—׳¥ ׳›׳׳©׳¨ ׳”׳¡׳₪׳™׳¨׳” ׳׳’׳™׳¢׳” ׳׳׳₪׳¡.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'countdown'}))
+
+// BULK ADDITION 13 ג€” Legendary Wave
+games.push(g('math-vector-field','׳©׳“׳” ׳•׳§׳˜׳•׳¨׳™','׳—׳©׳‘ ׳©׳“׳” ׳•׳§׳˜׳•׳¨׳™ ׳₪׳©׳•׳˜.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'vectorField',timePerQ:25,totalQ:4}))
+games.push(g('math-gradient','׳’׳¨׳“׳™׳׳ ׳˜','׳—׳©׳‘ ׳’׳¨׳“׳™׳׳ ׳˜ ׳©׳ ׳₪׳•׳ ׳§׳¦׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'gradient',timePerQ:25,totalQ:4}))
+games.push(g('math-curl','׳§׳™׳¨׳','׳—׳©׳‘ ׳§׳™׳¨׳ ׳©׳ ׳©׳“׳” ׳•׳§׳˜׳•׳¨׳™.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'curl',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-periodic-table-3','׳–׳™׳›׳¨׳•׳ ׳˜׳‘׳׳” ׳׳—׳–׳•׳¨׳™׳× 3','׳–׳›׳•׳¨ 3 ׳™׳¡׳•׳“׳•׳×.','ג—ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'periodicTable'}))
+games.push(g('mem-periodic-table-5','׳–׳™׳›׳¨׳•׳ ׳˜׳‘׳׳” ׳׳—׳–׳•׳¨׳™׳× 5','׳–׳›׳•׳¨ 5 ׳™׳¡׳•׳“׳•׳×.','ג—ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'periodicTable'}))
+
+games.push(g('pattern-julia','׳“׳₪׳•׳¡ ׳’׳³׳•׳׳™׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳³׳•׳׳™׳”.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'julia',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-riemann','׳“׳₪׳•׳¡ ׳¨׳™׳׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳™׳׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'riemann',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-palindrome-hebrew','׳₪׳׳™׳ ׳“׳¨׳•׳ ׳¢׳‘׳¨׳™','׳–׳”׳” ׳₪׳׳™׳ ׳“׳¨׳•׳ ׳‘׳¢׳‘׳¨׳™׳×.','נ”','׳©׳₪׳”','word',{mode:'palindrome',language:'hebrew',totalQ:10}))
+games.push(g('word-anagram-hebrew','׳׳ ׳’׳¨׳ ׳¢׳‘׳¨׳™','׳¡׳“׳¨ ׳׳•׳×׳™׳•׳× ׳׳׳™׳׳” ׳¢׳‘׳¨׳™׳×.','נ”¡','׳©׳₪׳”','word',{mode:'anagram',language:'hebrew',totalQ:10}))
+
+games.push(g('focus-binding','׳§׳©׳™׳¨׳× ׳×׳›׳•׳ ׳•׳×','׳–׳”׳” ׳¦׳׳“ ׳×׳›׳•׳ ׳•׳× ׳ ׳›׳•׳.','נ”—','׳§׳©׳‘','focusFind',{mode:'binding',totalQ:15}))
+games.push(g('focus-tracking','׳׳¢׳§׳‘ ׳׳•׳‘׳™׳™׳§׳˜׳™׳','׳¢׳§׳•׳‘ ׳׳—׳¨׳™ ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳ ׳¢׳™׳.','נƒ','׳§׳©׳‘','focusFind',{mode:'tracking',totalQ:10}))
+
+games.push(g('aim-space-invaders','׳—׳™׳™׳׳™ ׳—׳׳','׳”׳§׳© ׳¢׳ ׳—׳™׳™׳׳™ ׳—׳׳.','נ‘¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'spaceInvaders',targets:20,duration:30}))
+games.push(g('aim-missile-command','׳₪׳™׳§׳•׳“ ׳˜׳™׳׳™׳','׳™׳™׳¨׳˜ ׳˜׳™׳׳™׳ ׳ ׳•׳₪׳׳™׳.','נ€','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'missileCommand',targets:20,duration:30}))
+
+games.push(g('typing-binary','׳”׳§׳׳“׳× ׳‘׳™׳ ׳׳¨׳™','׳”׳§׳׳“ ׳§׳•׳“ ׳‘׳™׳ ׳׳¨׳™.','נ”¢','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'binary',totalWords:5}))
+games.push(g('typing-hex','׳”׳§׳׳“׳× ׳”׳§׳¡׳“׳¦׳™׳׳׳™','׳”׳§׳׳“ ׳§׳•׳“ ׳”׳§׳¡׳“׳¦׳™׳׳׳™.','נ”¢','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'hex',totalWords:5}))
+
+games.push(g('seq-heptadeca','׳¨׳¦׳£ ׳©׳‘׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 17 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:17,speed:200,mode:'heptadeca'}))
+games.push(g('seq-octadeca','׳¨׳¦׳£ ׳©׳׳•׳ ׳” ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 18 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:18,speed:200,mode:'octadeca'}))
+
+games.push(g('nback-oct-2','Oct N-Back 2','Oct N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'oct'}))
+games.push(g('nback-oct-3','Oct N-Back 3','Oct N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'oct'}))
+
+games.push(g('corsi-9x9-5','Corsi 9x9 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 9x9.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:9}))
+games.push(g('corsi-9x9-6','Corsi 9x9 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 9x9.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:9}))
+
+games.push(g('flanker-continents','׳₪׳׳ ׳§׳¨ ׳™׳‘׳©׳•׳×','׳–׳”׳” ׳™׳‘׳©׳× ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'continents'}))
+games.push(g('flanker-planets','׳₪׳׳ ׳§׳¨ ׳›׳•׳›׳‘׳™ ׳׳›׳×','׳–׳”׳” ׳›׳•׳›׳‘ ׳׳›׳× ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ×','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'planets'}))
+
+games.push(g('taskswitch-mountains','׳”׳¨׳™׳ ׳׳• ׳ ׳”׳¨׳•׳×','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳”׳¨׳™׳ ׳׳ ׳”׳¨׳•׳×.','נ”ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'mountains'}))
+games.push(g('taskswitch-seasons','׳¢׳•׳ ׳•׳× ׳׳• ׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¢׳•׳ ׳•׳× ׳׳§׳‘׳•׳¦׳•׳× ׳›׳•׳›׳‘׳™׳.','נ‚','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'seasons'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-mountains','Go/No-Go ׳”׳¨׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳”׳¨׳™׳ ׳’׳‘׳•׳”׳™׳.','נ”ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'mountains'}))
+games.push(g('gongo-rivers','Go/No-Go ׳ ׳”׳¨׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳ ׳”׳¨׳•׳× ׳׳¨׳•׳›׳™׳.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'rivers'}))
+
+games.push(g('stopsignal-mountains','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳”׳¨׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳”׳¨ ׳׳¡׳•׳™׳.','נ”ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'mountains'}))
+games.push(g('stopsignal-rivers','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳ ׳”׳¨׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳ ׳”׳¨ ׳׳¡׳•׳™׳.','נ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'rivers'}))
+
+games.push(g('keeptrack-mountains','׳׳¢׳§׳‘ ׳”׳¨׳™׳','׳–׳›׳¨ ׳׳× ׳”׳”׳¨ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'mountains'}))
+games.push(g('keeptrack-rivers','׳׳¢׳§׳‘ ׳ ׳”׳¨׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳ ׳”׳¨ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'rivers'}))
+
+games.push(g('mentrot-ambiguous-pyramid','׳₪׳™׳¨׳׳™׳“׳” ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳₪׳™׳¨׳׳™׳“׳” ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPyramid'}))
+games.push(g('mentrot-impossible-cross','׳¦׳׳‘ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳¦׳׳‘ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleCross'}))
+
+games.push(g('vissearch-transparency','׳—׳™׳₪׳•׳© ׳©׳§׳™׳₪׳•׳×','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳©׳§׳•׳£.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'transparency'}))
+games.push(g('vissearch-texture','׳—׳™׳₪׳•׳© ׳׳¨׳§׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳¨׳§׳.','ג‹','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'texture'}))
+
+games.push(g('compare-frequency','׳”׳©׳•׳•׳׳× ׳×׳“׳¨׳™׳','׳”׳©׳•׳•׳” ׳×׳“׳¨׳™׳ ׳©׳ ׳’׳׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'frequency',totalQ:10}))
+games.push(g('compare-amplitude','׳”׳©׳•׳•׳׳× ׳׳©׳¨׳¢׳•׳×','׳”׳©׳•׳•׳” ׳׳©׳¨׳¢׳•׳× ׳©׳ ׳’׳׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'amplitude',totalQ:10}))
+
+games.push(g('color-thermochromic','׳×׳¨׳׳•׳›׳¨׳•׳׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳×׳¨׳׳•׳›׳¨׳•׳׳™׳™׳.','נ¡ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'thermochromic',totalQ:15}))
+games.push(g('color-photochromic','׳₪׳•׳˜׳•׳›׳¨׳•׳׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳₪׳•׳˜׳•׳›׳¨׳•׳׳™׳™׳.','ג˜€ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'photochromic',totalQ:15}))
+
+games.push(g('logic-bridge','׳’׳©׳¨','׳‘׳ ׳” ׳’׳©׳¨ ׳‘׳™׳ ׳׳™׳™׳.','נ‰','׳׳•׳’׳™׳§׳”','logic',{mode:'bridge',totalQ:5}))
+games.push(g('logic-warehouse','׳׳—׳¡׳','׳׳¨׳’׳ ׳׳—׳¡׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ“¦','׳׳•׳’׳™׳§׳”','logic',{mode:'warehouse',totalQ:5}))
+
+games.push(g('count-octagons','׳¡׳₪׳™׳¨׳× ׳׳×׳•׳׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳×׳•׳׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¯ƒ','׳§׳©׳‘','counting',{mode:'octagons',max:20,totalQ:10}))
+games.push(g('count-stars','׳¡׳₪׳™׳¨׳× ׳›׳•׳›׳‘׳™׳','׳¡׳₪׳•׳¨ ׳›׳•׳›׳‘׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג­','׳§׳©׳‘','counting',{mode:'stars',max:20,totalQ:10}))
+
+games.push(g('react-quadruple','׳×׳’׳•׳‘׳” ׳׳¨׳•׳‘׳¢׳×','׳׳—׳¥ ׳¢׳ ׳׳¨׳‘׳¢׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'quadruple'}))
+games.push(g('react-stopwatch','׳×׳’׳•׳‘׳” ׳©׳¢׳•׳ ׳¢׳¦׳¨','׳׳—׳¥ ׳›׳׳©׳¨ ׳”׳©׳¢׳•׳ ׳¢׳•׳¦׳¨.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'stopwatch'}))
+
+// BULK ADDITION 14 ג€” Mythic Wave
+games.push(g('math-divergence','׳“׳™׳‘׳¨׳’׳ ׳¡','׳—׳©׳‘ ׳“׳™׳‘׳¨׳’׳ ׳¡ ׳©׳ ׳©׳“׳” ׳•׳§׳˜׳•׳¨׳™.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'divergence',timePerQ:25,totalQ:4}))
+games.push(g('math-stokes','׳¡׳˜׳•׳§׳¡','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳¡׳˜׳•׳§׳¡.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'stokes',timePerQ:25,totalQ:4}))
+games.push(g('math-green','׳’׳¨׳™׳','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳’׳¨׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'green',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-ancient-3','׳–׳™׳›׳¨׳•׳ ׳¢׳×׳™׳§׳•׳× 3','׳–׳›׳•׳¨ 3 ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳¢׳×׳™׳§׳™׳.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'ancient'}))
+games.push(g('mem-ancient-5','׳–׳™׳›׳¨׳•׳ ׳¢׳×׳™׳§׳•׳× 5','׳–׳›׳•׳¨ 5 ׳׳•׳‘׳™׳™׳§׳˜׳™׳ ׳¢׳×׳™׳§׳™׳.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'ancient'}))
+
+games.push(g('pattern-koch','׳“׳₪׳•׳¡ ׳§׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳×׳™׳× ׳©׳׳’ ׳§׳•׳.','ג„ן¸','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'koch',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-sierpinski','׳“׳₪׳•׳¡ ׳¡׳™׳¨׳₪׳™׳ ׳¡׳§׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳©׳•׳׳© ׳¡׳™׳¨׳₪׳™׳ ׳¡׳§׳™.','נ”÷','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'sierpinski',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-pun','׳׳©׳—׳§ ׳׳™׳׳™׳','׳₪׳×׳— ׳׳©׳—׳§ ׳׳™׳׳™׳ ׳“׳•-׳׳©׳׳¢׳™.','נ˜„','׳©׳₪׳”','word',{mode:'pun',totalQ:8}))
+games.push(g('word-oxymoron','׳׳•׳§׳¡׳™׳׳•׳¨׳•׳','׳–׳”׳” ׳׳•׳§׳¡׳™׳׳•׳¨׳•׳ ׳‘׳©׳₪׳”.','נ₪”','׳©׳₪׳”','word',{mode:'oxymoron',totalQ:8}))
+
+games.push(g('focus-crowding','׳¦׳₪׳™׳₪׳•׳× ׳§׳©׳‘','׳–׳”׳” ׳׳•׳× ׳‘׳×׳•׳ ׳¦׳₪׳™׳₪׳•׳× ׳’׳‘׳•׳”׳”.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'crowding',totalQ:15}))
+games.push(g('focus-masking','׳”׳¡׳×׳¨׳× ׳§׳©׳‘','׳–׳”׳” ׳׳•׳× ׳׳•׳¡׳×׳¨׳×.','נ­','׳§׳©׳‘','focusFind',{mode:'masking',totalQ:15}))
+
+games.push(g('aim-racing','׳׳¨׳•׳¥','׳”׳§׳© ׳¢׳ ׳׳›׳•׳ ׳™׳•׳× ׳‘׳׳¨׳•׳¥.','נן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'racing',targets:20,duration:30}))
+games.push(g('aim-fishing','׳“׳™׳™׳’','׳”׳§׳© ׳¢׳ ׳“׳’׳™׳ ׳‘׳‘׳¨׳™׳›׳”.','נ£','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'fishing',targets:20,duration:30}))
+
+games.push(g('typing-math','׳”׳§׳׳“׳× ׳ ׳•׳¡׳—׳׳•׳×','׳”׳§׳׳“ ׳ ׳•׳¡׳—׳׳•׳× ׳׳×׳׳˜׳™׳•׳× ׳₪׳©׳•׳˜׳•׳×.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'math',totalWords:5}))
+games.push(g('typing-chemistry','׳”׳§׳׳“׳× ׳›׳™׳׳™׳”','׳”׳§׳׳“ ׳ ׳•׳¡׳—׳׳•׳× ׳›׳™׳׳™׳•׳× ׳₪׳©׳•׳˜׳•׳×.','ג—ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'chemistry',totalWords:5}))
+
+games.push(g('seq-nonadeca','׳¨׳¦׳£ ׳×׳©׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 19 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:19,speed:200,mode:'nonadeca'}))
+games.push(g('seq-icos','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 20 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:20,speed:200,mode:'icos'}))
+
+games.push(g('nback-non-2','Non N-Back 2','Non N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'non'}))
+games.push(g('nback-non-3','Non N-Back 3','Non N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'non'}))
+
+games.push(g('corsi-9x9-7','Corsi 9x9 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 9x9.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:9}))
+games.push(g('corsi-9x9-8','Corsi 9x9 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 9x9.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:9}))
+
+games.push(g('flanker-mountains','׳₪׳׳ ׳§׳¨ ׳”׳¨׳™׳','׳–׳”׳” ׳”׳¨ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'mountains'}))
+games.push(g('flanker-rivers','׳₪׳׳ ׳§׳¨ ׳ ׳”׳¨׳•׳×','׳–׳”׳” ׳ ׳”׳¨ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'rivers'}))
+
+games.push(g('taskswitch-ancient','׳¢׳×׳™׳§׳•׳× ׳׳• ׳׳•׳“׳¨׳ ׳™','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¢׳×׳™׳§׳•׳× ׳׳׳•׳“׳¨׳ ׳™.','נ›ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ancient'}))
+games.push(g('taskswitch-music','׳׳•׳–׳™׳§׳” ׳׳• ׳׳׳ ׳•׳×','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳•׳–׳™׳§׳” ׳׳׳׳ ׳•׳×.','נµ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'music'}))
+
+games.push(g('dualtask-memory-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳”׳§׳׳“׳”','׳–׳›׳•׳¨ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryTyping'}))
+games.push(g('dualtask-counting-aim','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳¡׳₪׳™׳¨׳”+׳›׳•׳•׳ ׳×','׳¡׳₪׳•׳¨ ׳•׳›׳•׳•׳ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'countingAim'}))
+
+games.push(g('gongo-ancient','Go/No-Go ׳¢׳×׳™׳§׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳—׳₪׳¦׳™׳ ׳¢׳×׳™׳§׳™׳ ׳ ׳“׳™׳¨׳™׳.','נ›ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ancient'}))
+games.push(g('gongo-music','Go/No-Go ׳׳•׳–׳™׳§׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳›׳׳™ ׳ ׳’׳™׳ ׳” ׳§׳׳׳¡׳™׳™׳.','נµ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'music'}))
+
+games.push(g('stopsignal-ancient','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¢׳×׳™׳§׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳—׳₪׳¥ ׳¢׳×׳™׳§ ׳׳¡׳•׳™׳.','נ›ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ancient'}))
+games.push(g('stopsignal-music','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳•׳–׳™׳§׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳›׳׳™ ׳ ׳’׳™׳ ׳” ׳׳¡׳•׳™׳.','נµ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'music'}))
+
+games.push(g('keeptrack-ancient','׳׳¢׳§׳‘ ׳¢׳×׳™׳§׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳—׳₪׳¥ ׳”׳¢׳×׳™׳§ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ancient'}))
+games.push(g('keeptrack-music','׳׳¢׳§׳‘ ׳׳•׳–׳™׳§׳”','׳–׳›׳¨ ׳׳× ׳›׳׳™ ׳”׳ ׳’׳™׳ ׳” ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נµ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'music'}))
+
+games.push(g('mentrot-ambiguous-dodecahedron','׳“׳•׳“׳§׳”׳“׳¨׳•׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳“׳•׳“׳§׳”׳“׳¨׳•׳ ׳“׳•-׳׳©׳׳¢׳™.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousDodecahedron'}))
+games.push(g('mentrot-impossible-knot','׳§׳©׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳§׳©׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleKnot'}))
+
+games.push(g('vissearch-luminosity','׳—׳™׳₪׳•׳© ׳‘׳”׳™׳¨׳•׳×','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳‘׳”׳™׳¨׳•׳×.','נ’¡','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'luminosity'}))
+games.push(g('vissearch-saturation','׳—׳™׳₪׳•׳© ׳¨׳•׳•׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳•׳•׳™׳” ׳¦׳‘׳¢.','נ¨','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'saturation'}))
+
+games.push(g('compare-wavelength','׳”׳©׳•׳•׳׳× ׳׳•׳¨׳ ׳’׳','׳”׳©׳•׳•׳” ׳׳•׳¨׳›׳™ ׳’׳ ׳©׳ ׳¦׳‘׳¢׳™׳.','נˆ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'wavelength',totalQ:10}))
+games.push(g('compare-period','׳”׳©׳•׳•׳׳× ׳׳—׳–׳•׳¨','׳”׳©׳•׳•׳” ׳׳—׳–׳•׳¨׳™׳ ׳©׳ ׳’׳׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'period',totalQ:10}))
+
+games.push(g('color-electroluminescent','׳׳׳§׳˜׳¨׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electroluminescent',totalQ:15}))
+games.push(g('color-chemiluminescent','׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'chemiluminescent',totalQ:15}))
+
+games.push(g('logic-river','׳ ׳”׳¨','׳—׳‘׳¨ ׳׳™׳™׳ ׳¢׳ ׳’׳©׳¨׳™׳.','נ‰','׳׳•׳’׳™׳§׳”','logic',{mode:'river',totalQ:5}))
+games.push(g('logic-parking','׳—׳ ׳™׳™׳”','׳—׳ ׳” ׳׳›׳•׳ ׳™׳•׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ—','׳׳•׳’׳™׳§׳”','logic',{mode:'parking',totalQ:5}))
+
+games.push(g('count-hearts','׳¡׳₪׳™׳¨׳× ׳׳‘׳‘׳•׳×','׳¡׳₪׳•׳¨ ׳׳‘׳‘׳•׳× ׳‘׳×׳׳•׳ ׳”.','ג₪ן¸','׳§׳©׳‘','counting',{mode:'hearts',max:20,totalQ:10}))
+games.push(g('count-diamonds','׳¡׳₪׳™׳¨׳× ׳™׳”׳׳•׳׳™׳','׳¡׳₪׳•׳¨ ׳™׳”׳׳•׳׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ’','׳§׳©׳‘','counting',{mode:'diamonds',max:20,totalQ:10}))
+
+games.push(g('react-pentuple','׳×׳’׳•׳‘׳” ׳—׳׳™׳©׳™׳×','׳׳—׳¥ ׳¢׳ ׳—׳׳™׳©׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'pentuple'}))
+games.push(g('react-countup','׳×׳’׳•׳‘׳” ׳¡׳₪׳™׳¨׳” ׳§׳“׳™׳׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳”׳¡׳₪׳™׳¨׳” ׳׳’׳™׳¢׳” ׳׳׳¡׳₪׳¨ ׳¨׳¦׳•׳™.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'countup'}))
+
+// BULK ADDITION 15 ג€” Infinite Wave
+games.push(g('math-maxwell','׳׳§׳¡׳•׳•׳','׳—׳©׳‘ ׳׳©׳•׳•׳׳•׳× ׳׳§׳¡׳•׳•׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'maxwell',timePerQ:25,totalQ:4}))
+games.push(g('math-schrodinger','׳©׳™׳¨׳“׳™׳ ׳’׳¨','׳—׳©׳‘ ׳׳©׳•׳•׳׳× ׳©׳™׳¨׳“׳™׳ ׳’׳¨ ׳₪׳©׳•׳˜׳”.','נ±','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'schrodinger',timePerQ:25,totalQ:4}))
+games.push(g('math-heisenberg','׳”׳™׳™׳–׳ ׳‘׳¨׳’','׳—׳©׳‘ ׳׳™-׳•׳“׳׳•׳× ׳”׳™׳™׳–׳ ׳‘׳¨׳’.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'heisenberg',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-art-3','׳–׳™׳›׳¨׳•׳ ׳׳•׳׳ ׳•׳× 3','׳–׳›׳•׳¨ 3 ׳™׳¦׳™׳¨׳•׳× ׳׳•׳׳ ׳•׳×.','נ¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'art'}))
+games.push(g('mem-art-5','׳–׳™׳›׳¨׳•׳ ׳׳•׳׳ ׳•׳× 5','׳–׳›׳•׳¨ 5 ׳™׳¦׳™׳¨׳•׳× ׳׳•׳׳ ׳•׳×.','נ¨','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'art'}))
+
+games.push(g('pattern-dragon','׳“׳₪׳•׳¡ ׳“׳¨׳§׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳“׳¨׳§׳•׳.','נ‰','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'dragon',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-gosper','׳“׳₪׳•׳¡ ׳’׳•׳¡׳₪׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳§׳׳— ׳’׳•׳¡׳₪׳¨.','נ¿','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'gosper',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-alliteration','׳׳׳™׳˜׳¨׳¦׳™׳”','׳–׳”׳” ׳׳׳™׳˜׳¨׳¦׳™׳” ׳‘׳©׳₪׳”.','נ”₪','׳©׳₪׳”','word',{mode:'alliteration',totalQ:8}))
+games.push(g('word-assonance','׳׳¡׳•׳ ׳ ׳¡','׳–׳”׳” ׳׳¡׳•׳ ׳ ׳¡ ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'assonance',totalQ:8}))
+
+games.push(g('focus-constancy','׳§׳‘׳™׳¢׳•׳× ׳×׳₪׳™׳¡׳×׳™׳×','׳–׳”׳” ׳¦׳‘׳¢ ׳§׳‘׳•׳¢ ׳×׳—׳× ׳×׳׳•׳¨׳” ׳׳©׳×׳ ׳”.','נ¨','׳§׳©׳‘','focusFind',{mode:'constancy',totalQ:15}))
+games.push(g('focus-adaptation','׳”׳¡׳×׳’׳׳•׳× ׳—׳–׳•׳×׳™׳×','׳–׳”׳” ׳¦׳‘׳¢ ׳׳׳—׳¨ ׳”׳¡׳×׳’׳׳•׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'adaptation',totalQ:15}))
+
+games.push(g('aim-bowling','׳‘׳׳•׳׳™׳ ׳’','׳”׳§׳© ׳¢׳ ׳₪׳™׳ ׳™׳ ׳‘׳‘׳׳•׳׳™׳ ׳’.','נ³','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'bowling',targets:10,duration:30}))
+games.push(g('aim-darts','׳—׳™׳¦׳™׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳—׳™׳¦׳™׳.','נ¯','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'darts',targets:10,duration:30}))
+
+games.push(g('typing-physics','׳”׳§׳׳“׳× ׳₪׳™׳–׳™׳§׳”','׳”׳§׳׳“ ׳ ׳•׳¡׳—׳׳•׳× ׳₪׳™׳–׳™׳§׳” ׳₪׳©׳•׳˜׳•׳×.','ג›ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'physics',totalWords:5}))
+games.push(g('typing-biology','׳”׳§׳׳“׳× ׳‘׳™׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™׳ ׳‘׳™׳•׳׳•׳’׳™׳”.','נ§¬','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'biology',totalWords:5}))
+
+games.push(g('seq-icos','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 20 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:20,speed:200,mode:'icos'}))
+games.push(g('seq-icos-one','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 21 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:21,speed:200,mode:'icosOne'}))
+
+games.push(g('nback-dec-2','Dec N-Back 2','Dec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'dec'}))
+games.push(g('nback-dec-3','Dec N-Back 3','Dec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'dec'}))
+
+games.push(g('corsi-10x10-5','Corsi 10x10 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 10x10.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:10}))
+games.push(g('corsi-10x10-6','Corsi 10x10 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 10x10.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:10}))
+
+games.push(g('flanker-art','׳₪׳׳ ׳§׳¨ ׳׳•׳׳ ׳•׳×','׳–׳”׳” ׳׳•׳׳ ׳•׳× ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ¨','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'art'}))
+games.push(g('flanker-music','׳₪׳׳ ׳§׳¨ ׳׳•׳–׳™׳§׳”','׳–׳”׳” ׳׳•׳–׳™׳§׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'music'}))
+
+games.push(g('taskswitch-art','׳׳•׳׳ ׳•׳× ׳׳• ׳׳“׳¢','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳•׳׳ ׳•׳× ׳׳׳“׳¢.','נ¨','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'art'}))
+games.push(g('taskswitch-literature','׳¡׳₪׳¨׳•׳× ׳׳• ׳”׳™׳¡׳˜׳•׳¨׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¡׳₪׳¨׳•׳× ׳׳”׳™׳¡׳˜׳•׳¨׳™׳”.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'literature'}))
+
+games.push(g('dualtask-typing-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳”׳§׳׳“׳”+׳×׳’׳•׳‘׳”','׳”׳§׳׳“ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'typingReaction'}))
+games.push(g('dualtask-aim-memory','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳–׳™׳›׳¨׳•׳','׳›׳•׳•׳ ׳•׳–׳›׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimMemory'}))
+
+games.push(g('gongo-art','Go/No-Go ׳׳•׳׳ ׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳§׳•׳₪׳•׳× ׳׳•׳׳ ׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ¨','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'art'}))
+games.push(g('gongo-literature','Go/No-Go ׳¡׳₪׳¨׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¡׳•׳’׳•׳× ׳¡׳₪׳¨׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ“','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'literature'}))
+
+games.push(g('stopsignal-art','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳•׳׳ ׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳׳•׳׳ ׳•׳× ׳׳¡׳•׳™׳׳×.','נ¨','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'art'}))
+games.push(g('stopsignal-literature','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¡׳₪׳¨׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳¡׳•׳’׳” ׳¡׳₪׳¨׳•׳×׳™׳× ׳׳¡׳•׳™׳׳×.','נ“','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'literature'}))
+
+games.push(g('keeptrack-art','׳׳¢׳§׳‘ ׳׳•׳׳ ׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳×׳§׳•׳₪׳” ׳”׳׳•׳׳ ׳•׳×׳™׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ¨','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'art'}))
+games.push(g('keeptrack-literature','׳׳¢׳§׳‘ ׳¡׳₪׳¨׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳¡׳•׳’׳” ׳”׳¡׳₪׳¨׳•׳×׳™׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'literature'}))
+
+games.push(g('mentrot-ambiguous-torus','׳˜׳•׳¨׳•׳¡ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳˜׳•׳¨׳•׳¡ ׳“׳•-׳׳©׳׳¢׳™.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousTorus'}))
+games.push(g('mentrot-impossible-mobius','׳׳¡׳‘׳ ׳׳‘׳™׳•׳¡','׳–׳”׳” ׳׳ ׳׳¡׳‘׳ ׳׳‘׳™׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleMobius'}))
+
+games.push(g('vissearch-hue','׳—׳™׳₪׳•׳© ׳’׳•׳•׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳•׳•׳ ׳¦׳‘׳¢.','נ¨','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'hue'}))
+games.push(g('vissearch-chroma','׳—׳™׳₪׳•׳© ׳›׳¨׳•׳׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳›׳¨׳•׳׳” ׳¦׳‘׳¢.','נ¨','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'chroma'}))
+
+games.push(g('compare-phase','׳”׳©׳•׳•׳׳× ׳׳•׳₪׳¢','׳”׳©׳•׳•׳” ׳׳•׳₪׳¢׳™׳ ׳©׳ ׳’׳׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'phase',totalQ:10}))
+games.push(g('compare-polarization','׳”׳©׳•׳•׳׳× ׳§׳™׳˜׳•׳‘','׳”׳©׳•׳•׳” ׳§׳™׳˜׳•׳‘ ׳©׳ ׳’׳׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'polarization',totalQ:10}))
+
+games.push(g('color-bioluminescent','׳‘׳™׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳‘׳™׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ','׳”׳‘׳—׳ ׳”','focusFind',{mode:'bioluminescent',totalQ:15}))
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+
+games.push(g('logic-pipe','׳¦׳™׳ ׳•׳¨','׳—׳‘׳¨ ׳¦׳™׳ ׳•׳¨׳•׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ”§','׳׳•׳’׳™׳§׳”','logic',{mode:'pipe',totalQ:5}))
+games.push(g('logic-circuit','׳׳¢׳’׳','׳‘׳ ׳” ׳׳¢׳’׳ ׳—׳©׳׳׳™ ׳׳•׳’׳™.','ג¡','׳׳•׳’׳™׳§׳”','logic',{mode:'circuit',totalQ:5}))
+
+games.push(g('count-spades','׳¡׳₪׳™׳¨׳× ׳¢׳׳™ ׳×׳׳×׳','׳¡׳₪׳•׳¨ ׳¢׳׳™ ׳×׳׳×׳ ׳‘׳×׳׳•׳ ׳”.','ג™ ן¸','׳§׳©׳‘','counting',{mode:'spades',max:20,totalQ:10}))
+games.push(g('count-clubs','׳¡׳₪׳™׳¨׳× ׳×׳׳×׳ ׳™׳','׳¡׳₪׳•׳¨ ׳×׳׳×׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג™£ן¸','׳§׳©׳‘','counting',{mode:'clubs',max:20,totalQ:10}))
+
+games.push(g('react-sextuple','׳×׳’׳•׳‘׳” ׳©׳™׳©׳™׳×','׳׳—׳¥ ׳¢׳ ׳©׳™׳©׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'sextuple'}))
+games.push(g('react-interval','׳×׳’׳•׳‘׳” ׳׳¨׳•׳•׳—','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳¨׳•׳•׳— ׳”׳–׳׳ ׳׳×׳׳™׳.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'interval'}))
+
+// BULK ADDITION 16 ג€” Eternal Wave
+games.push(g('math-dirac','׳“׳™׳¨׳׳§','׳—׳©׳‘ ׳׳©׳•׳•׳׳× ׳“׳™׳¨׳׳§ ׳₪׳©׳•׳˜׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'dirac',timePerQ:25,totalQ:4}))
+games.push(g('math-feynman','׳₪׳™׳™׳ ׳׳','׳—׳©׳‘ ׳“׳™׳׳’׳¨׳׳•׳× ׳₪׳™׳™׳ ׳׳ ׳₪׳©׳•׳˜׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'feynman',timePerQ:25,totalQ:4}))
+games.push(g('math-noether','׳ ׳×׳¨','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳ ׳×׳¨.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'noether',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-music-3','׳–׳™׳›׳¨׳•׳ ׳׳•׳–׳™׳§׳” 3','׳–׳›׳•׳¨ 3 ׳›׳׳™ ׳ ׳’׳™׳ ׳”.','נµ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'music'}))
+games.push(g('mem-music-5','׳–׳™׳›׳¨׳•׳ ׳׳•׳–׳™׳§׳” 5','׳–׳›׳•׳¨ 5 ׳›׳׳™ ׳ ׳’׳™׳ ׳”.','נµ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'music'}))
+
+games.push(g('pattern-peano','׳“׳₪׳•׳¡ ׳₪׳™׳׳ ׳•','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳™׳׳ ׳•.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'peano',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-hilbert','׳“׳₪׳•׳¡ ׳”׳™׳׳‘׳¨׳˜','׳”׳©׳׳ ׳¨׳¦׳£ ׳”׳™׳׳‘׳¨׳˜.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'hilbert',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-consonance','׳§׳•׳ ׳¡׳•׳ ׳ ׳¡','׳–׳”׳” ׳§׳•׳ ׳¡׳•׳ ׳ ׳¡ ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'consonance',totalQ:8}))
+games.push(g('word-dissonance','׳“׳™׳¡׳•׳ ׳ ׳¡','׳–׳”׳” ׳“׳™׳¡׳•׳ ׳ ׳¡ ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'dissonance',totalQ:8}))
+
+games.push(g('focus-figure-ground','׳“׳׳•׳× ׳¨׳§׳¢','׳–׳”׳” ׳“׳׳•׳× ׳׳¨׳§׳¢ ׳׳•׳¨׳›׳‘.','נ­','׳§׳©׳‘','focusFind',{mode:'figureGround',totalQ:10}))
+games.push(g('focus-multistability','׳¨׳‘-׳™׳¦׳™׳‘׳•׳×','׳–׳”׳” ׳“׳׳•׳™׳•׳× ׳¨׳‘-׳™׳¦׳™׳‘׳•׳×.','נ”„','׳§׳©׳‘','focusFind',{mode:'multistability',totalQ:10}))
+
+games.push(g('aim-tennis','׳˜׳ ׳™׳¡','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳˜׳ ׳™׳¡.','נ¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'tennis',targets:10,duration:30}))
+games.push(g('aim-baseball','׳‘׳™׳™׳¡׳‘׳•׳','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳™׳™׳¡׳‘׳•׳.','ג¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'baseball',targets:10,duration:30}))
+
+games.push(g('typing-astronomy','׳”׳§׳׳“׳× ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'astronomy',totalWords:5}))
+games.push(g('typing-geology','׳”׳§׳׳“׳× ׳’׳™׳׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳’׳™׳׳•׳׳•׳’׳™׳”.','נ‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'geology',totalWords:5}))
+
+games.push(g('seq-icos-two','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 22 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:22,speed:200,mode:'icosTwo'}))
+games.push(g('seq-icos-three','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 23 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:23,speed:200,mode:'icosThree'}))
+
+games.push(g('nback-hendec-2','Hendec N-Back 2','Hendec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'hendec'}))
+games.push(g('nback-hendec-3','Hendec N-Back 3','Hendec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'hendec'}))
+
+games.push(g('corsi-10x10-7','Corsi 10x10 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 10x10.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:10}))
+games.push(g('corsi-10x10-8','Corsi 10x10 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 10x10.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:10}))
+
+games.push(g('flanker-literature','׳₪׳׳ ׳§׳¨ ׳¡׳₪׳¨׳•׳×','׳–׳”׳” ׳¡׳₪׳¨׳•׳× ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'literature'}))
+games.push(g('flanker-science','׳₪׳׳ ׳§׳¨ ׳׳“׳¢','׳–׳”׳” ׳׳“׳¢ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”¬','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'science'}))
+
+games.push(g('taskswitch-science','׳׳“׳¢ ׳׳• ׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳“׳¢ ׳׳˜׳›׳ ׳•׳׳•׳’׳™׳”.','נ”¬','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'science'}))
+games.push(g('taskswitch-philosophy','׳₪׳™׳׳•׳¡׳•׳₪׳™׳” ׳׳• ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳” ׳׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”.','נ§ ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'philosophy'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-science','Go/No-Go ׳׳“׳¢','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳—׳•׳׳™ ׳׳“׳¢ ׳׳“׳•׳™׳§׳™׳.','נ”¬','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'science'}))
+games.push(g('gongo-philosophy','Go/No-Go ׳₪׳™׳׳•׳¡׳•׳₪׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳–׳¨׳׳™׳ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ§ ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'philosophy'}))
+
+games.push(g('stopsignal-science','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳“׳¢','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳×׳—׳•׳ ׳׳“׳¢ ׳׳¡׳•׳™׳.','נ”¬','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'science'}))
+games.push(g('stopsignal-philosophy','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳–׳¨׳ ׳₪׳™׳׳•׳¡׳•׳₪׳™ ׳׳¡׳•׳™׳.','נ§ ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'philosophy'}))
+
+games.push(g('keeptrack-science','׳׳¢׳§׳‘ ׳׳“׳¢','׳–׳›׳¨ ׳׳× ׳”׳×׳—׳•׳ ׳”׳׳“׳¢׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”¬','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'science'}))
+games.push(g('keeptrack-philosophy','׳׳¢׳§׳‘ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳–׳¨׳ ׳”׳₪׳™׳׳•׳¡׳•׳₪׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'philosophy'}))
+
+games.push(g('mentrot-ambiguous-klein','׳‘׳§׳‘׳•׳§ ׳§׳׳™׳™׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳‘׳§׳‘׳•׳§ ׳§׳׳™׳™׳ ׳“׳•-׳׳©׳׳¢׳™.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousKlein'}))
+games.push(g('mentrot-impossible-borromean','׳˜׳‘׳¢׳•׳× ׳‘׳•׳¨׳•׳׳׳™׳•׳×','׳–׳”׳” ׳׳ ׳˜׳‘׳¢׳•׳× ׳‘׳•׳¨׳•׳׳׳™׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳•׳×.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleBorromean'}))
+
+games.push(g('vissearch-pitch','׳—׳™׳₪׳•׳© ׳’׳•׳‘׳” ׳¦׳׳™׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳•׳‘׳” ׳¦׳׳™׳.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'pitch'}))
+games.push(g('vissearch-timbre','׳—׳™׳₪׳•׳© ׳¦׳‘׳¢ ׳¦׳׳™׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¦׳‘׳¢ ׳¦׳׳™׳.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'timbre'}))
+
+games.push(g('compare-intensity','׳”׳©׳•׳•׳׳× ׳¢׳•׳¦׳׳”','׳”׳©׳•׳•׳” ׳¢׳•׳¦׳׳•׳× ׳©׳ ׳’׳׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'intensity',totalQ:10}))
+games.push(g('compare-loudness','׳”׳©׳•׳•׳׳× ׳¨׳׳•׳×','׳”׳©׳•׳•׳” ׳¨׳׳•׳× ׳©׳ ׳¦׳׳™׳׳™׳.','נ”','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'loudness',totalQ:10}))
+
+games.push(g('color-triboluminescent','׳˜׳¨׳™׳‘׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳˜׳¨׳™׳‘׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'triboluminescent',totalQ:15}))
+games.push(g('color-piezoluminescent','׳₪׳™׳׳–׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳₪׳™׳׳–׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'piezoluminescent',totalQ:15}))
+
+games.push(g('logic-train','׳¨׳›׳‘׳×','׳׳¨׳’׳ ׳¨׳›׳‘׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ‚','׳׳•׳’׳™׳§׳”','logic',{mode:'train',totalQ:5}))
+games.push(g('logic-factory','׳׳₪׳¢׳','׳׳¨׳’׳ ׳׳₪׳¢׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ­','׳׳•׳’׳™׳§׳”','logic',{mode:'factory',totalQ:5}))
+
+games.push(g('count-moons','׳¡׳₪׳™׳¨׳× ׳™׳¨׳—׳™׳','׳¡׳₪׳•׳¨ ׳™׳¨׳—׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ™','׳§׳©׳‘','counting',{mode:'moons',max:20,totalQ:10}))
+games.push(g('count-suns','׳¡׳₪׳™׳¨׳× ׳©׳׳©׳•׳×','׳¡׳₪׳•׳¨ ׳©׳׳©׳•׳× ׳‘׳×׳׳•׳ ׳”.','ג˜€ן¸','׳§׳©׳‘','counting',{mode:'suns',max:20,totalQ:10}))
+
+games.push(g('react-septuple','׳×׳’׳•׳‘׳” ׳©׳‘׳™׳¢׳™׳×','׳׳—׳¥ ׳¢׳ ׳©׳‘׳¢׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'septuple'}))
+games.push(g('react-sync','׳×׳’׳•׳‘׳” ׳¡׳™׳ ׳›׳¨׳•׳','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳¡׳₪׳¨ ׳’׳™׳¨׳•׳™׳™׳ ׳׳×׳¡׳ ׳›׳¨׳ ׳™׳.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'sync'}))
+
+// BULK ADDITION 17 ג€” Cosmic Wave
+games.push(g('math-gauss','׳’׳׳•׳¡','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳’׳׳•׳¡.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'gauss',timePerQ:25,totalQ:4}))
+games.push(g('math-riemann-zeta','׳–׳˜׳” ׳¨׳™׳׳','׳—׳©׳‘ ׳₪׳•׳ ׳§׳¦׳™׳™׳× ׳–׳˜׳” ׳¨׳™׳׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'riemannZeta',timePerQ:25,totalQ:4}))
+games.push(g('math-euler-identity','׳–׳”׳•׳× ׳׳•׳™׳׳¨','׳—׳©׳‘ ׳–׳”׳•׳× ׳׳•׳™׳׳¨.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'eulerIdentity',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-philosophy-3','׳–׳™׳›׳¨׳•׳ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳” 3','׳–׳›׳•׳¨ 3 ׳–׳¨׳׳™׳ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳™׳.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'philosophy'}))
+games.push(g('mem-philosophy-5','׳–׳™׳›׳¨׳•׳ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳” 5','׳–׳›׳•׳¨ 5 ׳–׳¨׳׳™׳ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳™׳.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'philosophy'}))
+
+games.push(g('pattern-barnsley','׳“׳₪׳•׳¡ ׳‘׳¨׳ ׳¡׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳‘׳¨׳ ׳¡׳׳™.','נ¿','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'barnsley',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-apollonian','׳“׳₪׳•׳¡ ׳׳₪׳•׳׳•׳ ׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳₪׳•׳׳•׳ ׳™.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'apollonian',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-eponym','׳׳₪׳•׳ ׳™׳','׳–׳”׳” ׳׳₪׳•׳ ׳™׳ ׳‘׳©׳₪׳”.','נ·ן¸','׳©׳₪׳”','word',{mode:'eponym',totalQ:8}))
+games.push(g('word-toponym','׳˜׳•׳₪׳•׳ ׳™׳','׳–׳”׳” ׳˜׳•׳₪׳•׳ ׳™׳ ׳‘׳©׳₪׳”.','נ','׳©׳₪׳”','word',{mode:'toponym',totalQ:8}))
+
+games.push(g('focus-apparent-motion','׳×׳ ׳•׳¢׳” ׳ ׳¨׳׳™׳×','׳–׳”׳” ׳×׳ ׳•׳¢׳” ׳׳©׳׳™׳×׳™׳×.','נƒ','׳§׳©׳‘','focusFind',{mode:'apparentMotion',totalQ:10}))
+games.push(g('focus-induced-motion','׳×׳ ׳•׳¢׳” ׳׳•׳©׳¨׳™׳×','׳–׳”׳” ׳×׳ ׳•׳¢׳” ׳׳•׳©׳¨׳™׳×.','נ€','׳§׳©׳‘','focusFind',{mode:'inducedMotion',totalQ:10}))
+
+games.push(g('aim-hockey','׳”׳•׳§׳™','׳”׳§׳© ׳¢׳ ׳“׳™׳¡׳§׳™׳× ׳‘׳”׳•׳§׳™.','נ’','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'hockey',targets:10,duration:30}))
+games.push(g('aim-soccer','׳›׳“׳•׳¨׳’׳','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳›׳“׳•׳¨׳’׳.','ג½','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'soccer',targets:10,duration:30}))
+
+games.push(g('typing-medicine','׳”׳§׳׳“׳× ׳¨׳₪׳•׳׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳¨׳₪׳•׳׳”.','נ’','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'medicine',totalWords:5}))
+games.push(g('typing-law','׳”׳§׳׳“׳× ׳׳©׳₪׳˜','׳”׳§׳׳“ ׳׳•׳ ׳—׳™׳ ׳׳©׳₪׳˜׳™׳™׳.','ג–ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'law',totalWords:5}))
+
+games.push(g('seq-icos-four','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 24 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:24,speed:200,mode:'icosFour'}))
+games.push(g('seq-icos-five','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 25 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:25,speed:200,mode:'icosFive'}))
+
+games.push(g('nback-dodec-2','Dodec N-Back 2','Dodec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'dodec'}))
+games.push(g('nback-dodec-3','Dodec N-Back 3','Dodec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'dodec'}))
+
+games.push(g('corsi-11x11-5','Corsi 11x11 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 11x11.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:11}))
+games.push(g('corsi-11x11-6','Corsi 11x11 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 11x11.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:11}))
+
+games.push(g('flanker-philosophy','׳₪׳׳ ׳§׳¨ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳”','׳–׳”׳” ׳₪׳™׳׳•׳¡׳•׳₪׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§ ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'philosophy'}))
+games.push(g('flanker-technology','׳₪׳׳ ׳§׳¨ ׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ’»','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'technology'}))
+
+games.push(g('taskswitch-technology','׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳• ׳¨׳₪׳•׳׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳¨׳₪׳•׳׳”.','נ’»','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'technology'}))
+games.push(g('taskswitch-economics','׳›׳׳›׳׳” ׳׳• ׳₪׳•׳׳™׳˜׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳›׳׳›׳׳” ׳׳₪׳•׳׳™׳˜׳™׳§׳”.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'economics'}))
+
+games.push(g('dualtask-typing-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳”׳§׳׳“׳”+׳×׳’׳•׳‘׳”','׳”׳§׳׳“ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'typingReaction'}))
+games.push(g('dualtask-aim-memory','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳–׳™׳›׳¨׳•׳','׳›׳•׳•׳ ׳•׳–׳›׳•׳¨ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimMemory'}))
+
+games.push(g('gongo-technology','Go/No-Go ׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳˜׳›׳ ׳•׳׳•׳’׳™׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ’»','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'technology'}))
+games.push(g('gongo-economics','Go/No-Go ׳›׳׳›׳׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳©׳’׳™׳ ׳›׳׳›׳׳™׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ“','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'economics'}))
+
+games.push(g('stopsignal-technology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳¡׳•׳™׳׳×.','נ’»','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'technology'}))
+games.push(g('stopsignal-economics','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳›׳׳›׳׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳©׳’ ׳›׳׳›׳׳™ ׳׳¡׳•׳™׳.','נ“','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'economics'}))
+
+games.push(g('keeptrack-technology','׳׳¢׳§׳‘ ׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ’»','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'technology'}))
+games.push(g('keeptrack-economics','׳׳¢׳§׳‘ ׳›׳׳›׳׳”','׳–׳›׳¨ ׳׳× ׳”׳׳•׳©׳’ ׳”׳›׳׳›׳׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'economics'}))
+
+games.push(g('mentrot-ambiguous-roman','׳§׳©׳× ׳¨׳•׳׳™׳× ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳§׳©׳× ׳¨׳•׳׳™׳× ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousRoman'}))
+games.push(g('mentrot-impossible-chain','׳©׳¨׳©׳¨׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳©׳¨׳©׳¨׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleChain'}))
+
+games.push(g('vissearch-duration','׳—׳™׳₪׳•׳© ׳׳©׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳©׳ ׳¦׳׳™׳.','ג±ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'duration'}))
+games.push(g('vissearch-location','׳—׳™׳₪׳•׳© ׳׳™׳§׳•׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳§׳•׳ ׳¦׳׳™׳.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'location'}))
+
+games.push(g('compare-duration','׳”׳©׳•׳•׳׳× ׳׳©׳','׳”׳©׳•׳•׳” ׳׳©׳›׳™ ׳–׳׳ ׳©׳ ׳¦׳׳™׳׳™׳.','ג±ן¸','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'duration',totalQ:10}))
+games.push(g('compare-onset','׳”׳©׳•׳•׳׳× ׳”׳×׳—׳׳”','׳”׳©׳•׳•׳” ׳–׳׳ ׳™ ׳”׳×׳—׳׳” ׳©׳ ׳¦׳׳™׳׳™׳.','נ“','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'onset',totalQ:10}))
+
+games.push(g('color-cathodoluminescent','׳§׳×׳•׳“׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳§׳×׳•׳“׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'cathodoluminescent',totalQ:15}))
+games.push(g('color-radioluminescent','׳¨׳“׳™׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¨׳“׳™׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג›ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'radioluminescent',totalQ:15}))
+
+games.push(g('logic-metro','׳׳˜׳¨׳•','׳×׳›׳ ׳ ׳׳¡׳׳•׳ ׳׳˜׳¨׳•.','נ‡','׳׳•׳’׳™׳§׳”','logic',{mode:'metro',totalQ:5}))
+games.push(g('logic-airport','׳©׳“׳” ׳×׳¢׳•׳₪׳”','׳׳¨׳’׳ ׳˜׳™׳¡׳•׳× ׳‘׳©׳“׳” ׳×׳¢׳•׳₪׳”.','גˆן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'airport',totalQ:5}))
+
+games.push(g('count-planets','׳¡׳₪׳™׳¨׳× ׳›׳•׳›׳‘׳™ ׳׳›׳×','׳¡׳₪׳•׳¨ ׳›׳•׳›׳‘׳™ ׳׳›׳× ׳‘׳×׳׳•׳ ׳”.','נ×','׳§׳©׳‘','counting',{mode:'planets',max:20,totalQ:10}))
+games.push(g('count-galaxies','׳¡׳₪׳™׳¨׳× ׳’׳׳§׳¡׳™׳•׳×','׳¡׳₪׳•׳¨ ׳’׳׳§׳¡׳™׳•׳× ׳‘׳×׳׳•׳ ׳”.','נ','׳§׳©׳‘','counting',{mode:'galaxies',max:20,totalQ:10}))
+
+games.push(g('react-octuple','׳×׳’׳•׳‘׳” ׳©׳׳™׳ ׳™׳×','׳׳—׳¥ ׳¢׳ ׳©׳׳•׳ ׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'octuple'}))
+games.push(g('react-async','׳×׳’׳•׳‘׳” ׳-׳¡׳™׳ ׳›׳¨׳•׳ ׳™׳×','׳׳—׳¥ ׳›׳׳©׳¨ ׳’׳™׳¨׳•׳™ ׳-׳¡׳™׳ ׳›׳¨׳•׳ ׳™ ׳׳×׳¨׳—׳©.','ג±ן¸','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'async'}))
+
+// BULK ADDITION 18 ג€” Quantum Wave
+games.push(g('math-newton','׳ ׳™׳•׳˜׳•׳','׳—׳©׳‘ ׳—׳•׳§׳™ ׳ ׳™׳•׳˜׳•׳.','נ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'newton',timePerQ:25,totalQ:4}))
+games.push(g('math-kepler','׳§׳₪׳׳¨','׳—׳©׳‘ ׳—׳•׳§׳™ ׳§׳₪׳׳¨.','נ×','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'kepler',timePerQ:25,totalQ:4}))
+games.push(g('math-einstein','׳׳™׳™׳ ׳©׳˜׳™׳™׳','׳—׳©׳‘ ׳׳©׳•׳•׳׳× ׳׳™׳™׳ ׳©׳˜׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'einstein',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-economics-3','׳–׳™׳›׳¨׳•׳ ׳›׳׳›׳׳” 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™׳ ׳›׳׳›׳׳™׳™׳.','נ“','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'economics'}))
+games.push(g('mem-economics-5','׳–׳™׳›׳¨׳•׳ ׳›׳׳›׳׳” 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™׳ ׳›׳׳›׳׳™׳™׳.','נ“','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'economics'}))
+
+games.push(g('pattern-weierstrass','׳“׳₪׳•׳¡ ׳•׳™׳™׳¨׳©׳˜׳¨׳׳¡','׳”׳©׳׳ ׳¨׳¦׳£ ׳•׳™׳™׳¨׳©׳˜׳¨׳׳¡.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'weierstrass',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-cantor','׳“׳₪׳•׳¡ ׳§׳ ׳˜׳•׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳§׳ ׳˜׳•׳¨.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'cantor',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-acronym','׳¨׳׳©׳™ ׳×׳™׳‘׳•׳×','׳₪׳¢׳ ׳— ׳¨׳׳©׳™ ׳×׳™׳‘׳•׳×.','נ”₪','׳©׳₪׳”','word',{mode:'acronym',totalQ:8}))
+games.push(g('word-backronym','׳‘׳׳§׳¨׳•׳ ׳™׳','׳‘׳ ׳” ׳‘׳׳§׳¨׳•׳ ׳™׳.','נ”„','׳©׳₪׳”','word',{mode:'backronym',totalQ:8}))
+
+games.push(g('focus-waterfall','׳׳₪׳','׳–׳”׳” ׳׳©׳׳™׳” ׳©׳ ׳׳₪׳.','נ','׳§׳©׳‘','focusFind',{mode:'waterfall',totalQ:10}))
+games.push(g('focus-afterimage','׳׳₪׳˜׳¨-׳׳™׳׳’\'','׳–׳”׳” ׳׳₪׳˜׳¨-׳׳™׳׳’\'.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'afterimage',totalQ:10}))
+
+games.push(g('aim-boxing','׳׳™׳’׳¨׳•׳£','׳”׳§׳© ׳¢׳ ׳©׳§ ׳׳™׳’׳¨׳•׳£.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'boxing',targets:10,duration:30}))
+games.push(g('aim-karate','׳§׳¨׳׳˜׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳׳˜׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'karate',targets:10,duration:30}))
+
+games.push(g('typing-architecture','׳”׳§׳׳“׳× ׳׳“׳¨׳™׳›׳׳•׳×','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳“׳¨׳™׳›׳׳•׳×.','נ›ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'architecture',totalWords:5}))
+games.push(g('typing-psychology','׳”׳§׳׳“׳× ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”.','נ§ ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'psychology',totalWords:5}))
+
+games.push(g('seq-icos-six','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 26 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:26,speed:200,mode:'icosSix'}))
+games.push(g('seq-icos-seven','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 27 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:27,speed:200,mode:'icosSeven'}))
+
+games.push(g('nback-tridec-2','Tridec N-Back 2','Tridec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'tridec'}))
+games.push(g('nback-tridec-3','Tridec N-Back 3','Tridec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'tridec'}))
+
+games.push(g('corsi-11x11-7','Corsi 11x11 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 11x11.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:11}))
+games.push(g('corsi-11x11-8','Corsi 11x11 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 11x11.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:11}))
+
+games.push(g('flanker-economics','׳₪׳׳ ׳§׳¨ ׳›׳׳›׳׳”','׳–׳”׳” ׳›׳׳›׳׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'economics'}))
+games.push(g('flanker-politics','׳₪׳׳ ׳§׳¨ ׳₪׳•׳׳™׳˜׳™׳§׳”','׳–׳”׳” ׳₪׳•׳׳™׳˜׳™׳§׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ›ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'politics'}))
+
+games.push(g('taskswitch-politics','׳₪׳•׳׳™׳˜׳™׳§׳” ׳׳• ׳—׳•׳§','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳₪׳•׳׳™׳˜׳™׳§׳” ׳׳—׳•׳§.','נ›ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'politics'}))
+games.push(g('taskswitch-psychology','׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳” ׳׳• ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳” ׳׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳”.','נ§ ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'psychology'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-politics','Go/No-Go ׳₪׳•׳׳™׳˜׳™׳§׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳™׳“׳™׳׳•׳׳•׳’׳™׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ›ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'politics'}))
+games.push(g('gongo-psychology','Go/No-Go ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳™׳׳•׳¨׳™׳•׳× ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ§ ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'psychology'}))
+
+games.push(g('stopsignal-politics','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳₪׳•׳׳™׳˜׳™׳§׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳׳™׳“׳™׳׳•׳׳•׳’׳™׳” ׳׳¡׳•׳™׳׳×.','נ›ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'politics'}))
+games.push(g('stopsignal-psychology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳×׳™׳׳•׳¨׳™׳” ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳× ׳׳¡׳•׳™׳׳×.','נ§ ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'psychology'}))
+
+games.push(g('keeptrack-politics','׳׳¢׳§׳‘ ׳₪׳•׳׳™׳˜׳™׳§׳”','׳–׳›׳¨ ׳׳× ׳”׳׳™׳“׳™׳׳•׳׳•׳’׳™׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'politics'}))
+games.push(g('keeptrack-psychology','׳׳¢׳§׳‘ ׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳×׳™׳׳•׳¨׳™׳” ׳”׳₪׳¡׳™׳›׳•׳׳•׳’׳™׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'psychology'}))
+
+games.push(g('mentrot-ambiguous-gothic','׳§׳©׳× ׳’׳•׳×׳™׳× ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳§׳©׳× ׳’׳•׳×׳™׳× ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousGothic'}))
+games.push(g('mentrot-impossible-gordian','׳§׳©׳¨ ׳’׳•׳¨׳“׳™','׳–׳”׳” ׳׳ ׳§׳©׳¨ ׳’׳•׳¨׳“׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleGordian'}))
+
+games.push(g('vissearch-tempo','׳—׳™׳₪׳•׳© ׳§׳¦׳‘','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳¦׳‘.','נ¥','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'tempo'}))
+games.push(g('vissearch-meter','׳—׳™׳₪׳•׳© ׳׳˜׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳˜׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'meter'}))
+
+games.push(g('compare-tempo','׳”׳©׳•׳•׳׳× ׳§׳¦׳‘','׳”׳©׳•׳•׳” ׳§׳¦׳‘׳™׳ ׳׳•׳–׳™׳§׳׳™׳™׳.','נ¥','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'tempo',totalQ:10}))
+games.push(g('compare-meter','׳”׳©׳•׳•׳׳× ׳׳˜׳¨','׳”׳©׳•׳•׳” ׳׳˜׳¨׳™׳ ׳׳•׳–׳™׳§׳׳™׳™׳.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'meter',totalQ:10}))
+
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+games.push(g('color-mechanoluminescent','׳׳›׳׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳›׳׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'mechanoluminescent',totalQ:15}))
+
+games.push(g('logic-hospital','׳‘׳™׳× ׳—׳•׳׳™׳','׳׳¨׳’׳ ׳—׳“׳¨׳™ ׳—׳•׳׳™׳.','נ¥','׳׳•׳’׳™׳§׳”','logic',{mode:'hospital',totalQ:5}))
+games.push(g('logic-school','׳‘׳™׳× ׳¡׳₪׳¨','׳׳¨׳’׳ ׳›׳™׳×׳•׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ«','׳׳•׳’׳™׳§׳”','logic',{mode:'school',totalQ:5}))
+
+games.push(g('count-atoms','׳¡׳₪׳™׳¨׳× ׳׳˜׳•׳׳™׳','׳¡׳₪׳•׳¨ ׳׳˜׳•׳׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'atoms',max:20,totalQ:10}))
+games.push(g('count-molecules','׳¡׳₪׳™׳¨׳× ׳׳•׳׳§׳•׳׳•׳×','׳¡׳₪׳•׳¨ ׳׳•׳׳§׳•׳׳•׳× ׳‘׳×׳׳•׳ ׳”.','נ§¬','׳§׳©׳‘','counting',{mode:'molecules',max:20,totalQ:10}))
+
+games.push(g('react-nonuple','׳×׳’׳•׳‘׳” ׳×׳©׳™׳¢׳™׳×','׳׳—׳¥ ׳¢׳ ׳×׳©׳¢׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'nonuple'}))
+games.push(g('react-harmony','׳×׳’׳•׳‘׳” ׳”׳¨׳׳•׳ ׳™׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳’׳™׳¨׳•׳™׳™׳ ׳™׳•׳¦׳¨׳™׳ ׳”׳¨׳׳•׳ ׳™׳”.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'harmony'}))
+
+// BULK ADDITION 19 ג€” Universal Wave
+games.push(g('math-pythagoras','׳₪׳™׳×׳’׳•׳¨׳¡','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳₪׳™׳×׳’׳•׳¨׳¡.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'pythagoras',timePerQ:25,totalQ:4}))
+games.push(g('math-euclid','׳׳•׳§׳׳™׳“׳¡','׳—׳©׳‘ ׳׳׳’׳•׳¨׳™׳×׳ ׳׳•׳§׳׳™׳“׳¡.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'euclid',timePerQ:25,totalQ:4}))
+games.push(g('math-archimedes','׳׳¨׳›׳™׳׳“׳¡','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳׳¨׳›׳™׳׳“׳¡.','נ›','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'archimedes',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-politics-3','׳–׳™׳›׳¨׳•׳ ׳₪׳•׳׳™׳˜׳™׳§׳” 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™׳ ׳₪׳•׳׳™׳˜׳™׳™׳.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'politics'}))
+games.push(g('mem-politics-5','׳–׳™׳›׳¨׳•׳ ׳₪׳•׳׳™׳˜׳™׳§׳” 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™׳ ׳₪׳•׳׳™׳˜׳™׳™׳.','נ›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'politics'}))
+
+games.push(g('pattern-levi-civita','׳“׳₪׳•׳¡ ׳׳•׳™-׳¦׳³׳™׳•׳™׳˜׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳™-׳¦׳³׳™׳•׳™׳˜׳”.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'leviCivita',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-ricci','׳“׳₪׳•׳¡ ׳¨׳™׳¦׳³׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳™׳¦׳³׳™.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'ricci',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-synecdoche','׳¡׳™׳ ׳§׳“׳•׳›׳”','׳–׳”׳” ׳¡׳™׳ ׳§׳“׳•׳›׳” ׳‘׳©׳₪׳”.','נ”—','׳©׳₪׳”','word',{mode:'synecdoche',totalQ:8}))
+games.push(g('word-metonymy','׳׳˜׳•׳ ׳™׳׳™׳”','׳–׳”׳” ׳׳˜׳•׳ ׳™׳׳™׳” ׳‘׳©׳₪׳”.','נ”—','׳©׳₪׳”','word',{mode:'metonymy',totalQ:8}))
+
+games.push(g('focus-mccollough','׳׳₪׳§׳˜ ׳׳§׳§׳•׳׳•','׳–׳”׳” ׳׳©׳׳™׳” ׳׳₪׳˜׳¨-׳׳™׳׳’\' ׳¦׳‘׳¢׳•׳ ׳™׳×.','נ¨','׳§׳©׳‘','focusFind',{mode:'mccollough',totalQ:10}))
+games.push(g('focus-affine','׳˜׳¨׳ ׳¡׳₪׳•׳¨׳׳¦׳™׳” ׳׳₪׳™׳ ׳™׳×','׳–׳”׳” ׳˜׳¨׳ ׳¡׳₪׳•׳¨׳׳¦׳™׳” ׳׳₪׳™׳ ׳™׳×.','נ“','׳§׳©׳‘','focusFind',{mode:'affine',totalQ:10}))
+
+games.push(g('aim-golf','׳’׳•׳׳£','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳’׳•׳׳£.','ג›³','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'golf',targets:10,duration:30}))
+games.push(g('aim-basketball','׳›׳“׳•׳¨׳¡׳','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳›׳“׳•׳¨׳¡׳.','נ€','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'basketball',targets:10,duration:30}))
+
+games.push(g('typing-sociology','׳”׳§׳׳“׳× ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳”.','נ‘¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'sociology',totalWords:5}))
+games.push(g('typing-anthropology','׳”׳§׳׳“׳× ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳”.','נ÷','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'anthropology',totalWords:5}))
+
+games.push(g('seq-icos-eight','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 28 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:28,speed:200,mode:'icosEight'}))
+games.push(g('seq-icos-nine','׳¨׳¦׳£ ׳¢׳©׳¨׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 29 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:29,speed:200,mode:'icosNine'}))
+
+games.push(g('nback-tetradec-2','Tetradec N-Back 2','Tetradec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'tetradec'}))
+games.push(g('nback-tetradec-3','Tetradec N-Back 3','Tetradec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'tetradec'}))
+
+games.push(g('corsi-12x12-5','Corsi 12x12 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 12x12.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:12}))
+games.push(g('corsi-12x12-6','Corsi 12x12 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 12x12.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:12}))
+
+games.push(g('flanker-sociology','׳₪׳׳ ׳§׳¨ ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ‘¥','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'sociology'}))
+games.push(g('flanker-anthropology','׳₪׳׳ ׳§׳¨ ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ÷','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'anthropology'}))
+
+games.push(g('taskswitch-anthropology','׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳” ׳׳• ׳׳¨׳›׳™׳׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳” ׳׳׳¨׳›׳™׳׳•׳׳•׳’׳™׳”.','נ÷','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'anthropology'}))
+games.push(g('taskswitch-linguistics','׳‘׳׳©׳ ׳•׳× ׳׳• ׳₪׳™׳׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳‘׳׳©׳ ׳•׳× ׳׳₪׳™׳׳•׳׳•׳’׳™׳”.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'linguistics'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-anthropology','Go/No-Go ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳¨׳‘׳•׳™׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ÷','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'anthropology'}))
+games.push(g('gongo-linguistics','Go/No-Go ׳‘׳׳©׳ ׳•׳×','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳©׳₪׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ“','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'linguistics'}))
+
+games.push(g('stopsignal-anthropology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳×׳¨׳‘׳•׳× ׳׳¡׳•׳™׳׳×.','נ÷','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'anthropology'}))
+games.push(g('stopsignal-linguistics','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳‘׳׳©׳ ׳•׳×','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳©׳₪׳” ׳׳¡׳•׳™׳׳×.','נ“','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'linguistics'}))
+
+games.push(g('keeptrack-anthropology','׳׳¢׳§׳‘ ׳׳ ׳×׳¨׳•׳₪׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳×׳¨׳‘׳•׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ÷','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'anthropology'}))
+games.push(g('keeptrack-linguistics','׳׳¢׳§׳‘ ׳‘׳׳©׳ ׳•׳×','׳–׳›׳¨ ׳׳× ׳”׳©׳₪׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'linguistics'}))
+
+games.push(g('mentrot-ambiguous-barrel','׳—׳‘׳™׳× ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳—׳‘׳™׳× ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousBarrel'}))
+games.push(g('mentrot-impossible-celtic','׳§׳©׳¨ ׳§׳׳˜׳™','׳–׳”׳” ׳׳ ׳§׳©׳¨ ׳§׳׳˜׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleCeltic'}))
+
+games.push(g('vissearch-rhythm','׳—׳™׳₪׳•׳© ׳§׳¦׳‘','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳¦׳‘ ׳׳•׳–׳™׳§׳׳™.','נ¥','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'rhythm'}))
+games.push(g('vissearch-syncopation','׳—׳™׳₪׳•׳© ׳¡׳™׳ ׳§׳•׳₪׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳™׳ ׳§׳•׳₪׳”.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'syncopation'}))
+
+games.push(g('compare-articulation','׳”׳©׳•׳•׳׳× ׳׳¨׳˜׳™׳§׳•׳׳¦׳™׳”','׳”׳©׳•׳•׳” ׳׳¨׳˜׳™׳§׳•׳׳¦׳™׳•׳× ׳׳•׳–׳™׳§׳׳™׳•׳×.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'articulation',totalQ:10}))
+games.push(g('compare-dynamics','׳”׳©׳•׳•׳׳× ׳“׳™׳ ׳׳™׳§׳”','׳”׳©׳•׳•׳” ׳“׳™׳ ׳׳™׳§׳•׳× ׳׳•׳–׳™׳§׳׳™׳•׳×.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'dynamics',totalQ:10}))
+
+games.push(g('color-photoluminescent','׳₪׳•׳˜׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳₪׳•׳˜׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג˜€ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'photoluminescent',totalQ:15}))
+games.push(g('color-chemoluminescent','׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'chemoluminescent',totalQ:15}))
+
+games.push(g('logic-zoo','׳’׳ ׳—׳™׳•׳×','׳׳¨׳’׳ ׳’׳ ׳—׳™׳•׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ¦','׳׳•׳’׳™׳§׳”','logic',{mode:'zoo',totalQ:5}))
+games.push(g('logic-museum','׳׳•׳–׳™׳׳•׳','׳׳¨׳’׳ ׳׳•׳–׳™׳׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'museum',totalQ:5}))
+
+games.push(g('count-electrons','׳¡׳₪׳™׳¨׳× ׳׳׳§׳˜׳¨׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳׳§׳˜׳¨׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'electrons',max:20,totalQ:10}))
+games.push(g('count-protons','׳¡׳₪׳™׳¨׳× ׳₪׳¨׳•׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳¨׳•׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'protons',max:20,totalQ:10}))
+
+games.push(g('react-decuple','׳×׳’׳•׳‘׳” ׳¢׳©׳¨׳•׳ ׳™׳×','׳׳—׳¥ ׳¢׳ ׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'decuple'}))
+games.push(g('react-resonance','׳×׳’׳•׳‘׳” ׳¨׳–׳•׳ ׳ ׳¡','׳׳—׳¥ ׳›׳׳©׳¨ ׳’׳™׳¨׳•׳™׳™׳ ׳™׳•׳¦׳¨׳™׳ ׳¨׳–׳•׳ ׳ ׳¡.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'resonance'}))
+
+// BULK ADDITION 20 ג€” Galactic Wave
+games.push(g('math-plato','׳׳₪׳׳˜׳•׳','׳—׳©׳‘ ׳¦׳•׳¨׳•׳× ׳׳₪׳׳˜׳•׳ ׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'plato',timePerQ:25,totalQ:4}))
+games.push(g('math-gauss-bonnet','׳’׳׳•׳¡-׳‘׳•׳ ׳”','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳’׳׳•׳¡-׳‘׳•׳ ׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'gaussBonnet',timePerQ:25,totalQ:4}))
+games.push(g('math-poincare','׳₪׳•׳׳ ׳§׳¨׳”','׳—׳©׳‘ ׳”׳©׳¢׳¨׳× ׳₪׳•׳׳ ׳§׳¨׳”.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'poincare',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-sociology-3','׳–׳™׳›׳¨׳•׳ ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳” 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™׳ ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳™׳.','נ‘¥','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'sociology'}))
+games.push(g('mem-sociology-5','׳–׳™׳›׳¨׳•׳ ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳” 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™׳ ׳¡׳•׳¦׳™׳•׳׳•׳’׳™׳™׳.','נ‘¥','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'sociology'}))
+
+games.push(g('pattern-chladni','׳“׳₪׳•׳¡ ׳¦׳׳“׳ ׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳¦׳׳“׳ ׳™.','נµ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'chladni',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-faraday','׳“׳₪׳•׳¡ ׳₪׳¨׳׳“׳™׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳¨׳׳“׳™׳™.','ג¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'faraday',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-hyperbole','׳”׳™׳₪׳¨׳‘׳•׳׳”','׳–׳”׳” ׳”׳™׳₪׳¨׳‘׳•׳׳” ׳‘׳©׳₪׳”.','נˆ','׳©׳₪׳”','word',{mode:'hyperbole',totalQ:8}))
+games.push(g('word-litotes','׳׳™׳˜׳•׳˜׳¡','׳–׳”׳” ׳׳™׳˜׳•׳˜׳¡ ׳‘׳©׳₪׳”.','נ₪','׳©׳₪׳”','word',{mode:'litotes',totalQ:8}))
+
+games.push(g('focus-watercolor','׳¦׳‘׳¢׳™ ׳׳™׳','׳–׳”׳” ׳׳₪׳§׳˜ ׳¦׳‘׳¢׳™ ׳׳™׳.','נ¨','׳§׳©׳‘','focusFind',{mode:'watercolor',totalQ:10}))
+games.push(g('focus-pencil','׳¢׳™׳₪׳¨׳•׳','׳–׳”׳” ׳׳₪׳§׳˜ ׳¢׳™׳₪׳¨׳•׳.','גן¸','׳§׳©׳‘','focusFind',{mode:'pencil',totalQ:10}))
+
+games.push(g('aim-volleyball','׳›׳“׳•׳¨׳¢׳£','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳›׳“׳•׳¨׳¢׳£.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'volleyball',targets:10,duration:30}))
+games.push(g('aim-rugby','׳¨׳•׳’׳‘׳™','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳¨׳•׳’׳‘׳™.','נ‰','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'rugby',targets:10,duration:30}))
+
+games.push(g('typing-philosophy','׳”׳§׳׳“׳× ׳₪׳™׳׳•׳¡׳•׳₪׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳”.','נ§ ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'philosophy',totalWords:5}))
+games.push(g('typing-economics','׳”׳§׳׳“׳× ׳›׳׳›׳׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳›׳׳›׳׳”.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'economics',totalWords:5}))
+
+games.push(g('seq-icos-ten','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 30 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:30,speed:200,mode:'icosTen'}))
+games.push(g('seq-icos-eleven','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 31 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:31,speed:200,mode:'icosEleven'}))
+
+games.push(g('nback-pentadec-2','Pentadec N-Back 2','Pentadec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'pentadec'}))
+games.push(g('nback-pentadec-3','Pentadec N-Back 3','Pentadec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'pentadec'}))
+
+games.push(g('corsi-12x12-7','Corsi 12x12 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 12x12.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:12}))
+games.push(g('corsi-12x12-8','Corsi 12x12 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 12x12.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:12}))
+
+games.push(g('flanker-philosophy','׳₪׳׳ ׳§׳¨ ׳₪׳™׳׳•׳¡׳•׳₪׳™׳”','׳–׳”׳” ׳₪׳™׳׳•׳¡׳•׳₪׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§ ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'philosophy'}))
+games.push(g('flanker-economics','׳₪׳׳ ׳§׳¨ ׳›׳׳›׳׳”','׳–׳”׳” ׳›׳׳›׳׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'economics'}))
+
+games.push(g('taskswitch-economics','׳›׳׳›׳׳” ׳׳• ׳¡׳˜׳˜׳™׳¡׳˜׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳›׳׳›׳׳” ׳׳¡׳˜׳˜׳™׳¡׳˜׳™׳§׳”.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'economics'}))
+games.push(g('taskswitch-mathematics','׳׳×׳׳˜׳™׳§׳” ׳׳• ׳₪׳™׳–׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳×׳׳˜׳™׳§׳” ׳׳₪׳™׳–׳™׳§׳”.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'mathematics'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-economics','Go/No-Go ׳›׳׳›׳׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳©׳’׳™׳ ׳›׳׳›׳׳™׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ“','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'economics'}))
+games.push(g('gongo-mathematics','Go/No-Go ׳׳×׳׳˜׳™׳§׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳™׳׳•׳¨׳׳•׳× ׳׳×׳׳˜׳™׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ“','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'mathematics'}))
+
+games.push(g('stopsignal-economics','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳›׳׳›׳׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳©׳’ ׳›׳׳›׳׳™ ׳׳¡׳•׳™׳.','נ“','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'economics'}))
+games.push(g('stopsignal-mathematics','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳×׳׳˜׳™׳§׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳×׳™׳׳•׳¨׳׳” ׳׳×׳׳˜׳™׳× ׳׳¡׳•׳™׳׳×.','נ“','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'mathematics'}))
+
+games.push(g('keeptrack-economics','׳׳¢׳§׳‘ ׳›׳׳›׳׳”','׳–׳›׳¨ ׳׳× ׳”׳׳•׳©׳’ ׳”׳›׳׳›׳׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'economics'}))
+games.push(g('keeptrack-mathematics','׳׳¢׳§׳‘ ׳׳×׳׳˜׳™׳§׳”','׳–׳›׳¨ ׳׳× ׳”׳×׳™׳׳•׳¨׳׳” ׳”׳׳×׳׳˜׳™׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'mathematics'}))
+
+games.push(g('mentrot-ambiguous-helix','׳¡׳׳™׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳¡׳׳™׳ ׳“׳•-׳׳©׳׳¢׳™.','נ§¬','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousHelix'}))
+games.push(g('mentrot-impossible-spiral','׳¡׳₪׳™׳¨׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳¡׳₪׳™׳¨׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleSpiral'}))
+
+games.push(g('vissearch-beat','׳—׳™׳₪׳•׳© ׳₪׳¢׳™׳׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳¢׳™׳׳” ׳׳•׳–׳™׳§׳׳™׳×.','נ’“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'beat'}))
+games.push(g('vissearch-pulse','׳—׳™׳₪׳•׳© ׳“׳•׳₪׳§','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳“׳•׳₪׳§ ׳׳•׳–׳™׳§׳׳™.','נ«€','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'pulse'}))
+
+games.push(g('compare-staccato','׳”׳©׳•׳•׳׳× ׳¡׳˜׳§׳˜׳•','׳”׳©׳•׳•׳” ׳¡׳˜׳§׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'staccato',totalQ:10}))
+games.push(g('compare-legato','׳”׳©׳•׳•׳׳× ׳׳’׳˜׳•','׳”׳©׳•׳•׳” ׳׳’׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'legato',totalQ:10}))
+
+games.push(g('color-fractoluminescent','׳₪׳¨׳§׳˜׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳₪׳¨׳§׳˜׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג¨','׳”׳‘׳—׳ ׳”','focusFind',{mode:'fractoluminescent',totalQ:15}))
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+
+games.push(g('logic-library','׳¡׳₪׳¨׳™׳”','׳׳¨׳’׳ ׳¡׳₪׳¨׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ“','׳׳•׳’׳™׳§׳”','logic',{mode:'library',totalQ:5}))
+games.push(g('logic-restaurant','׳׳¡׳¢׳“׳”','׳׳¨׳’׳ ׳׳¡׳¢׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ½ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'restaurant',totalQ:5}))
+
+games.push(g('count-quarks','׳¡׳₪׳™׳¨׳× ׳§׳•׳•׳׳¨׳§׳™׳','׳¡׳₪׳•׳¨ ׳§׳•׳•׳׳¨׳§׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'quarks',max:20,totalQ:10}))
+games.push(g('count-neutrinos','׳¡׳₪׳™׳¨׳× ׳ ׳™׳•׳˜׳¨׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳ ׳™׳•׳˜׳¨׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'neutrinos',max:20,totalQ:10}))
+
+games.push(g('react-undecuple','׳×׳’׳•׳‘׳” ׳׳—׳“-׳¢׳©׳¨׳™׳×','׳׳—׳¥ ׳¢׳ ׳׳—׳“-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'undecuple'}))
+games.push(g('react-dissonance','׳×׳’׳•׳‘׳” ׳“׳™׳¡׳•׳ ׳ ׳¡','׳׳—׳¥ ׳›׳׳©׳¨ ׳’׳™׳¨׳•׳™׳™׳ ׳™׳•׳¦׳¨׳™׳ ׳“׳™׳¡׳•׳ ׳ ׳¡.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'dissonance'}))
+
+// BULK ADDITION 21 ג€” Multiverse Wave
+games.push(g('math-fermat','׳₪׳¨׳׳”','׳—׳©׳‘ ׳׳©׳₪׳˜ ׳₪׳¨׳׳” ׳”׳׳—׳¨׳•׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'fermat',timePerQ:25,totalQ:4}))
+games.push(g('math-goldbach','׳’׳•׳׳“׳‘׳','׳—׳©׳‘ ׳”׳©׳¢׳¨׳× ׳’׳•׳׳“׳‘׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'goldbach',timePerQ:25,totalQ:4}))
+games.push(g('math-twin-prime','׳¨׳¦׳£ ׳¨׳׳©׳•׳ ׳™׳™׳ ׳×׳׳•׳׳™׳','׳—׳©׳‘ ׳¨׳¦׳£ ׳¨׳׳©׳•׳ ׳™׳™׳ ׳×׳׳•׳׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'twinPrime',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-mathematics-3','׳–׳™׳›׳¨׳•׳ ׳׳×׳׳˜׳™׳§׳” 3','׳–׳›׳•׳¨ 3 ׳×׳™׳׳•׳¨׳׳•׳×.','נ“','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'mathematics'}))
+games.push(g('mem-mathematics-5','׳–׳™׳›׳¨׳•׳ ׳׳×׳׳˜׳™׳§׳” 5','׳–׳›׳•׳¨ 5 ׳×׳™׳׳•׳¨׳׳•׳×.','נ“','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'mathematics'}))
+
+games.push(g('pattern-lissajous','׳“׳₪׳•׳¡ ׳׳™׳¡׳–׳³׳•','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳™׳¡׳–׳³׳•.','נµ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'lissajous',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-spirograph','׳“׳₪׳•׳¡ ׳¡׳₪׳™׳¨׳•׳’׳¨׳£','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳₪׳™׳¨׳•׳’׳¨׳£.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'spirograph',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-aphorism','׳׳₪׳•׳¨׳™׳–׳','׳–׳”׳” ׳׳₪׳•׳¨׳™׳–׳ ׳‘׳©׳₪׳”.','נ’','׳©׳₪׳”','word',{mode:'aphorism',totalQ:8}))
+games.push(g('word-maxim','׳׳§׳¡׳™׳׳”','׳–׳”׳” ׳׳§׳¡׳™׳׳” ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'maxim',totalQ:8}))
+
+games.push(g('focus-shadow','׳¦׳','׳–׳”׳” ׳¦׳ ׳׳×׳•׳ ׳׳©׳׳™׳”.','נ‘','׳§׳©׳‘','focusFind',{mode:'shadow',totalQ:10}))
+games.push(g('focus-silhouette','׳¡׳™׳׳•׳׳˜','׳–׳”׳” ׳¡׳™׳׳•׳׳˜ ׳׳×׳•׳ ׳׳©׳׳™׳”.','נ‘₪','׳§׳©׳‘','focusFind',{mode:'silhouette',totalQ:10}))
+
+games.push(g('aim-cricket','׳§׳¨׳™׳§׳˜','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳§׳¨׳™׳§׳˜.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'cricket',targets:10,duration:30}))
+games.push(g('aim-pingpong','׳₪׳™׳ ׳’-׳₪׳•׳ ׳’','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳₪׳™׳ ׳’-׳₪׳•׳ ׳’.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'pingpong',targets:10,duration:30}))
+
+games.push(g('typing-politics','׳”׳§׳׳“׳× ׳₪׳•׳׳™׳˜׳™׳§׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳₪׳•׳׳™׳˜׳™׳§׳”.','נ›ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'politics',totalWords:5}))
+games.push(g('typing-engineering','׳”׳§׳׳“׳× ׳”׳ ׳“׳¡׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳”׳ ׳“׳¡׳”.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'engineering',totalWords:5}))
+
+games.push(g('seq-icos-twelve','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 32 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:32,speed:200,mode:'icosTwelve'}))
+games.push(g('seq-icos-thirteen','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 33 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:33,speed:200,mode:'icosThirteen'}))
+
+games.push(g('nback-hexadec-2','Hexadec N-Back 2','Hexadec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'hexadec'}))
+games.push(g('nback-hexadec-3','Hexadec N-Back 3','Hexadec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'hexadec'}))
+
+games.push(g('corsi-13x13-5','Corsi 13x13 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 13x13.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:13}))
+games.push(g('corsi-13x13-6','Corsi 13x13 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 13x13.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:13}))
+
+games.push(g('flanker-politics','׳₪׳׳ ׳§׳¨ ׳₪׳•׳׳™׳˜׳™׳§׳”','׳–׳”׳” ׳₪׳•׳׳™׳˜׳™׳§׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ›ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'politics'}))
+games.push(g('flanker-engineering','׳₪׳׳ ׳§׳¨ ׳”׳ ׳“׳¡׳”','׳–׳”׳” ׳”׳ ׳“׳¡׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'engineering'}))
+
+games.push(g('taskswitch-engineering','׳”׳ ׳“׳¡׳” ׳׳• ׳׳“׳¨׳™׳›׳׳•׳×','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳”׳ ׳“׳¡׳” ׳׳׳“׳¨׳™׳›׳׳•׳×.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'engineering'}))
+games.push(g('taskswitch-medicine','׳¨׳₪׳•׳׳” ׳׳• ׳‘׳™׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¨׳₪׳•׳׳” ׳׳‘׳™׳•׳׳•׳’׳™׳”.','נ’','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'medicine'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-engineering','Go/No-Go ׳”׳ ׳“׳¡׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳—׳•׳׳™ ׳”׳ ׳“׳¡׳” ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'engineering'}))
+games.push(g('gongo-medicine','Go/No-Go ׳¨׳₪׳•׳׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳—׳•׳׳™ ׳¨׳₪׳•׳׳” ׳׳¡׳•׳™׳׳™׳.','נ’','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'medicine'}))
+
+games.push(g('stopsignal-engineering','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳”׳ ׳“׳¡׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳×׳—׳•׳ ׳”׳ ׳“׳¡׳” ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'engineering'}))
+games.push(g('stopsignal-medicine','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¨׳₪׳•׳׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳×׳—׳•׳ ׳¨׳₪׳•׳׳” ׳׳¡׳•׳™׳.','נ’','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'medicine'}))
+
+games.push(g('keeptrack-engineering','׳׳¢׳§׳‘ ׳”׳ ׳“׳¡׳”','׳–׳›׳¨ ׳׳× ׳×׳—׳•׳ ׳”׳”׳ ׳“׳¡׳” ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'engineering'}))
+games.push(g('keeptrack-medicine','׳׳¢׳§׳‘ ׳¨׳₪׳•׳׳”','׳–׳›׳¨ ׳׳× ׳×׳—׳•׳ ׳”׳¨׳₪׳•׳׳” ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ’','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'medicine'}))
+
+games.push(g('mentrot-ambiguous-oil','׳¦׳™׳•׳¨ ׳©׳׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳¦׳™׳•׳¨ ׳©׳׳ ׳“׳•-׳׳©׳׳¢׳™.','נ¨','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousOil'}))
+games.push(g('mentrot-impossible-escher','׳׳©׳¨','׳–׳”׳” ׳׳ ׳¦׳™׳•׳¨ ׳׳©׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ–¼ן¸','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleEscher'}))
+
+games.push(g('vissearch-cadence','׳—׳™׳₪׳•׳© ׳§׳“׳ ׳¡׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳“׳ ׳¡׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'cadence'}))
+games.push(g('vissearch-phrase','׳—׳™׳₪׳•׳© ׳₪׳¨׳–׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳¨׳–׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'phrase'}))
+
+games.push(g('compare-ritardando','׳”׳©׳•׳•׳׳× ׳¨׳™׳˜׳¨׳“׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¨׳™׳˜׳¨׳“׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'ritardando',totalQ:10}))
+games.push(g('compare-accelerando','׳”׳©׳•׳•׳׳× ׳׳§׳¡׳׳¨׳ ׳“׳•','׳”׳©׳•׳•׳” ׳׳§׳¡׳׳¨׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'accelerando',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-hotel','׳׳׳•׳','׳׳¨׳’׳ ׳—׳“׳¨׳™ ׳׳׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ¨','׳׳•׳’׳™׳§׳”','logic',{mode:'hotel',totalQ:5}))
+games.push(g('logic-cinema','׳§׳•׳׳ ׳•׳¢','׳׳¨׳’׳ ׳׳•׳׳ ׳§׳•׳׳ ׳•׳¢ ׳׳₪׳™ ׳›׳׳׳™׳.','נ¬','׳׳•׳’׳™׳§׳”','logic',{mode:'cinema',totalQ:5}))
+
+games.push(g('count-bosons','׳¡׳₪׳™׳¨׳× ׳‘׳•׳–׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳‘׳•׳–׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'bosons',max:20,totalQ:10}))
+games.push(g('count-fermions','׳¡׳₪׳™׳¨׳× ׳₪׳¨׳׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳¨׳׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'fermions',max:20,totalQ:10}))
+
+games.push(g('react-duodecuple','׳×׳’׳•׳‘׳” ׳©׳ ׳™׳-׳¢׳©׳¨׳™׳×','׳׳—׳¥ ׳¢׳ ׳©׳ ׳™׳-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'duodecuple'}))
+games.push(g('react-crescendo','׳×׳’׳•׳‘׳” ׳§׳¨׳©׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¢׳•׳¦׳׳” ׳’׳•׳‘׳¨׳×.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'crescendo'}))
+
+// BULK ADDITION 22 ג€” Omniverse Wave
+games.push(g('math-turing','׳˜׳™׳•׳¨׳™׳ ׳’','׳—׳©׳‘ ׳׳›׳•׳ ׳× ׳˜׳™׳•׳¨׳™׳ ׳’ ׳₪׳©׳•׳˜׳”.','נ–¥ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'turing',timePerQ:25,totalQ:4}))
+games.push(g('math-godel','׳’׳“׳','׳—׳©׳‘ ׳׳©׳₪׳˜׳™ ׳׳™-׳©׳׳׳•׳× ׳©׳ ׳’׳“׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'godel',timePerQ:25,totalQ:4}))
+games.push(g('math-church','׳¦\'׳¨׳¥','׳—׳©׳‘ ׳×׳–׳× ׳¦\'׳¨׳¥\'-׳˜׳™׳•׳¨׳™׳ ׳’.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'church',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-engineering-3','׳–׳™׳›׳¨׳•׳ ׳”׳ ׳“׳¡׳” 3','׳–׳›׳•׳¨ 3 ׳×׳—׳•׳׳™ ׳”׳ ׳“׳¡׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'engineering'}))
+games.push(g('mem-engineering-5','׳–׳™׳›׳¨׳•׳ ׳”׳ ׳“׳¡׳” 5','׳–׳›׳•׳¨ 5 ׳×׳—׳•׳׳™ ׳”׳ ׳“׳¡׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'engineering'}))
+
+games.push(g('pattern-harmonograph','׳“׳₪׳•׳¡ ׳”׳¨׳׳•׳ ׳•׳’׳¨׳£','׳”׳©׳׳ ׳¨׳¦׳£ ׳”׳¨׳׳•׳ ׳•׳’׳¨׳£.','נµ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'harmonograph',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-pendulum','׳“׳₪׳•׳¡ ׳׳˜׳•׳˜׳׳×','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳˜׳•׳˜׳׳×.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'pendulum',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-parable','׳׳©׳','׳–׳”׳” ׳׳©׳ ׳‘׳©׳₪׳”.','נ•ן¸','׳©׳₪׳”','word',{mode:'parable',totalQ:8}))
+games.push(g('word-fable','׳׳’׳“׳”','׳–׳”׳” ׳׳’׳“׳” ׳‘׳©׳₪׳”.','נ¦','׳©׳₪׳”','word',{mode:'fable',totalQ:8}))
+
+games.push(g('focus-hologram','׳”׳•׳׳•׳’׳¨׳׳”','׳–׳”׳” ׳”׳•׳׳•׳’׳¨׳׳” ׳׳×׳•׳ ׳׳©׳׳™׳”.','ג¨','׳§׳©׳‘','focusFind',{mode:'hologram',totalQ:10}))
+games.push(g('focus-kaleidoscope','׳§׳׳™׳“׳•׳¡׳§׳•׳₪','׳–׳”׳” ׳×׳‘׳ ׳™׳× ׳§׳׳™׳“׳•׳¡׳§׳•׳₪.','נ€','׳§׳©׳‘','focusFind',{mode:'kaleidoscope',totalQ:10}))
+
+games.push(g('aim-archery','׳—׳¥ ׳•׳§׳©׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳—׳¥ ׳•׳§׳©׳×.','נ¹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'archery',targets:10,duration:30}))
+games.push(g('aim-polo','׳₪׳•׳׳•','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳₪׳•׳׳•.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'polo',targets:10,duration:30}))
+
+games.push(g('typing-mathematics','׳”׳§׳׳“׳× ׳׳×׳׳˜׳™׳§׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳×׳׳˜׳™׳§׳”.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'mathematics',totalWords:5}))
+games.push(g('typing-astronomy','׳”׳§׳׳“׳× ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'astronomy',totalWords:5}))
+
+games.push(g('seq-icos-fourteen','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 34 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:34,speed:200,mode:'icosFourteen'}))
+games.push(g('seq-icos-fifteen','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 35 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:35,speed:200,mode:'icosFifteen'}))
+
+games.push(g('nback-septendec-2','Septendec N-Back 2','Septendec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'septendec'}))
+games.push(g('nback-septendec-3','Septendec N-Back 3','Septendec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'septendec'}))
+
+games.push(g('corsi-13x13-7','Corsi 13x13 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 13x13.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:13}))
+games.push(g('corsi-13x13-8','Corsi 13x13 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 13x13.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:13}))
+
+games.push(g('flanker-mathematics','׳₪׳׳ ׳§׳¨ ׳׳×׳׳˜׳™׳§׳”','׳–׳”׳” ׳׳×׳׳˜׳™׳§׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'mathematics'}))
+games.push(g('flanker-astronomy','׳₪׳׳ ׳§׳¨ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳–׳”׳” ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'astronomy'}))
+
+games.push(g('taskswitch-astronomy','׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳” ׳׳• ׳’׳™׳׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳” ׳׳’׳™׳׳•׳׳•׳’׳™׳”.','נ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'astronomy'}))
+games.push(g('taskswitch-chemistry','׳›׳™׳׳™׳” ׳׳• ׳₪׳™׳–׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳›׳™׳׳™׳” ׳׳₪׳™׳–׳™׳§׳”.','ג—ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'chemistry'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-astronomy','Go/No-Go ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳’׳•׳₪׳™׳ ׳©׳׳™׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'astronomy'}))
+games.push(g('gongo-chemistry','Go/No-Go ׳›׳™׳׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳™׳¡׳•׳“׳•׳× ׳›׳™׳׳™׳™׳ ׳׳¡׳•׳™׳׳™׳.','ג—ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'chemistry'}))
+
+games.push(g('stopsignal-astronomy','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳’׳•׳£ ׳©׳׳™׳™׳׳™ ׳׳¡׳•׳™׳.','נ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'astronomy'}))
+games.push(g('stopsignal-chemistry','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳›׳™׳׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳™׳¡׳•׳“ ׳›׳™׳׳™ ׳׳¡׳•׳™׳.','ג—ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'chemistry'}))
+
+games.push(g('keeptrack-astronomy','׳׳¢׳§׳‘ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳’׳•׳£ ׳”׳©׳׳™׳™׳׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'astronomy'}))
+games.push(g('keeptrack-chemistry','׳׳¢׳§׳‘ ׳›׳™׳׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳™׳¡׳•׳“ ׳”׳›׳™׳׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג—ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'chemistry'}))
+
+games.push(g('mentrot-ambiguous-penrose','׳׳ ׳¡׳¨׳× ׳₪׳ ׳¨׳•׳–','׳–׳”׳” ׳׳ ׳׳ ׳¡׳¨׳× ׳₪׳ ׳¨׳•׳– ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPenrose'}))
+games.push(g('mentrot-impossible-necker','׳§׳•׳‘׳™׳™׳× ׳ ׳§׳¨','׳–׳”׳” ׳׳ ׳§׳•׳‘׳™׳™׳× ׳ ׳§׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ«','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleNecker'}))
+
+games.push(g('vissearch-ostinato','׳—׳™׳₪׳•׳© ׳׳•׳¡׳˜׳™׳ ׳˜׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳•׳¡׳˜׳™׳ ׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'ostinato'}))
+games.push(g('vissearch-arpeggio','׳—׳™׳₪׳•׳© ׳׳¨׳₪׳’\'׳™׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳¨׳₪׳’\'׳™׳•.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'arpeggio'}))
+
+games.push(g('compare-forte','׳”׳©׳•׳•׳׳× ׳₪׳•׳¨׳˜׳”','׳”׳©׳•׳•׳” ׳₪׳•׳¨׳˜׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'forte',totalQ:10}))
+games.push(g('compare-piano','׳”׳©׳•׳•׳׳× ׳₪׳™׳׳ ׳•','׳”׳©׳•׳•׳” ׳₪׳™׳׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'piano',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-theater','׳×׳™׳׳˜׳¨׳•׳','׳׳¨׳’׳ ׳×׳™׳׳˜׳¨׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ­','׳׳•׳’׳™׳§׳”','logic',{mode:'theater',totalQ:5}))
+games.push(g('logic-concert','׳§׳•׳ ׳¦׳¨׳˜','׳׳¨׳’׳ ׳§׳•׳ ׳¦׳¨׳˜ ׳׳₪׳™ ׳›׳׳׳™׳.','נµ','׳׳•׳’׳™׳§׳”','logic',{mode:'concert',totalQ:5}))
+
+games.push(g('count-photons','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ’¡','׳§׳©׳‘','counting',{mode:'photons',max:20,totalQ:10}))
+games.push(g('count-gravitons','׳¡׳₪׳™׳¨׳× ׳’׳¨׳‘׳™׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳’׳¨׳‘׳™׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ','׳§׳©׳‘','counting',{mode:'gravitons',max:20,totalQ:10}))
+
+games.push(g('react-tredecuple','׳×׳’׳•׳‘׳” ׳©׳׳•׳©-׳¢׳©׳¨׳”','׳׳—׳¥ ׳¢׳ ׳©׳׳•׳©-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'tredecuple'}))
+games.push(g('react-diminuendo','׳×׳’׳•׳‘׳” ׳“׳™׳׳™׳ ׳•׳׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¢׳•׳¦׳׳” ׳₪׳•׳—׳×׳×.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'diminuendo'}))
+
+// BULK ADDITION 23 ג€” Hyperverse Wave
+games.push(g('math-halting','׳¢׳¦׳™׳¨׳”','׳—׳©׳‘ ׳‘׳¢׳™׳™׳× ׳”׳¢׳¦׳™׳¨׳”.','נ›‘','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'halting',timePerQ:25,totalQ:4}))
+games.push(g('math-satisfiability','׳¡׳™׳₪׳•׳§','׳—׳©׳‘ ׳‘׳¢׳™׳™׳× SAT.','ג…','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'satisfiability',timePerQ:25,totalQ:4}))
+games.push(g('math-clique','׳§׳׳™׳§׳”','׳—׳©׳‘ ׳‘׳¢׳™׳™׳× ׳”׳§׳׳™׳§׳”.','נ”—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'clique',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-astronomy-3','׳–׳™׳›׳¨׳•׳ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳” 3','׳–׳›׳•׳¨ 3 ׳’׳•׳₪׳™׳ ׳©׳׳™׳™׳.','נ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'astronomy'}))
+games.push(g('mem-astronomy-5','׳–׳™׳›׳¨׳•׳ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳” 5','׳–׳›׳•׳¨ 5 ׳’׳•׳₪׳™׳ ׳©׳׳™׳™׳.','נ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'astronomy'}))
+
+games.push(g('pattern-fourier','׳“׳₪׳•׳¡ ׳₪׳•׳¨׳™׳™׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳•׳¨׳™׳™׳”.','נµ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'fourier',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-wavelet','׳“׳₪׳•׳¡ ׳•׳•׳׳˜','׳”׳©׳׳ ׳¨׳¦׳£ ׳•׳•׳׳˜.','נ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'wavelet',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-allegory','׳׳׳’׳•׳¨׳™׳”','׳–׳”׳” ׳׳׳’׳•׳¨׳™׳” ׳‘׳©׳₪׳”.','נ•ן¸','׳©׳₪׳”','word',{mode:'allegory',totalQ:8}))
+games.push(g('word-parable','׳׳©׳','׳–׳”׳” ׳׳©׳ ׳‘׳©׳₪׳”.','נ•ן¸','׳©׳₪׳”','word',{mode:'parable',totalQ:8}))
+
+games.push(g('focus-stereogram','׳¡׳˜׳¨׳™׳׳•׳’׳¨׳׳”','׳–׳”׳” ׳×׳׳•׳ ׳” ׳‘׳×׳•׳ ׳¡׳˜׳¨׳™׳׳•׳’׳¨׳׳”.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'stereogram',totalQ:10}))
+games.push(g('focus-autostereogram','׳׳•׳˜׳•׳¡׳˜׳¨׳™׳׳•׳’׳¨׳׳”','׳–׳”׳” ׳×׳׳•׳ ׳” ׳‘׳׳•׳˜׳•׳¡׳˜׳¨׳™׳׳•׳’׳¨׳׳”.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'autostereogram',totalQ:10}))
+
+games.push(g('aim-lacrosse','׳׳§׳¨׳•׳¡','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳׳§׳¨׳•׳¡.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'lacrosse',targets:10,duration:30}))
+games.push(g('aim-handball','׳›׳“׳•׳¨׳™׳“','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳›׳“׳•׳¨׳™׳“.','נ₪¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'handball',targets:10,duration:30}))
+
+games.push(g('typing-chemistry','׳”׳§׳׳“׳× ׳›׳™׳׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳›׳™׳׳™׳”.','ג—ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'chemistry',totalWords:5}))
+games.push(g('typing-physics','׳”׳§׳׳“׳× ׳₪׳™׳–׳™׳§׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳₪׳™׳–׳™׳§׳”.','ג›ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'physics',totalWords:5}))
+
+games.push(g('seq-icos-sixteen','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 36 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:36,speed:200,mode:'icosSixteen'}))
+games.push(g('seq-icos-seventeen','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 37 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:37,speed:200,mode:'icosSeventeen'}))
+
+games.push(g('nback-octodec-2','Octodec N-Back 2','Octodec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'octodec'}))
+games.push(g('nback-octodec-3','Octodec N-Back 3','Octodec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'octodec'}))
+
+games.push(g('corsi-14x14-5','Corsi 14x14 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 14x14.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:14}))
+games.push(g('corsi-14x14-6','Corsi 14x14 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 14x14.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:14}))
+
+games.push(g('flanker-chemistry','׳₪׳׳ ׳§׳¨ ׳›׳™׳׳™׳”','׳–׳”׳” ׳›׳™׳׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג—ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'chemistry'}))
+games.push(g('flanker-physics','׳₪׳׳ ׳§׳¨ ׳₪׳™׳–׳™׳§׳”','׳–׳”׳” ׳₪׳™׳–׳™׳§׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג›ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'physics'}))
+
+games.push(g('taskswitch-physics','׳₪׳™׳–׳™׳§׳” ׳׳• ׳”׳ ׳“׳¡׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳₪׳™׳–׳™׳§׳” ׳׳”׳ ׳“׳¡׳”.','ג›ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'physics'}))
+games.push(g('taskswitch-biology','׳‘׳™׳•׳׳•׳’׳™׳” ׳׳• ׳¨׳₪׳•׳׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳‘׳™׳•׳׳•׳’׳™׳” ׳׳¨׳₪׳•׳׳”.','נ§¬','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'biology'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-physics','Go/No-Go ׳₪׳™׳–׳™׳§׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳—׳•׳§׳™ ׳₪׳™׳–׳™׳§׳” ׳׳¡׳•׳™׳׳™׳.','ג›ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'physics'}))
+games.push(g('gongo-biology','Go/No-Go ׳‘׳™׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳©׳’׳™ ׳‘׳™׳•׳׳•׳’׳™׳” ׳׳¡׳•׳™׳׳™׳.','נ§¬','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'biology'}))
+
+games.push(g('stopsignal-physics','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳₪׳™׳–׳™׳§׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳—׳•׳§ ׳₪׳™׳–׳™׳§׳” ׳׳¡׳•׳™׳.','ג›ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'physics'}))
+games.push(g('stopsignal-biology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳‘׳™׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳©׳’ ׳‘׳™׳•׳׳•׳’׳™׳” ׳׳¡׳•׳™׳.','נ§¬','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'biology'}))
+
+games.push(g('keeptrack-physics','׳׳¢׳§׳‘ ׳₪׳™׳–׳™׳§׳”','׳–׳›׳¨ ׳׳× ׳—׳•׳§ ׳”׳₪׳™׳–׳™׳§׳” ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג›ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'physics'}))
+games.push(g('keeptrack-biology','׳׳¢׳§׳‘ ׳‘׳™׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳׳•׳©׳’ ׳”׳‘׳™׳•׳׳•׳’׳™׳” ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§¬','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'biology'}))
+
+games.push(g('mentrot-ambiguous-relativity','׳™׳—׳¡׳•׳× ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳׳©׳׳™׳” ׳©׳ ׳™׳—׳¡׳•׳× ׳“׳•-׳׳©׳׳¢׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousRelativity'}))
+games.push(g('mentrot-impossible-quantum','׳§׳•׳•׳ ׳˜׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳©׳׳™׳” ׳§׳•׳•׳ ׳˜׳™׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleQuantum'}))
+
+games.push(g('vissearch-theme','׳—׳™׳₪׳•׳© ׳ ׳•׳©׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳ ׳•׳©׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'theme'}))
+games.push(g('vissearch-variation','׳—׳™׳₪׳•׳© ׳•׳¨׳™׳׳¦׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳•׳¨׳™׳׳¦׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'variation'}))
+
+games.push(g('compare-pizzicato','׳”׳©׳•׳•׳׳× ׳₪׳™׳¦׳™׳§׳˜׳•','׳”׳©׳•׳•׳” ׳₪׳™׳¦׳™׳§׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'pizzicato',totalQ:10}))
+games.push(g('compare-vibrato','׳”׳©׳•׳•׳׳× ׳•׳™׳‘׳¨׳˜׳•','׳”׳©׳•׳•׳” ׳•׳™׳‘׳¨׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'vibrato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-opera','׳׳•׳₪׳¨׳”','׳׳¨׳’׳ ׳׳•׳₪׳¨׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ­','׳׳•׳’׳™׳§׳”','logic',{mode:'opera',totalQ:5}))
+games.push(g('logic-symphony','׳¡׳™׳׳₪׳•׳ ׳™׳”','׳׳¨׳’׳ ׳¡׳™׳׳₪׳•׳ ׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נµ','׳׳•׳’׳™׳§׳”','logic',{mode:'symphony',totalQ:5}))
+
+games.push(g('count-hadrons','׳¡׳₪׳™׳¨׳× ׳”׳׳“׳¨׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳”׳׳“׳¨׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'hadrons',max:20,totalQ:10}))
+games.push(g('count-leptons','׳¡׳₪׳™׳¨׳× ׳׳₪׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳₪׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'leptons',max:20,totalQ:10}))
+
+games.push(g('react-quattuordecuple','׳×׳’׳•׳‘׳” ׳׳¨׳‘׳¢-׳¢׳©׳¨׳”','׳׳—׳¥ ׳¢׳ ׳׳¨׳‘׳¢-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'quattuordecuple'}))
+games.push(g('react-fermata','׳×׳’׳•׳‘׳” ׳₪׳¨׳׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳¨׳׳˜׳” ׳׳•׳₪׳™׳¢׳”.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'fermata'}))
+
+// BULK ADDITION 24 ג€” Megaverse Wave
+games.push(g('math-np','NP','׳—׳©׳‘ ׳¡׳™׳‘׳•׳›׳™׳•׳× NP.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'np',timePerQ:25,totalQ:4}))
+games.push(g('math-p','P','׳—׳©׳‘ ׳¡׳™׳‘׳•׳›׳™׳•׳× P.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'p',timePerQ:25,totalQ:4}))
+games.push(g('math-np-complete','NP-Complete','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× NP-Complete.','נ”—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'npComplete',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-physics-3','׳–׳™׳›׳¨׳•׳ ׳₪׳™׳–׳™׳§׳” 3','׳–׳›׳•׳¨ 3 ׳—׳•׳§׳™ ׳₪׳™׳–׳™׳§׳”.','ג›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'physics'}))
+games.push(g('mem-physics-5','׳–׳™׳›׳¨׳•׳ ׳₪׳™׳–׳™׳§׳” 5','׳–׳›׳•׳¨ 5 ׳—׳•׳§׳™ ׳₪׳™׳–׳™׳§׳”.','ג›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'physics'}))
+
+games.push(g('pattern-chaos','׳“׳₪׳•׳¡ ׳›׳׳•׳¡','׳”׳©׳׳ ׳¨׳¦׳£ ׳›׳׳•׳¡.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'chaos',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-fractal','׳“׳₪׳•׳¡ ׳₪׳¨׳§׳˜׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳¨׳§׳˜׳׳™.','נ¿','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'fractal',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-elegy','׳׳׳’׳™׳”','׳–׳”׳” ׳׳׳’׳™׳” ׳‘׳©׳₪׳”.','נ•ן¸','׳©׳₪׳”','word',{mode:'elegy',totalQ:8}))
+games.push(g('word-ode','׳׳•׳“׳”','׳–׳”׳” ׳׳•׳“׳” ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'ode',totalQ:8}))
+
+games.push(g('focus-anamorphosis','׳׳ ׳׳•׳¨׳₪׳•׳–׳™׳¡','׳–׳”׳” ׳×׳׳•׳ ׳” ׳‘׳׳ ׳׳•׳¨׳₪׳•׳–׳™׳¡.','נ¨','׳§׳©׳‘','focusFind',{mode:'anamorphosis',totalQ:10}))
+games.push(g('focus-trompe-loeil','׳˜׳¨׳•׳׳₪-׳׳•׳™׳','׳–׳”׳” ׳׳©׳׳™׳” ׳©׳ ׳˜׳¨׳•׳׳₪-׳׳•׳™׳.','נ¨','׳§׳©׳‘','focusFind',{mode:'trompeLoeil',totalQ:10}))
+
+games.push(g('aim-waterpolo','׳›׳“׳•׳¨׳׳™׳','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳›׳“׳•׳¨׳׳™׳.','נ₪½','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'waterpolo',targets:10,duration:30}))
+games.push(g('aim-badminton','׳‘׳“׳׳™׳ ׳˜׳•׳','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳‘׳“׳׳™׳ ׳˜׳•׳.','נ¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'badminton',targets:10,duration:30}))
+
+games.push(g('typing-biology','׳”׳§׳׳“׳× ׳‘׳™׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳‘׳™׳•׳׳•׳’׳™׳”.','נ§¬','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'biology',totalWords:5}))
+games.push(g('typing-geology','׳”׳§׳׳“׳× ׳’׳™׳׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳’׳™׳׳•׳׳•׳’׳™׳”.','נ‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'geology',totalWords:5}))
+
+games.push(g('seq-icos-eighteen','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 38 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:38,speed:200,mode:'icosEighteen'}))
+games.push(g('seq-icos-nineteen','׳¨׳¦׳£ ׳©׳׳•׳©׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 39 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:39,speed:200,mode:'icosNineteen'}))
+
+games.push(g('nback-novemdec-2','Novemdec N-Back 2','Novemdec N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'novemdec'}))
+games.push(g('nback-novemdec-3','Novemdec N-Back 3','Novemdec N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'novemdec'}))
+
+games.push(g('corsi-14x14-7','Corsi 14x14 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 14x14.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:14}))
+games.push(g('corsi-14x14-8','Corsi 14x14 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 14x14.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:14}))
+
+games.push(g('flanker-biology','׳₪׳׳ ׳§׳¨ ׳‘׳™׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳‘׳™׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§¬','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'biology'}))
+games.push(g('flanker-geology','׳₪׳׳ ׳§׳¨ ׳’׳™׳׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳’׳™׳׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ‹','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'geology'}))
+
+games.push(g('taskswitch-geology','׳’׳™׳׳•׳׳•׳’׳™׳” ׳׳• ׳׳˜׳׳•׳¨׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳’׳™׳׳•׳׳•׳’׳™׳” ׳׳׳˜׳׳•׳¨׳•׳׳•׳’׳™׳”.','נ‹','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'geology'}))
+games.push(g('taskswitch-astronomy','׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳” ׳׳• ׳׳¡׳˜׳¨׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳” ׳׳׳¡׳˜׳¨׳•׳׳•׳’׳™׳”.','נ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'astronomy'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-geology','Go/No-Go ׳’׳™׳׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¡׳׳¢׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ‹','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'geology'}))
+games.push(g('gongo-astronomy','Go/No-Go ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳’׳׳§׳¡׳™׳•׳× ׳׳¡׳•׳™׳׳•׳×.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'astronomy'}))
+
+games.push(g('stopsignal-geology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳’׳™׳׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳¡׳׳¢ ׳׳¡׳•׳™׳.','נ‹','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'geology'}))
+games.push(g('stopsignal-astronomy','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳›׳•׳›׳‘ ׳׳¡׳•׳™׳.','נ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'astronomy'}))
+
+games.push(g('keeptrack-geology','׳׳¢׳§׳‘ ׳’׳™׳׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳¡׳׳¢ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'geology'}))
+games.push(g('keeptrack-astronomy','׳׳¢׳§׳‘ ׳׳¡׳˜׳¨׳•׳ ׳•׳׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳›׳•׳›׳‘ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'astronomy'}))
+
+games.push(g('mentrot-ambiguous-string','׳×׳™׳׳•׳¨׳™׳× ׳”׳׳™׳×׳¨׳™׳','׳–׳”׳” ׳׳ ׳׳©׳׳™׳” ׳©׳ ׳×׳™׳׳•׳¨׳™׳× ׳”׳׳™׳×׳¨׳™׳.','נ§µ','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousString'}))
+games.push(g('mentrot-impossible-brane','׳‘׳¨׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳‘׳¨׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleBrane'}))
+
+games.push(g('vissearch-fugue','׳—׳™׳₪׳•׳© ׳₪׳•׳’׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳•׳’׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'fugue'}))
+games.push(g('vissearch-canon','׳—׳™׳₪׳•׳© ׳§׳ ׳•׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳ ׳•׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'canon'}))
+
+games.push(g('compare-glissando','׳”׳©׳•׳•׳׳× ׳’׳׳™׳¡׳ ׳“׳•','׳”׳©׳•׳•׳” ׳’׳׳™׳¡׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'glissando',totalQ:10}))
+games.push(g('compare-tremolo','׳”׳©׳•׳•׳׳× ׳˜׳¨׳׳•׳׳•','׳”׳©׳•׳•׳” ׳˜׳¨׳׳•׳׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'tremolo',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-ballet','׳‘׳׳˜','׳׳¨׳’׳ ׳‘׳׳˜ ׳׳₪׳™ ׳›׳׳׳™׳.','נ©°','׳׳•׳’׳™׳§׳”','logic',{mode:'ballet',totalQ:5}))
+games.push(g('logic-jazz','׳’\'׳׳–','׳׳¨׳’׳ ׳”׳•׳₪׳¢׳× ׳’\'׳׳– ׳׳₪׳™ ׳›׳׳׳™׳.','נ·','׳׳•׳’׳™׳§׳”','logic',{mode:'jazz',totalQ:5}))
+
+games.push(g('count-mesons','׳¡׳₪׳™׳¨׳× ׳׳–׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳–׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'mesons',max:20,totalQ:10}))
+games.push(g('count-baryons','׳¡׳₪׳™׳¨׳× ׳‘׳¨׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳‘׳¨׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'baryons',max:20,totalQ:10}))
+
+games.push(g('react-quindecuple','׳×׳’׳•׳‘׳” ׳—׳׳©-׳¢׳©׳¨׳”','׳׳—׳¥ ׳¢׳ ׳—׳׳©-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'quindecuple'}))
+games.push(g('react-tremolo','׳×׳’׳•׳‘׳” ׳˜׳¨׳׳•׳׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳˜׳¨׳׳•׳׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'tremolo'}))
+
+// BULK ADDITION 25 ג€” Grand Finale Wave
+games.push(g('math-quadric','׳׳©׳˜׳— ׳§׳•׳•׳׳“׳¨׳™','׳—׳©׳‘ ׳׳©׳˜׳—׳™׳ ׳§׳•׳•׳׳“׳¨׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'quadric',timePerQ:25,totalQ:4}))
+games.push(g('math-manifold','׳׳’׳•׳•׳','׳—׳©׳‘ ׳׳’׳•׳•׳ ׳™׳ ׳˜׳•׳₪׳•׳׳•׳’׳™׳™׳.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'manifold',timePerQ:25,totalQ:4}))
+games.push(g('math-sheaf','׳—׳‘׳™׳׳”','׳—׳©׳‘ ׳—׳‘׳™׳׳•׳× ׳׳×׳׳˜׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sheaf',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-geology-3','׳–׳™׳›׳¨׳•׳ ׳’׳™׳׳•׳׳•׳’׳™׳” 3','׳–׳›׳•׳¨ 3 ׳¡׳׳¢׳™׳.','נ‹','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'geology'}))
+games.push(g('mem-geology-5','׳–׳™׳›׳¨׳•׳ ׳’׳™׳׳•׳׳•׳’׳™׳” 5','׳–׳›׳•׳¨ 5 ׳¡׳׳¢׳™׳.','נ‹','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'geology'}))
+
+games.push(g('pattern-lyapunov','׳“׳₪׳•׳¡ ׳׳™׳׳₪׳•׳ ׳•׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳™׳׳₪׳•׳ ׳•׳‘.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'lyapunov',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-bifurcation','׳“׳₪׳•׳¡ ׳‘׳™׳₪׳•׳¨׳§׳¦׳™׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳‘׳™׳₪׳•׳¨׳§׳¦׳™׳”.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'bifurcation',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-ballad','׳‘׳׳“׳”','׳–׳”׳” ׳‘׳׳“׳” ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'ballad',totalQ:8}))
+games.push(g('word-sonnet','׳¡׳•׳ ׳˜׳”','׳–׳”׳” ׳¡׳•׳ ׳˜׳” ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'sonnet',totalQ:8}))
+
+games.push(g('focus-lenticular','׳׳ ׳˜׳™׳§׳•׳׳¨׳™','׳–׳”׳” ׳×׳׳•׳ ׳” ׳׳ ׳˜׳™׳§׳•׳׳¨׳™׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'lenticular',totalQ:10}))
+games.push(g('focus-moire','׳׳•׳׳¨׳”','׳–׳”׳” ׳×׳‘׳ ׳™׳× ׳׳•׳׳¨׳”.','נ€','׳§׳©׳‘','focusFind',{mode:'moire',totalQ:10}))
+
+games.push(g('aim-squash','׳¡׳§׳•׳׳©','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳¡׳§׳•׳׳©.','נ¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'squash',targets:10,duration:30}))
+games.push(g('aim-fencing','׳¡׳™׳•׳£','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳™׳•׳£.','נ₪÷','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'fencing',targets:10,duration:30}))
+
+games.push(g('typing-metrology','׳”׳§׳׳“׳× ׳׳˜׳¨׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳˜׳¨׳•׳׳•׳’׳™׳”.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'metrology',totalWords:5}))
+games.push(g('typing-robotics','׳”׳§׳׳“׳× ׳¨׳•׳‘׳•׳˜׳™׳§׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳¨׳•׳‘׳•׳˜׳™׳§׳”.','נ₪–','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'robotics',totalWords:5}))
+
+games.push(g('seq-icos-twenty','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 40 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:40,speed:200,mode:'icosTwenty'}))
+games.push(g('seq-icos-twentyone','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 41 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:41,speed:200,mode:'icosTwentyOne'}))
+
+games.push(g('nback-vigint-2','Vigint N-Back 2','Vigint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'vigint'}))
+games.push(g('nback-vigint-3','Vigint N-Back 3','Vigint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'vigint'}))
+
+games.push(g('corsi-15x15-5','Corsi 15x15 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 15x15.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:15}))
+games.push(g('corsi-15x15-6','Corsi 15x15 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 15x15.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:15}))
+
+games.push(g('flanker-robotics','׳₪׳׳ ׳§׳¨ ׳¨׳•׳‘׳•׳˜׳™׳§׳”','׳–׳”׳” ׳¨׳•׳‘׳•׳˜׳™׳§׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ₪–','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'robotics'}))
+games.push(g('flanker-metrology','׳₪׳׳ ׳§׳¨ ׳׳˜׳¨׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳׳˜׳¨׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'metrology'}))
+
+games.push(g('taskswitch-robotics','׳¨׳•׳‘׳•׳˜׳™׳§׳” ׳׳• ׳׳›׳˜׳¨׳•׳ ׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¨׳•׳‘׳•׳˜׳™׳§׳” ׳׳׳›׳˜׳¨׳•׳ ׳™׳§׳”.','נ₪–','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'robotics'}))
+games.push(g('taskswitch-meteorology','׳׳˜׳׳•׳¨׳•׳׳•׳’׳™׳” ׳׳• ׳§׳׳™׳׳˜׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳˜׳׳•׳¨׳•׳׳•׳’׳™׳” ׳׳§׳׳™׳׳˜׳•׳׳•׳’׳™׳”.','נ¦ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'meteorology'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-robotics','Go/No-Go ׳¨׳•׳‘׳•׳˜׳™׳§׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¨׳•׳‘׳•׳˜׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ₪–','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'robotics'}))
+games.push(g('gongo-meteorology','Go/No-Go ׳׳˜׳׳•׳¨׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳•׳₪׳¢׳•׳× ׳׳–׳’ ׳׳•׳•׳™׳¨ ׳׳¡׳•׳™׳׳•׳×.','נ¦ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'meteorology'}))
+
+games.push(g('stopsignal-robotics','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¨׳•׳‘׳•׳˜׳™׳§׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳¨׳•׳‘׳•׳˜ ׳׳¡׳•׳™׳.','נ₪–','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'robotics'}))
+games.push(g('stopsignal-meteorology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳˜׳׳•׳¨׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳×׳•׳₪׳¢׳× ׳׳–׳’ ׳׳•׳•׳™׳¨ ׳׳¡׳•׳™׳׳×.','נ¦ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'meteorology'}))
+
+games.push(g('keeptrack-robotics','׳׳¢׳§׳‘ ׳¨׳•׳‘׳•׳˜׳™׳§׳”','׳–׳›׳¨ ׳׳× ׳”׳¨׳•׳‘׳•׳˜ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ₪–','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'robotics'}))
+games.push(g('keeptrack-meteorology','׳׳¢׳§׳‘ ׳׳˜׳׳•׳¨׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳×׳•׳₪׳¢׳× ׳׳–׳’ ׳”׳׳•׳•׳™׳¨ ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ¦ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'meteorology'}))
+
+games.push(g('mentrot-ambiguous-doppler','׳“׳•׳₪׳׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳©׳׳™׳” ׳©׳ ׳“׳•׳₪׳׳¨ ׳“׳•-׳׳©׳׳¢׳™׳×.','נ“¡','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousDoppler'}))
+games.push(g('mentrot-impossible-lorentz','׳׳•׳¨׳ ׳¥ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳˜׳¨׳ ׳¡׳₪׳•׳¨׳׳¦׳™׳™׳× ׳׳•׳¨׳ ׳¥ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleLorentz'}))
+
+games.push(g('vissearch-invention','׳—׳™׳₪׳•׳© ׳”׳׳¦׳׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳”׳׳¦׳׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'invention'}))
+games.push(g('vissearch-exposition','׳—׳™׳₪׳•׳© ׳׳§׳¡׳₪׳•׳–׳™׳¦׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳§׳¡׳₪׳•׳–׳™׳¦׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'exposition'}))
+
+games.push(g('compare-portamento','׳”׳©׳•׳•׳׳× ׳₪׳•׳¨׳˜׳׳ ׳˜׳•','׳”׳©׳•׳•׳” ׳₪׳•׳¨׳˜׳׳ ׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'portamento',totalQ:10}))
+games.push(g('compare-trill','׳”׳©׳•׳•׳׳× ׳˜׳¨׳™׳','׳”׳©׳•׳•׳” ׳˜׳¨׳™׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'trill',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-circus','׳§׳¨׳§׳¡','׳׳¨׳’׳ ׳§׳¨׳§׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ×','׳׳•׳’׳™׳§׳”','logic',{mode:'circus',totalQ:5}))
+games.push(g('logic-carnival','׳§׳¨׳ ׳‘׳','׳׳¨׳’׳ ׳§׳¨׳ ׳‘׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ¡','׳׳•׳’׳™׳§׳”','logic',{mode:'carnival',totalQ:5}))
+
+games.push(g('count-gluons','׳¡׳₪׳™׳¨׳× ׳’׳׳•׳׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳’׳׳•׳׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gluons',max:20,totalQ:10}))
+games.push(g('count-higgs','׳¡׳₪׳™׳¨׳× ׳”׳™׳’׳¡','׳¡׳₪׳•׳¨ ׳‘׳•׳–׳•׳ ׳™ ׳”׳™׳’׳¡ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'higgs',max:20,totalQ:10}))
+
+games.push(g('react-sexdecuple','׳×׳’׳•׳‘׳” ׳©׳©-׳¢׳©׳¨׳”','׳׳—׳¥ ׳¢׳ ׳©׳©-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'sexdecuple'}))
+games.push(g('react-staccato','׳×׳’׳•׳‘׳” ׳¡׳˜׳§׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¡׳˜׳§׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'staccato'}))
+
+// BULK ADDITION 26 ג€” Supreme Wave
+games.push(g('math-group','׳—׳‘׳•׳¨׳”','׳—׳©׳‘ ׳×׳•׳¨׳× ׳”׳—׳‘׳•׳¨׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'group',timePerQ:25,totalQ:4}))
+games.push(g('math-ring','׳—׳•׳’','׳—׳©׳‘ ׳×׳•׳¨׳× ׳”׳—׳•׳’׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ring',timePerQ:25,totalQ:4}))
+games.push(g('math-field','׳©׳“׳”','׳—׳©׳‘ ׳×׳•׳¨׳× ׳”׳©׳“׳•׳×.','נ¾','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'field',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-robotics-3','׳–׳™׳›׳¨׳•׳ ׳¨׳•׳‘׳•׳˜׳™׳§׳” 3','׳–׳›׳•׳¨ 3 ׳¨׳•׳‘׳•׳˜׳™׳.','נ₪–','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'robotics'}))
+games.push(g('mem-robotics-5','׳–׳™׳›׳¨׳•׳ ׳¨׳•׳‘׳•׳˜׳™׳§׳” 5','׳–׳›׳•׳¨ 5 ׳¨׳•׳‘׳•׳˜׳™׳.','נ₪–','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'robotics'}))
+
+games.push(g('pattern-attractor','׳“׳₪׳•׳¡ ׳׳˜׳¨׳׳§׳˜׳•׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳˜׳¨׳׳§׳˜׳•׳¨.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'attractor',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-strange','׳“׳₪׳•׳¡ ׳׳•׳–׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳¨׳§׳˜׳׳™ ׳׳•׳–׳¨.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'strange',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-epic','׳׳₪׳•׳¡','׳–׳”׳” ׳׳₪׳•׳¡ ׳‘׳©׳₪׳”.','ג”ן¸','׳©׳₪׳”','word',{mode:'epic',totalQ:8}))
+games.push(g('word-ode','׳׳•׳“׳”','׳–׳”׳” ׳׳•׳“׳” ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'ode',totalQ:8}))
+
+games.push(g('focus-phosphene','׳₪׳•׳¡׳₪׳','׳–׳”׳” ׳₪׳•׳¡׳₪׳ ׳¢׳¦׳׳™.','ג¨','׳§׳©׳‘','focusFind',{mode:'phosphene',totalQ:10}))
+games.push(g('focus-entoptic','׳׳ ׳˜׳•׳₪׳˜׳™','׳–׳”׳” ׳×׳•׳₪׳¢׳•׳× ׳׳ ׳˜׳•׳₪׳˜׳™׳•׳×.','נ‘ן¸','׳§׳©׳‘','focusFind',{mode:'entoptic',totalQ:10}))
+
+games.push(g('aim-rowing','׳—׳×׳™׳¨׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳—׳×׳™׳¨׳”.','נ£','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'rowing',targets:10,duration:30}))
+games.push(g('aim-cycling','׳׳•׳₪׳ ׳™׳™׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳•׳₪׳ ׳™׳™׳.','נ´','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'cycling',targets:10,duration:30}))
+
+games.push(g('typing-cryptography','׳”׳§׳׳“׳× ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”.','נ”','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cryptography',totalWords:5}))
+games.push(g('typing-biotechnology','׳”׳§׳׳“׳× ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”.','נ§¬','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'biotechnology',totalWords:5}))
+
+games.push(g('seq-icos-twentytwo','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 42 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:42,speed:200,mode:'icosTwentyTwo'}))
+games.push(g('seq-icos-twentythree','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 43 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:43,speed:200,mode:'icosTwentyThree'}))
+
+games.push(g('nback-trigint-2','Trigint N-Back 2','Trigint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'trigint'}))
+games.push(g('nback-trigint-3','Trigint N-Back 3','Trigint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'trigint'}))
+
+games.push(g('corsi-15x15-7','Corsi 15x15 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 15x15.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:15}))
+games.push(g('corsi-15x15-8','Corsi 15x15 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 15x15.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:15}))
+
+games.push(g('flanker-cryptography','׳₪׳׳ ׳§׳¨ ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”','׳–׳”׳” ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cryptography'}))
+games.push(g('flanker-biotechnology','׳₪׳׳ ׳§׳¨ ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§¬','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'biotechnology'}))
+
+games.push(g('taskswitch-cryptography','׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳” ׳׳• ׳¡׳˜׳’׳ ׳•׳’׳¨׳₪׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳” ׳׳¡׳˜׳’׳ ׳•׳’׳¨׳₪׳™׳”.','נ”','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cryptography'}))
+games.push(g('taskswitch-biotechnology','׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳• ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”.','נ§¬','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'biotechnology'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-cryptography','Go/No-Go ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳¦׳₪׳ ׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ”','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cryptography'}))
+games.push(g('gongo-biotechnology','Go/No-Go ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳¨׳’׳ ׳™׳–׳׳™׳ ׳׳¢׳•׳¦׳‘׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ§¬','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'biotechnology'}))
+
+games.push(g('stopsignal-cryptography','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳¦׳•׳₪׳ ׳׳¡׳•׳™׳.','נ”','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cryptography'}))
+games.push(g('stopsignal-biotechnology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳¨׳’׳ ׳™׳–׳ ׳׳¢׳•׳¦׳‘ ׳׳¡׳•׳™׳.','נ§¬','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'biotechnology'}))
+
+games.push(g('keeptrack-cryptography','׳׳¢׳§׳‘ ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳¦׳•׳₪׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cryptography'}))
+games.push(g('keeptrack-biotechnology','׳׳¢׳§׳‘ ׳‘׳™׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳׳•׳¨׳’׳ ׳™׳–׳ ׳”׳׳¢׳•׳¦׳‘ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§¬','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'biotechnology'}))
+
+games.push(g('mentrot-ambiguous-cymatics','׳¦׳™׳׳׳˜׳™׳§׳” ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳׳©׳׳™׳” ׳©׳ ׳¦׳™׳׳׳˜׳™׳§׳” ׳“׳•-׳׳©׳׳¢׳™׳×.','נµ','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousCymatics'}))
+games.push(g('mentrot-impossible-holographic','׳”׳•׳׳•׳’׳¨׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳”׳•׳׳•׳’׳¨׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','ג¨','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleHolographic'}))
+
+games.push(g('vissearch-recapitulation','׳—׳™׳₪׳•׳© ׳¨׳§׳₪׳™׳˜׳•׳׳¦׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳§׳₪׳™׳˜׳•׳׳¦׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'recapitulation'}))
+games.push(g('vissearch-coda','׳—׳™׳₪׳•׳© ׳§׳•׳“׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳•׳“׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'coda'}))
+
+games.push(g('compare-marcato','׳”׳©׳•׳•׳׳× ׳׳¨׳§׳˜׳•','׳”׳©׳•׳•׳” ׳׳¨׳§׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'marcato',totalQ:10}))
+games.push(g('compare-tenuto','׳”׳©׳•׳•׳׳× ׳˜׳ ׳•׳˜׳•','׳”׳©׳•׳•׳” ׳˜׳ ׳•׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'tenuto',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-casino','׳§׳–׳™׳ ׳•','׳׳¨׳’׳ ׳§׳–׳™׳ ׳• ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'casino',totalQ:5}))
+games.push(g('logic-bowling','׳‘׳׳•׳׳™׳ ׳’','׳׳¨׳’׳ ׳‘׳׳•׳׳™׳ ׳’ ׳׳₪׳™ ׳›׳׳׳™׳.','נ³','׳׳•׳’׳™׳§׳”','logic',{mode:'bowling',totalQ:5}))
+
+games.push(g('count-wimps','׳¡׳₪׳™׳¨׳× WIMPs','׳¡׳₪׳•׳¨ ׳—׳׳§׳™׳§׳™ WIMP ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'wimps',max:20,totalQ:10}))
+games.push(g('count-axions','׳¡׳₪׳™׳¨׳× ׳׳§׳¡׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳§׳¡׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'axions',max:20,totalQ:10}))
+
+games.push(g('react-septendecuple','׳×׳’׳•׳‘׳” ׳©׳‘׳¢-׳¢׳©׳¨׳”','׳׳—׳¥ ׳¢׳ ׳©׳‘׳¢-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'septendecuple'}))
+games.push(g('react-legato','׳×׳’׳•׳‘׳” ׳׳’׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳’׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'legato'}))
+
+// BULK ADDITION 27 ג€” Ultimate Wave
+games.push(g('math-vector','׳•׳§׳˜׳•׳¨','׳—׳©׳‘ ׳—׳™׳©׳•׳‘׳™׳ ׳•׳§׳˜׳•׳¨׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'vector',timePerQ:25,totalQ:4}))
+games.push(g('math-matrix','׳׳˜׳¨׳™׳¦׳”','׳—׳©׳‘ ׳—׳™׳©׳•׳‘׳™ ׳׳˜׳¨׳™׳¦׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'matrix',timePerQ:25,totalQ:4}))
+games.push(g('math-tensor','׳˜׳ ׳–׳•׳¨','׳—׳©׳‘ ׳—׳™׳©׳•׳‘׳™ ׳˜׳ ׳–׳•׳¨׳™׳.','נ§','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'tensor',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-cryptography-3','׳–׳™׳›׳¨׳•׳ ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳” 3','׳–׳›׳•׳¨ 3 ׳¦׳₪׳ ׳™׳.','נ”','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'cryptography'}))
+games.push(g('mem-cryptography-5','׳–׳™׳›׳¨׳•׳ ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳” 5','׳–׳›׳•׳¨ 5 ׳¦׳₪׳ ׳™׳.','נ”','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'cryptography'}))
+
+games.push(g('pattern-limit','׳“׳₪׳•׳¡ ׳’׳‘׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳‘׳•׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'limit',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-derivative','׳“׳₪׳•׳¡ ׳ ׳’׳–׳¨׳×','׳”׳©׳׳ ׳¨׳¦׳£ ׳ ׳’׳–׳¨׳×.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'derivative',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-drama','׳“׳¨׳׳”','׳–׳”׳” ׳“׳¨׳׳” ׳‘׳©׳₪׳”.','נ­','׳©׳₪׳”','word',{mode:'drama',totalQ:8}))
+games.push(g('word-comedy','׳§׳•׳׳“׳™׳”','׳–׳”׳” ׳§׳•׳׳“׳™׳” ׳‘׳©׳₪׳”.','נ˜‚','׳©׳₪׳”','word',{mode:'comedy',totalQ:8}))
+
+games.push(g('focus-ghost-image','׳׳©׳׳™׳× ׳¨׳•׳—','׳–׳”׳” ׳׳©׳׳™׳× ׳¨׳•׳—.','נ‘»','׳§׳©׳‘','focusFind',{mode:'ghostImage',totalQ:10}))
+games.push(g('focus-double-image','׳׳©׳׳™׳” ׳›׳₪׳•׳׳”','׳–׳”׳” ׳׳©׳׳™׳” ׳›׳₪׳•׳׳”.','נ‘¥','׳§׳©׳‘','focusFind',{mode:'doubleImage',totalQ:10}))
+
+games.push(g('aim-sailing','׳©׳™׳™׳˜','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳©׳™׳™׳˜.','ג›µ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'sailing',targets:10,duration:30}))
+games.push(g('aim-skateboarding','׳¡׳§׳™׳™׳˜׳‘׳•׳¨׳“','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳§׳™׳™׳˜׳‘׳•׳¨׳“.','נ›¹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'skateboarding',targets:10,duration:30}))
+
+games.push(g('typing-nanotechnology','׳”׳§׳׳“׳× ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”.','נ”¬','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'nanotechnology',totalWords:5}))
+games.push(g('typing-quantum','׳”׳§׳׳“׳× ׳§׳•׳•׳ ׳˜׳•׳','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳§׳•׳•׳ ׳˜׳•׳.','ג›ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'quantum',totalWords:5}))
+
+games.push(g('seq-icos-twentyfour','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 44 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:44,speed:200,mode:'icosTwentyFour'}))
+games.push(g('seq-icos-twentyfive','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 45 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:45,speed:200,mode:'icosTwentyFive'}))
+
+games.push(g('nback-quadragint-2','Quadragint N-Back 2','Quadragint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'quadragint'}))
+games.push(g('nback-quadragint-3','Quadragint N-Back 3','Quadragint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'quadragint'}))
+
+games.push(g('corsi-16x16-5','Corsi 16x16 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 16x16.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:16}))
+games.push(g('corsi-16x16-6','Corsi 16x16 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 16x16.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:16}))
+
+games.push(g('flanker-nanotechnology','׳₪׳׳ ׳§׳¨ ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳–׳”׳” ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”¬','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'nanotechnology'}))
+games.push(g('flanker-quantum','׳₪׳׳ ׳§׳¨ ׳§׳•׳•׳ ׳˜׳•׳','׳–׳”׳” ׳§׳•׳•׳ ׳˜׳•׳ ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג›ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'quantum'}))
+
+games.push(g('taskswitch-quantum','׳§׳•׳•׳ ׳˜׳•׳ ׳׳• ׳׳›׳ ׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳§׳•׳•׳ ׳˜׳•׳ ׳׳׳›׳ ׳™׳§׳”.','ג›ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'quantum'}))
+games.push(g('taskswitch-nanotechnology','׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳• ׳¨׳•׳‘׳•׳˜׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳׳¨׳•׳‘׳•׳˜׳™׳§׳”.','נ”¬','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'nanotechnology'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-nanotechnology','Go/No-Go ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳—׳•׳׳¨׳™׳ ׳‘׳§׳ ׳” ׳׳™׳“׳” ׳ ׳ ׳• ׳׳¡׳•׳™׳׳™׳.','נ”¬','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'nanotechnology'}))
+games.push(g('gongo-quantum','Go/No-Go ׳§׳•׳•׳ ׳˜׳•׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳¦׳‘׳™׳ ׳§׳•׳•׳ ׳˜׳™׳™׳ ׳׳¡׳•׳™׳׳™׳.','ג›ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'quantum'}))
+
+games.push(g('stopsignal-nanotechnology','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳—׳•׳׳¨ ׳‘׳§׳ ׳” ׳׳™׳“׳” ׳ ׳ ׳• ׳׳¡׳•׳™׳.','נ”¬','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'nanotechnology'}))
+games.push(g('stopsignal-quantum','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳§׳•׳•׳ ׳˜׳•׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳¦׳‘ ׳§׳•׳•׳ ׳˜׳™ ׳׳¡׳•׳™׳.','ג›ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'quantum'}))
+
+games.push(g('keeptrack-nanotechnology','׳׳¢׳§׳‘ ׳ ׳ ׳•׳˜׳›׳ ׳•׳׳•׳’׳™׳”','׳–׳›׳¨ ׳׳× ׳”׳—׳•׳׳¨ ׳‘׳§׳ ׳” ׳׳™׳“׳” ׳ ׳ ׳• ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”¬','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'nanotechnology'}))
+games.push(g('keeptrack-quantum','׳׳¢׳§׳‘ ׳§׳•׳•׳ ׳˜׳•׳','׳–׳›׳¨ ׳׳× ׳”׳׳¦׳‘ ׳”׳§׳•׳•׳ ׳˜׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג›ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'quantum'}))
+
+games.push(g('mentrot-ambiguous-spin','׳¡׳₪׳™׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳©׳׳™׳” ׳©׳ ׳¡׳₪׳™׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousSpin'}))
+games.push(g('mentrot-impossible-tachyon','׳˜׳׳›׳™׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳˜׳׳›׳™׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','ג¡','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleTachyon'}))
+
+games.push(g('vissearch-development','׳—׳™׳₪׳•׳© ׳₪׳™׳×׳•׳—','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳™׳×׳•׳— ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'development'}))
+games.push(g('vissearch-recitative','׳—׳™׳₪׳•׳© ׳¨׳¦׳™׳˜׳˜׳™׳‘','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳¦׳™׳˜׳˜׳™׳‘ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'recitative'}))
+
+games.push(g('compare-pedal','׳”׳©׳•׳•׳׳× ׳₪׳“׳','׳”׳©׳•׳•׳” ׳₪׳“׳ ׳׳•׳–׳™׳§׳׳™.','נ¹','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'pedal',totalQ:10}))
+games.push(g('compare-mute','׳”׳©׳•׳•׳׳× ׳¡׳•׳¨׳“׳™׳ ׳•','׳”׳©׳•׳•׳” ׳¡׳•׳¨׳“׳™׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'mute',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-gallery','׳’׳׳¨׳™׳”','׳׳¨׳’׳ ׳’׳׳¨׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ–¼ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'gallery',totalQ:5}))
+games.push(g('logic-festival','׳₪׳¡׳˜׳™׳‘׳','׳׳¨׳’׳ ׳₪׳¡׳˜׳™׳‘׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ‰','׳׳•׳’׳™׳§׳”','logic',{mode:'festival',totalQ:5}))
+
+games.push(g('count-monopoles','׳¡׳₪׳™׳¨׳× ׳׳•׳ ׳•׳₪׳•׳׳™׳','׳¡׳₪׳•׳¨ ׳׳•׳ ׳•׳₪׳•׳׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'monopoles',max:20,totalQ:10}))
+games.push(g('count-strings','׳¡׳₪׳™׳¨׳× ׳׳™׳×׳¨׳™׳','׳¡׳₪׳•׳¨ ׳׳™׳×׳¨׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ§µ','׳§׳©׳‘','counting',{mode:'strings',max:20,totalQ:10}))
+
+games.push(g('react-octodecuple','׳×׳’׳•׳‘׳” ׳©׳׳•׳ ׳”-׳¢׳©׳¨׳”','׳׳—׳¥ ׳¢׳ ׳©׳׳•׳ ׳”-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'octodecuple'}))
+games.push(g('react-trill','׳×׳’׳•׳‘׳” ׳˜׳¨׳™׳','׳׳—׳¥ ׳›׳׳©׳¨ ׳˜׳¨׳™׳ ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'trill'}))
+
+// BULK ADDITION 28 ג€” Epic Wave
+games.push(g('math-calculus','׳—׳©׳‘׳•׳ ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™','׳—׳©׳‘ ׳ ׳’׳–׳¨׳•׳× ׳•׳׳™׳ ׳˜׳’׳¨׳׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'calculus',timePerQ:25,totalQ:4}))
+games.push(g('math-differential','׳׳©׳•׳•׳׳•׳× ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳•׳×','׳—׳©׳‘ ׳׳©׳•׳•׳׳•׳× ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'differential',timePerQ:25,totalQ:4}))
+games.push(g('math-integral','׳׳™׳ ׳˜׳’׳¨׳׳™׳','׳—׳©׳‘ ׳׳™׳ ׳˜׳’׳¨׳׳™׳ ׳׳•׳¨׳›׳‘׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'integral',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-quantum-3','׳–׳™׳›׳¨׳•׳ ׳§׳•׳•׳ ׳˜׳•׳ 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™׳ ׳§׳•׳•׳ ׳˜׳™׳™׳.','ג›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'quantum'}))
+games.push(g('mem-quantum-5','׳–׳™׳›׳¨׳•׳ ׳§׳•׳•׳ ׳˜׳•׳ 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™׳ ׳§׳•׳•׳ ׳˜׳™׳™׳.','ג›ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'quantum'}))
+
+games.push(g('pattern-integral','׳“׳₪׳•׳¡ ׳׳™׳ ׳˜׳’׳¨׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳™׳ ׳˜׳’׳¨׳׳™.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'integral',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-series','׳“׳₪׳•׳¡ ׳˜׳•׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳˜׳•׳¨ ׳׳™׳ ׳¡׳•׳₪׳™.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'series',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-tragedy','׳˜׳¨׳’׳“׳™׳”','׳–׳”׳” ׳˜׳¨׳’׳“׳™׳” ׳‘׳©׳₪׳”.','נ˜¢','׳©׳₪׳”','word',{mode:'tragedy',totalQ:8}))
+games.push(g('word-satire','׳¡׳׳˜׳™׳¨׳”','׳–׳”׳” ׳¡׳׳˜׳™׳¨׳” ׳‘׳©׳₪׳”.','נ¯','׳©׳₪׳”','word',{mode:'satire',totalQ:8}))
+
+games.push(g('focus-mirage','׳׳™׳¨׳׳–','׳–׳”׳” ׳׳™׳¨׳׳– ׳׳•׳₪׳˜׳™.','נµ','׳§׳©׳‘','focusFind',{mode:'mirage',totalQ:10}))
+games.push(g('focus-aurora','׳–׳•׳”׳¨ ׳¦׳₪׳•׳ ׳™','׳–׳”׳” ׳–׳•׳”׳¨ ׳¦׳₪׳•׳ ׳™.','ג¨','׳§׳©׳‘','focusFind',{mode:'aurora',totalQ:10}))
+
+games.push(g('aim-skiing','׳¡׳§׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳§׳™.','ג›·ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'skiing',targets:10,duration:30}))
+games.push(g('aim-snowboarding','׳¡׳ ׳•׳‘׳•׳¨׳“','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳ ׳•׳‘׳•׳¨׳“.','נ‚','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'snowboarding',targets:10,duration:30}))
+
+games.push(g('typing-cybersecurity','׳”׳§׳׳“׳× ׳¡׳™׳™׳‘׳¨','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳‘׳˜׳—׳× ׳¡׳™׳™׳‘׳¨.','נ”’','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cybersecurity',totalWords:5}))
+games.push(g('typing-ai','׳”׳§׳׳“׳× AI','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳‘׳™׳ ׳” ׳׳׳׳›׳•׳×׳™׳×.','נ₪–','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ai',totalWords:5}))
+
+games.push(g('seq-icos-twentysix','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 46 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:46,speed:200,mode:'icosTwentySix'}))
+games.push(g('seq-icos-twentyseven','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 47 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:47,speed:200,mode:'icosTwentySeven'}))
+
+games.push(g('nback-quinquagint-2','Quinquagint N-Back 2','Quinquagint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'quinquagint'}))
+games.push(g('nback-quinquagint-3','Quinquagint N-Back 3','Quinquagint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'quinquagint'}))
+
+games.push(g('corsi-16x16-7','Corsi 16x16 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 16x16.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:16}))
+games.push(g('corsi-16x16-8','Corsi 16x16 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 16x16.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:16}))
+
+games.push(g('flanker-cybersecurity','׳₪׳׳ ׳§׳¨ ׳¡׳™׳™׳‘׳¨','׳–׳”׳” ׳¡׳™׳™׳‘׳¨ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”’','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cybersecurity'}))
+games.push(g('flanker-ai','׳₪׳׳ ׳§׳¨ AI','׳–׳”׳” AI ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ₪–','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ai'}))
+
+games.push(g('taskswitch-ai','AI ׳׳• ML','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ AI ׳-ML.','נ₪–','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ai'}))
+games.push(g('taskswitch-cybersecurity','׳¡׳™׳™׳‘׳¨ ׳׳• ׳¨׳©׳×׳•׳×','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¡׳™׳™׳‘׳¨ ׳׳¨׳©׳×׳•׳×.','נ”’','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cybersecurity'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-ai','Go/No-Go AI','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳׳’׳•׳¨׳™׳×׳׳™ AI ׳׳¡׳•׳™׳׳™׳.','נ₪–','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ai'}))
+games.push(g('gongo-cybersecurity','Go/No-Go ׳¡׳™׳™׳‘׳¨','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳™׳•׳׳™ ׳¡׳™׳™׳‘׳¨ ׳׳¡׳•׳™׳׳™׳.','נ”’','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cybersecurity'}))
+
+games.push(g('stopsignal-ai','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ AI','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳׳’׳•׳¨׳™׳×׳ AI ׳׳¡׳•׳™׳.','נ₪–','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ai'}))
+games.push(g('stopsignal-cybersecurity','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¡׳™׳™׳‘׳¨','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳™׳•׳ ׳¡׳™׳™׳‘׳¨ ׳׳¡׳•׳™׳.','נ”’','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cybersecurity'}))
+
+games.push(g('keeptrack-ai','׳׳¢׳§׳‘ AI','׳–׳›׳¨ ׳׳× ׳”׳׳׳’׳•׳¨׳™׳×׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ₪–','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ai'}))
+games.push(g('keeptrack-cybersecurity','׳׳¢׳§׳‘ ׳¡׳™׳™׳‘׳¨','׳–׳›׳¨ ׳׳× ׳”׳׳™׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”’','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cybersecurity'}))
+
+games.push(g('mentrot-ambiguous-superposition','׳¡׳•׳₪׳¨׳₪׳•׳–׳™׳¦׳™׳” ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳¡׳•׳₪׳¨׳₪׳•׳–׳™׳¦׳™׳” ׳“׳•-׳׳©׳׳¢׳™׳×.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousSuperposition'}))
+games.push(g('mentrot-impossible-entanglement','׳©׳–׳™׳¨׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳©׳–׳™׳¨׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ”—','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleEntanglement'}))
+
+games.push(g('vissearch-scherzo','׳—׳™׳₪׳•׳© ׳¡׳§׳¨׳¦׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳§׳¨׳¦׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'scherzo'}))
+games.push(g('vissearch-nocturne','׳—׳™׳₪׳•׳© ׳ ׳•׳§׳˜׳•׳¨׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳ ׳•׳§׳˜׳•׳¨׳ ׳׳•׳–׳™׳§׳׳™.','נ™','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'nocturne'}))
+
+games.push(g('compare-staccato','׳”׳©׳•׳•׳׳× ׳¡׳˜׳§׳˜׳•','׳”׳©׳•׳•׳” ׳¡׳˜׳§׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'staccato',totalQ:10}))
+games.push(g('compare-legato','׳”׳©׳•׳•׳׳× ׳׳’׳˜׳•','׳”׳©׳•׳•׳” ׳׳’׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'legato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-race','׳׳¨׳•׳¥','׳׳¨׳’׳ ׳׳¨׳•׳¥ ׳׳₪׳™ ׳›׳׳׳™׳.','נן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'race',totalQ:5}))
+games.push(g('logic-olympics','׳׳•׳׳™׳׳₪׳™׳׳“׳”','׳׳¨׳’׳ ׳׳•׳׳™׳׳₪׳™׳׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ…','׳׳•׳’׳™׳§׳”','logic',{mode:'olympics',totalQ:5}))
+
+games.push(g('count-dark-matter','׳¡׳₪׳™׳¨׳× ׳—׳•׳׳¨ ׳׳₪׳','׳¡׳₪׳•׳¨ ׳—׳•׳׳¨ ׳׳₪׳ ׳‘׳×׳׳•׳ ׳”.','נ‘','׳§׳©׳‘','counting',{mode:'darkMatter',max:20,totalQ:10}))
+games.push(g('count-dark-energy','׳¡׳₪׳™׳¨׳× ׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳”','׳¡׳₪׳•׳¨ ׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳” ׳‘׳×׳׳•׳ ׳”.','ג«','׳§׳©׳‘','counting',{mode:'darkEnergy',max:20,totalQ:10}))
+
+games.push(g('react-novemdecuple','׳×׳’׳•׳‘׳” ׳×׳©׳¢-׳¢׳©׳¨׳”','׳׳—׳¥ ׳¢׳ ׳×׳©׳¢-׳¢׳©׳¨׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'novemdecuple'}))
+games.push(g('react-portamento','׳×׳’׳•׳‘׳” ׳₪׳•׳¨׳˜׳׳ ׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳•׳¨׳˜׳׳ ׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'portamento'}))
+
+// BULK ADDITION 29 ג€” Legendary Wave
+games.push(g('math-complex','׳׳¡׳₪׳¨׳™׳ ׳׳¨׳•׳›׳‘׳™׳','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™׳ ׳׳¨׳•׳›׳‘׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'complex',timePerQ:25,totalQ:4}))
+games.push(g('math-quaternion','׳§׳•׳•׳˜׳¨׳ ׳™׳•׳','׳—׳©׳‘ ׳§׳•׳•׳˜׳¨׳ ׳™׳•׳ ׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'quaternion',timePerQ:25,totalQ:4}))
+games.push(g('math-octonion','׳׳•׳§׳˜׳•׳ ׳™׳•׳','׳—׳©׳‘ ׳׳•׳§׳˜׳•׳ ׳™׳•׳ ׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'octonion',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-ai-3','׳–׳™׳›׳¨׳•׳ AI 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ AI.','נ₪–','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'ai'}))
+games.push(g('mem-ai-5','׳–׳™׳›׳¨׳•׳ AI 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ AI.','נ₪–','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'ai'}))
+
+games.push(g('pattern-fibonacci','׳“׳₪׳•׳¡ ׳₪׳™׳‘׳•׳ ׳׳¦׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳™׳‘׳•׳ ׳׳¦׳™.','נ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'fibonacci',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-lucas','׳“׳₪׳•׳¡ ׳׳•׳§׳׳¡','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳§׳׳¡.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'lucas',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-lyric','׳׳™׳¨׳™׳§׳”','׳–׳”׳” ׳׳™׳¨׳™׳§׳” ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'lyric',totalQ:8}))
+games.push(g('word-prose','׳₪׳¨׳•׳–׳”','׳–׳”׳” ׳₪׳¨׳•׳–׳” ׳‘׳©׳₪׳”.','נ“–','׳©׳₪׳”','word',{mode:'prose',totalQ:8}))
+
+games.push(g('focus-rainbow','׳§׳©׳×','׳–׳”׳” ׳§׳©׳× ׳‘׳¢׳ ׳.','נˆ','׳§׳©׳‘','focusFind',{mode:'rainbow',totalQ:10}))
+games.push(g('focus-lightning','׳‘׳¨׳§','׳–׳”׳” ׳‘׳¨׳§ ׳׳×׳•׳ ׳׳©׳׳™׳”.','ג¡','׳§׳©׳‘','focusFind',{mode:'lightning',totalQ:10}))
+
+games.push(g('aim-golf','׳’׳•׳׳£','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳’׳•׳׳£.','נן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'golf',targets:10,duration:30}))
+games.push(g('aim-billiards','׳‘׳™׳׳™׳׳¨׳“','׳”׳§׳© ׳¢׳ ׳›׳“׳•׳¨ ׳‘׳‘׳™׳׳™׳׳¨׳“.','נ±','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'billiards',targets:10,duration:30}))
+
+games.push(g('typing-datascience','׳”׳§׳׳“׳× ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'datascience',totalWords:5}))
+games.push(g('typing-blockchain','׳”׳§׳׳“׳× ׳‘׳׳•׳§׳¦\'׳™׳™׳','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳‘׳׳•׳§׳¦\'׳™׳™׳.','נ”—','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'blockchain',totalWords:5}))
+
+games.push(g('seq-icos-twentyeight','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 48 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:48,speed:200,mode:'icosTwentyEight'}))
+games.push(g('seq-icos-twentynine','׳¨׳¦׳£ ׳׳¨׳‘׳¢׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 49 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:49,speed:200,mode:'icosTwentyNine'}))
+
+games.push(g('nback-sexagint-2','Sexagint N-Back 2','Sexagint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'sexagint'}))
+games.push(g('nback-sexagint-3','Sexagint N-Back 3','Sexagint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'sexagint'}))
+
+games.push(g('corsi-17x17-5','Corsi 17x17 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 17x17.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:17}))
+games.push(g('corsi-17x17-6','Corsi 17x17 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 17x17.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:17}))
+
+games.push(g('flanker-datascience','׳₪׳׳ ׳§׳¨ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳','׳–׳”׳” ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'datascience'}))
+games.push(g('flanker-blockchain','׳₪׳׳ ׳§׳¨ ׳‘׳׳•׳§׳¦\'׳™׳™׳','׳–׳”׳” ׳‘׳׳•׳§׳¦\'׳™׳™׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”—','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'blockchain'}))
+
+games.push(g('taskswitch-datascience','׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳ ׳׳• ׳¡׳˜׳˜׳™׳¡׳˜׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳ ׳׳¡׳˜׳˜׳™׳¡׳˜׳™׳§׳”.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'datascience'}))
+games.push(g('taskswitch-blockchain','׳‘׳׳•׳§׳¦\'׳™׳™׳ ׳׳• ׳׳˜׳‘׳¢׳•׳×','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳‘׳׳•׳§׳¦\'׳™׳™׳ ׳׳׳˜׳‘׳¢׳•׳×.','נ”—','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'blockchain'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-datascience','Go/No-Go ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳׳™ ׳ ׳×׳•׳ ׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ“','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'datascience'}))
+games.push(g('gongo-blockchain','Go/No-Go ׳‘׳׳•׳§׳¦\'׳™׳™׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳—׳•׳–׳™׳ ׳—׳›׳׳™׳ ׳׳¡׳•׳™׳׳™׳.','נ”—','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'blockchain'}))
+
+games.push(g('stopsignal-datascience','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳ ׳ ׳×׳•׳ ׳™׳ ׳׳¡׳•׳™׳.','נ“','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'datascience'}))
+games.push(g('stopsignal-blockchain','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳‘׳׳•׳§׳¦\'׳™׳™׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳—׳•׳–׳” ׳—׳›׳ ׳׳¡׳•׳™׳.','נ”—','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'blockchain'}))
+
+games.push(g('keeptrack-datascience','׳׳¢׳§׳‘ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'datascience'}))
+games.push(g('keeptrack-blockchain','׳׳¢׳§׳‘ ׳‘׳׳•׳§׳¦\'׳™׳™׳','׳–׳›׳¨ ׳׳× ׳”׳—׳•׳–׳” ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”—','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'blockchain'}))
+
+games.push(g('mentrot-ambiguous-decoherence','׳“׳§׳•׳”׳¨׳ ׳¡ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳“׳§׳•׳”׳¨׳ ׳¡ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousDecoherence'}))
+games.push(g('mentrot-impossible-teleportation','׳”׳©׳×׳§׳₪׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳”׳©׳×׳§׳₪׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','ג¨','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleTeleportation'}))
+
+games.push(g('vissearch-etude','׳—׳™׳₪׳•׳© ׳׳×׳™׳•׳“','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳×׳™׳•׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'etude'}))
+games.push(g('vissearch-prelude','׳—׳™׳₪׳•׳© ׳₪׳¨׳׳•׳“','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳¨׳׳•׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'prelude'}))
+
+games.push(g('compare-ornament','׳”׳©׳•׳•׳׳× ׳¢׳™׳˜׳•׳¨','׳”׳©׳•׳•׳” ׳¢׳™׳˜׳•׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'ornament',totalQ:10}))
+games.push(g('compare-turn','׳”׳©׳•׳•׳׳× ׳˜׳•׳¨׳ ׳”','׳”׳©׳•׳•׳” ׳˜׳•׳¨׳ ׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'turn',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-escape','׳—׳“׳¨ ׳‘׳¨׳™׳—׳”','׳׳¨׳’׳ ׳—׳“׳¨ ׳‘׳¨׳™׳—׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ”','׳׳•׳’׳™׳§׳”','logic',{mode:'escape',totalQ:5}))
+games.push(g('logic-mystery','׳×׳¢׳׳•׳׳”','׳₪׳×׳•׳¨ ׳×׳¢׳׳•׳׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ”','׳׳•׳’׳™׳§׳”','logic',{mode:'mystery',totalQ:5}))
+
+games.push(g('count-muons','׳¡׳₪׳™׳¨׳× ׳׳™׳•׳׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳™׳•׳׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'muons',max:20,totalQ:10}))
+games.push(g('count-taus','׳¡׳₪׳™׳¨׳× ׳˜׳׳•׳׳ ׳™׳','׳¡׳₪׳•׳¨ ׳˜׳׳•׳׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'taus',max:20,totalQ:10}))
+
+games.push(g('react-vigint','׳×׳’׳•׳‘׳” ׳¢׳©׳¨׳™׳','׳׳—׳¥ ׳¢׳ ׳¢׳©׳¨׳™׳ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'vigint'}))
+games.push(g('react-ornament','׳×׳’׳•׳‘׳” ׳¢׳™׳˜׳•׳¨','׳׳—׳¥ ׳›׳׳©׳¨ ׳¢׳™׳˜׳•׳¨ ׳׳•׳–׳™׳§׳׳™ ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'ornament'}))
+
+// BULK ADDITION 30 ג€” Mythic Wave
+games.push(g('math-sedenion','׳¡׳“׳ ׳™׳•׳','׳—׳©׳‘ ׳¡׳“׳ ׳™׳•׳ ׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sedenion',timePerQ:25,totalQ:4}))
+games.push(g('math-cayley','׳§׳™׳™׳׳™','׳—׳©׳‘ ׳׳׳’׳‘׳¨׳× ׳§׳™׳™׳׳™.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cayley',timePerQ:25,totalQ:4}))
+games.push(g('math-hopf','׳”׳•׳₪׳£','׳—׳©׳‘ ׳׳₪׳×׳—׳•׳× ׳”׳•׳₪׳£.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'hopf',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-datascience-3','׳–׳™׳›׳¨׳•׳ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳ 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳.','נ“','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'datascience'}))
+games.push(g('mem-datascience-5','׳–׳™׳›׳¨׳•׳ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳ 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ ׳׳“׳¢ ׳ ׳×׳•׳ ׳™׳.','נ“','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'datascience'}))
+
+games.push(g('pattern-pascal','׳“׳₪׳•׳¡ ׳₪׳¡׳§׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳¡׳§׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'pascal',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-catalan','׳“׳₪׳•׳¡ ׳§׳˜׳׳׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳§׳˜׳׳׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'catalan',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-rhetoric','׳¨׳˜׳•׳¨׳™׳§׳”','׳–׳”׳” ׳¨׳˜׳•׳¨׳™׳§׳” ׳‘׳©׳₪׳”.','נ₪','׳©׳₪׳”','word',{mode:'rhetoric',totalQ:8}))
+games.push(g('word-poetry','׳©׳™׳¨׳”','׳–׳”׳” ׳©׳™׳¨׳” ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'poetry',totalQ:8}))
+
+games.push(g('focus-eclipse','׳׳™׳§׳•׳™','׳–׳”׳” ׳׳™׳§׳•׳™ ׳—׳׳”.','נ‘','׳§׳©׳‘','focusFind',{mode:'eclipse',totalQ:10}))
+games.push(g('focus-parhelion','׳”׳™׳׳”','׳–׳”׳” ׳”׳™׳׳” ׳©׳׳©׳™׳×.','ג¨','׳§׳©׳‘','focusFind',{mode:'parhelion',totalQ:10}))
+
+games.push(g('aim-boxing','׳׳’׳¨׳•׳£','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳’׳¨׳•׳£.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'boxing',targets:10,duration:30}))
+games.push(g('aim-karate','׳§׳¨׳׳˜׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳׳˜׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'karate',targets:10,duration:30}))
+
+games.push(g('typing-devops','׳”׳§׳׳“׳× DevOps','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ DevOps.','ג™ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'devops',totalWords:5}))
+games.push(g('typing-cloud','׳”׳§׳׳“׳× ׳¢׳ ׳','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳—׳©׳•׳‘ ׳¢׳ ׳.','ג˜ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cloud',totalWords:5}))
+
+games.push(g('seq-icos-thirty','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 50 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:50,speed:200,mode:'icosThirty'}))
+games.push(g('seq-icos-thirtyone','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 51 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:51,speed:200,mode:'icosThirtyOne'}))
+
+games.push(g('nback-septuagint-2','Septuagint N-Back 2','Septuagint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'septuagint'}))
+games.push(g('nback-septuagint-3','Septuagint N-Back 3','Septuagint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'septuagint'}))
+
+games.push(g('corsi-18x18-5','Corsi 18x18 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 18x18.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:18}))
+games.push(g('corsi-18x18-6','Corsi 18x18 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 18x18.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:18}))
+
+games.push(g('flanker-devops','׳₪׳׳ ׳§׳¨ DevOps','׳–׳”׳” DevOps ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג™ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'devops'}))
+games.push(g('flanker-cloud','׳₪׳׳ ׳§׳¨ ׳¢׳ ׳','׳–׳”׳” ׳¢׳ ׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג˜ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cloud'}))
+
+games.push(g('taskswitch-devops','DevOps ׳׳• CI/CD','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ DevOps ׳-CI/CD.','ג™ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'devops'}))
+games.push(g('taskswitch-cloud','׳¢׳ ׳ ׳׳• ׳׳—׳¡׳•׳','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¢׳ ׳ ׳׳׳—׳¡׳•׳.','ג˜ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cloud'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-devops','Go/No-Go DevOps','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳›׳׳™׳ DevOps ׳׳¡׳•׳™׳׳™׳.','ג™ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'devops'}))
+games.push(g('gongo-cloud','Go/No-Go ׳¢׳ ׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳©׳™׳¨׳•׳×׳™ ׳¢׳ ׳ ׳׳¡׳•׳™׳׳™׳.','ג˜ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cloud'}))
+
+games.push(g('stopsignal-devops','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ DevOps','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳›׳׳™ DevOps ׳׳¡׳•׳™׳.','ג™ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'devops'}))
+games.push(g('stopsignal-cloud','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¢׳ ׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳©׳™׳¨׳•׳× ׳¢׳ ׳ ׳׳¡׳•׳™׳.','ג˜ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cloud'}))
+
+games.push(g('keeptrack-devops','׳׳¢׳§׳‘ DevOps','׳–׳›׳¨ ׳׳× ׳”׳›׳׳™ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'devops'}))
+games.push(g('keeptrack-cloud','׳׳¢׳§׳‘ ׳¢׳ ׳','׳–׳›׳¨ ׳׳× ׳”׳©׳™׳¨׳•׳× ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג˜ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cloud'}))
+
+games.push(g('mentrot-ambiguous-tunneling','׳׳¢׳‘׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳¢׳‘׳¨ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousTunneling'}))
+games.push(g('mentrot-impossible-wormhole','׳—׳•׳¨ ׳×׳•׳׳¢׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳—׳•׳¨ ׳×׳•׳׳¢׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ•³ן¸','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleWormhole'}))
+
+games.push(g('vissearch-bagatelle','׳—׳™׳₪׳•׳© ׳‘׳’׳˜׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳‘׳’׳˜׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'bagatelle'}))
+games.push(g('vissearch-intermezzo','׳—׳™׳₪׳•׳© ׳׳™׳ ׳˜׳¨׳׳¦׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳ ׳˜׳¨׳׳¦׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'intermezzo'}))
+
+games.push(g('compare-agitato','׳”׳©׳•׳•׳׳× ׳׳’׳™׳˜׳˜׳•','׳”׳©׳•׳•׳” ׳׳’׳™׳˜׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'agitato',totalQ:10}))
+games.push(g('compare-appassionato','׳”׳©׳•׳•׳׳× ׳׳₪׳¡׳™׳•׳ ׳˜׳•','׳”׳©׳•׳•׳” ׳׳₪׳¡׳™׳•׳ ׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'appassionato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-spy','׳׳¨׳’׳','׳׳¨׳’׳ ׳׳‘׳¦׳¢ ׳׳¨׳’׳׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ•µן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'spy',totalQ:5}))
+games.push(g('logic-heist','׳©׳•׳“','׳×׳›׳ ׳ ׳©׳•׳“ ׳׳₪׳™ ׳›׳׳׳™׳.','נ’','׳׳•׳’׳™׳§׳”','logic',{mode:'heist',totalQ:5}))
+
+games.push(g('count-neutrons','׳¡׳₪׳™׳¨׳× ׳ ׳™׳™׳˜׳¨׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳ ׳™׳™׳˜׳¨׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'neutrons',max:20,totalQ:10}))
+games.push(g('count-pions','׳¡׳₪׳™׳¨׳× ׳₪׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'pions',max:20,totalQ:10}))
+
+games.push(g('react-sexagint','׳×׳’׳•׳‘׳” ׳©׳™׳©׳™׳','׳׳—׳¥ ׳¢׳ ׳©׳™׳©׳™׳ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'sexagint'}))
+games.push(g('react-agitato','׳×׳’׳•׳‘׳” ׳׳’׳™׳˜׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳’׳™׳˜׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'agitato'}))
+
+// BULK ADDITION 31 ג€” Titan Wave
+games.push(g('math-boolean','׳‘׳•׳׳™׳׳ ׳™','׳—׳©׳‘ ׳׳•׳’׳™׳§׳” ׳‘׳•׳׳™׳׳ ׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'boolean',timePerQ:25,totalQ:4}))
+games.push(g('math-fuzzy','׳¢׳׳•׳','׳—׳©׳‘ ׳׳•׳’׳™׳§׳” ׳¢׳׳•׳׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'fuzzy',timePerQ:25,totalQ:4}))
+games.push(g('math-modal','׳׳•׳“׳׳׳™','׳—׳©׳‘ ׳׳•׳’׳™׳§׳” ׳׳•׳“׳׳׳™׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'modal',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-devops-3','׳–׳™׳›׳¨׳•׳ DevOps 3','׳–׳›׳•׳¨ 3 ׳›׳׳™ DevOps.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'devops'}))
+games.push(g('mem-devops-5','׳–׳™׳›׳¨׳•׳ DevOps 5','׳–׳›׳•׳¨ 5 ׳›׳׳™ DevOps.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'devops'}))
+
+games.push(g('pattern-euler','׳“׳₪׳•׳¡ ׳׳•׳™׳׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳™׳׳¨.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'euler',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-gauss','׳“׳₪׳•׳¡ ׳’׳׳•׳¡','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳׳•׳¡.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'gauss',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-epigram','׳׳₪׳™׳’׳¨׳׳”','׳–׳”׳” ׳׳₪׳™׳’׳¨׳׳” ׳‘׳©׳₪׳”.','ג¨','׳©׳₪׳”','word',{mode:'epigram',totalQ:8}))
+games.push(g('word-limerick','׳׳™׳׳¨׳™׳§','׳–׳”׳” ׳׳™׳׳¨׳™׳§ ׳‘׳©׳₪׳”.','נ€','׳©׳₪׳”','word',{mode:'limerick',totalQ:8}))
+
+games.push(g('focus-fata-morgana','׳₪׳׳˜׳” ׳׳•׳¨׳’׳ ׳”','׳–׳”׳” ׳₪׳׳˜׳” ׳׳•׳¨׳’׳ ׳”.','נן¸','׳§׳©׳‘','focusFind',{mode:'fataMorgana',totalQ:10}))
+games.push(g('focus-brocken','׳”׳¨ ׳‘׳¨׳•׳§׳','׳–׳”׳” ׳׳©׳׳™׳× ׳”׳¨ ׳‘׳¨׳•׳§׳.','ג›°ן¸','׳§׳©׳‘','focusFind',{mode:'brocken',totalQ:10}))
+
+games.push(g('aim-judo','׳’\'׳•׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳’\'׳•׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'judo',targets:10,duration:30}))
+games.push(g('aim-taekwondo','׳˜׳׳§׳•׳•׳ ׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳˜׳׳§׳•׳•׳ ׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'taekwondo',targets:10,duration:30}))
+
+games.push(g('typing-iot','׳”׳§׳׳“׳× IoT','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳™׳ ׳˜׳¨׳ ׳˜ ׳©׳ ׳“׳‘׳¨׳™׳.','נ“¡','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'iot',totalWords:5}))
+games.push(g('typing-ar','׳”׳§׳׳“׳× AR','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳¦׳™׳׳•׳× ׳¨׳‘׳•׳“׳”.','נ¥½','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ar',totalWords:5}))
+
+games.push(g('seq-icos-thirtytwo','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 52 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:52,speed:200,mode:'icosThirtyTwo'}))
+games.push(g('seq-icos-thirtythree','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 53 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:53,speed:200,mode:'icosThirtyThree'}))
+
+games.push(g('nback-octogint-2','Octogint N-Back 2','Octogint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'octogint'}))
+games.push(g('nback-octogint-3','Octogint N-Back 3','Octogint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'octogint'}))
+
+games.push(g('corsi-18x18-7','Corsi 18x18 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 18x18.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:18}))
+games.push(g('corsi-18x18-8','Corsi 18x18 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 18x18.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:18}))
+
+games.push(g('flanker-iot','׳₪׳׳ ׳§׳¨ IoT','׳–׳”׳” IoT ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“¡','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'iot'}))
+games.push(g('flanker-ar','׳₪׳׳ ׳§׳¨ AR','׳–׳”׳” AR ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ¥½','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ar'}))
+
+games.push(g('taskswitch-iot','IoT ׳׳• ׳¨׳•׳‘׳•׳˜׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ IoT ׳׳¨׳•׳‘׳•׳˜׳™׳§׳”.','נ“¡','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'iot'}))
+games.push(g('taskswitch-ar','AR ׳׳• VR','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ AR ׳-VR.','נ¥½','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ar'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-iot','Go/No-Go IoT','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳›׳©׳™׳¨׳™ IoT ׳׳¡׳•׳™׳׳™׳.','נ“¡','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'iot'}))
+games.push(g('gongo-ar','Go/No-Go AR','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳₪׳׳™׳§׳¦׳™׳•׳× AR ׳׳¡׳•׳™׳׳•׳×.','נ¥½','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ar'}))
+
+games.push(g('stopsignal-iot','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ IoT','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳›׳©׳™׳¨ IoT ׳׳¡׳•׳™׳.','נ“¡','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'iot'}))
+games.push(g('stopsignal-ar','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ AR','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳׳₪׳׳™׳§׳¦׳™׳™׳× AR ׳׳¡׳•׳™׳׳×.','נ¥½','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ar'}))
+
+games.push(g('keeptrack-iot','׳׳¢׳§׳‘ IoT','׳–׳›׳¨ ׳׳× ׳”׳׳›׳©׳™׳¨ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'iot'}))
+games.push(g('keeptrack-ar','׳׳¢׳§׳‘ AR','׳–׳›׳¨ ׳׳× ׳”׳׳₪׳׳™׳§׳¦׳™׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ¥½','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ar'}))
+
+games.push(g('mentrot-ambiguous-teleportation','׳”׳©׳×׳§׳₪׳•׳× ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳”׳©׳×׳§׳₪׳•׳× ׳“׳•-׳׳©׳׳¢׳™׳×.','ג¨','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousTeleportation'}))
+games.push(g('mentrot-impossible-cloning','׳©׳›׳₪׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳©׳›׳₪׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleCloning'}))
+
+games.push(g('vissearch-nocturne','׳—׳™׳₪׳•׳© ׳ ׳•׳§׳˜׳•׳¨׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳ ׳•׳§׳˜׳•׳¨׳ ׳׳•׳–׳™׳§׳׳™.','נ™','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'nocturne'}))
+games.push(g('vissearch-ballade','׳—׳™׳₪׳•׳© ׳‘׳׳“׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳‘׳׳“׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'ballade'}))
+
+games.push(g('compare-rubato','׳”׳©׳•׳•׳׳× ׳¨׳•׳‘׳׳˜׳•','׳”׳©׳•׳•׳” ׳¨׳•׳‘׳׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'rubato',totalQ:10}))
+games.push(g('compare-senza','׳”׳©׳•׳•׳׳× ׳¡׳ ׳–׳”','׳”׳©׳•׳•׳” ׳¡׳ ׳–׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'senza',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-pirate','׳₪׳™׳¨׳׳˜','׳׳¨׳’׳ ׳¦׳•׳•׳× ׳₪׳™׳¨׳׳˜׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ´ג€ג˜ ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'pirate',totalQ:5}))
+games.push(g('logic-ninja','׳ ׳™׳ ׳’\'׳”','׳׳¨׳’׳ ׳׳©׳™׳׳× ׳ ׳™׳ ׳’\'׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ¥·','׳׳•׳’׳™׳§׳”','logic',{mode:'ninja',totalQ:5}))
+
+games.push(g('count-kaons','׳¡׳₪׳™׳¨׳× ׳§׳׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳§׳׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'kaons',max:20,totalQ:10}))
+games.push(g('count-sigmas','׳¡׳₪׳™׳¨׳× ׳¡׳™׳’׳׳•׳×','׳¡׳₪׳•׳¨ ׳¡׳™׳’׳׳•׳× ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'sigmas',max:20,totalQ:10}))
+
+games.push(g('react-septuagint','׳×׳’׳•׳‘׳” ׳©׳‘׳¢׳™׳','׳׳—׳¥ ׳¢׳ ׳©׳‘׳¢׳™׳ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'septuagint'}))
+games.push(g('react-rubato','׳×׳’׳•׳‘׳” ׳¨׳•׳‘׳׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¨׳•׳‘׳׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'rubato'}))
+
+// BULK ADDITION 32 ג€” Godlike Wave
+games.push(g('math-aleph','׳׳׳£','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™ ׳׳׳£.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'aleph',timePerQ:25,totalQ:4}))
+games.push(g('math-omega','׳׳•׳׳’׳”','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™ ׳׳•׳׳’׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'omega',timePerQ:25,totalQ:4}))
+games.push(g('math-beth','׳‘׳™׳×','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™ ׳‘׳™׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'beth',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-iot-3','׳–׳™׳›׳¨׳•׳ IoT 3','׳–׳›׳•׳¨ 3 ׳׳›׳©׳™׳¨׳™ IoT.','נ“¡','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'iot'}))
+games.push(g('mem-iot-5','׳–׳™׳›׳¨׳•׳ IoT 5','׳–׳›׳•׳¨ 5 ׳׳›׳©׳™׳¨׳™ IoT.','נ“¡','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'iot'}))
+
+games.push(g('pattern-ramanujan','׳“׳₪׳•׳¡ ׳¨׳׳׳ ׳•׳’\'׳׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳׳׳ ׳•׳’\'׳׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'ramanujan',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-riemann','׳“׳₪׳•׳¡ ׳¨׳™׳׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳™׳׳.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'riemann',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-haiku','׳”׳™׳™׳§׳•','׳–׳”׳” ׳”׳™׳™׳§׳• ׳‘׳©׳₪׳”.','נ¸','׳©׳₪׳”','word',{mode:'haiku',totalQ:8}))
+games.push(g('word-tanka','׳˜׳ ׳§׳”','׳–׳”׳” ׳˜׳ ׳§׳” ׳‘׳©׳₪׳”.','נ‹','׳©׳₪׳”','word',{mode:'tanka',totalQ:8}))
+
+games.push(g('focus-green-flash','׳‘׳–׳§ ׳™׳¨׳•׳§','׳–׳”׳” ׳‘׳–׳§ ׳™׳¨׳•׳§.','נ…','׳§׳©׳‘','focusFind',{mode:'greenFlash',totalQ:10}))
+games.push(g('focus-belt-of-venus','׳—׳’׳•׳¨׳× ׳•׳ ׳•׳¡','׳–׳”׳” ׳—׳’׳•׳¨׳× ׳•׳ ׳•׳¡.','נ‡','׳§׳©׳‘','focusFind',{mode:'beltOfVenus',totalQ:10}))
+
+games.push(g('aim-kungfu','׳§׳•׳ ׳’ ׳₪׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳•׳ ׳’ ׳₪׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kungfu',targets:10,duration:30}))
+games.push(g('aim-sumo','׳¡׳•׳׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳•׳׳•.','נ₪¼','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'sumo',targets:10,duration:30}))
+
+games.push(g('typing-vr','׳”׳§׳׳“׳× VR','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳׳¦׳™׳׳•׳× ׳׳“׳•׳׳”.','נ¥½','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'vr',totalWords:5}))
+games.push(g('typing-drone','׳”׳§׳׳“׳× ׳¨׳—׳₪׳','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳¨׳—׳₪׳ ׳™׳.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'drone',totalWords:5}))
+
+games.push(g('seq-icos-thirtyfour','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 54 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:54,speed:200,mode:'icosThirtyFour'}))
+games.push(g('seq-icos-thirtyfive','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 55 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:55,speed:200,mode:'icosThirtyFive'}))
+
+games.push(g('nback-nonagint-2','Nonagint N-Back 2','Nonagint N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'nonagint'}))
+games.push(g('nback-nonagint-3','Nonagint N-Back 3','Nonagint N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'nonagint'}))
+
+games.push(g('corsi-19x19-5','Corsi 19x19 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 19x19.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:19}))
+games.push(g('corsi-19x19-6','Corsi 19x19 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 19x19.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:19}))
+
+games.push(g('flanker-vr','׳₪׳׳ ׳§׳¨ VR','׳–׳”׳” VR ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ¥½','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'vr'}))
+games.push(g('flanker-drone','׳₪׳׳ ׳§׳¨ ׳¨׳—׳₪׳','׳–׳”׳” ׳¨׳—׳₪׳ ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'drone'}))
+
+games.push(g('taskswitch-vr','VR ׳׳• AR','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ VR ׳-AR.','נ¥½','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'vr'}))
+games.push(g('taskswitch-drone','׳¨׳—׳₪׳ ׳׳• ׳¨׳•׳‘׳•׳˜','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳¨׳—׳₪׳ ׳׳¨׳•׳‘׳•׳˜.','נ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'drone'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-vr','Go/No-Go VR','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳—׳•׳•׳™׳•׳× VR ׳׳¡׳•׳™׳׳•׳×.','נ¥½','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'vr'}))
+games.push(g('gongo-drone','Go/No-Go ׳¨׳—׳₪׳','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳“׳’׳׳™ ׳¨׳—׳₪׳ ׳׳¡׳•׳™׳׳™׳.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'drone'}))
+
+games.push(g('stopsignal-vr','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ VR','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳—׳•׳•׳™׳™׳× VR ׳׳¡׳•׳™׳׳×.','נ¥½','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'vr'}))
+games.push(g('stopsignal-drone','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳¨׳—׳₪׳','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳“׳’׳ ׳¨׳—׳₪׳ ׳׳¡׳•׳™׳.','נ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'drone'}))
+
+games.push(g('keeptrack-vr','׳׳¢׳§׳‘ VR','׳–׳›׳¨ ׳׳× ׳”׳—׳•׳•׳™׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ¥½','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'vr'}))
+games.push(g('keeptrack-drone','׳׳¢׳§׳‘ ׳¨׳—׳₪׳','׳–׳›׳¨ ׳׳× ׳”׳“׳’׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'drone'}))
+
+games.push(g('mentrot-ambiguous-uncertainty','׳׳™-׳•׳“׳׳•׳× ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳׳™-׳•׳“׳׳•׳× ׳“׳•-׳׳©׳׳¢׳™׳×.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousUncertainty'}))
+games.push(g('mentrot-impossible-acausality','׳—׳•׳¡׳¨-׳¡׳™׳‘׳×׳™׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳—׳•׳¡׳¨-׳¡׳™׳‘׳×׳™׳•׳× ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleAcausality'}))
+
+games.push(g('vissearch-mazurka','׳—׳™׳₪׳•׳© ׳׳׳–׳•׳¨׳§׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳׳–׳•׳¨׳§׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'mazurka'}))
+games.push(g('vissearch-polonaise','׳—׳™׳₪׳•׳© ׳₪׳•׳׳•׳ ׳–','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳•׳׳•׳ ׳– ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'polonaise'}))
+
+games.push(g('compare-pizzicato','׳”׳©׳•׳•׳׳× ׳₪׳™׳¦׳™׳§׳˜׳•','׳”׳©׳•׳•׳” ׳₪׳™׳¦׳™׳§׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'pizzicato',totalQ:10}))
+games.push(g('compare-col-legno','׳”׳©׳•׳•׳׳× ׳§׳•׳ ׳׳ ׳™׳•','׳”׳©׳•׳•׳” ׳§׳•׳ ׳׳ ׳™׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'colLegno',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-superhero','׳’׳™׳‘׳•׳¨-׳¢׳','׳׳¨׳’׳ ׳¦׳•׳•׳× ׳’׳™׳‘׳•׳¨׳™-׳¢׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ¦¸','׳׳•׳’׳™׳§׳”','logic',{mode:'superhero',totalQ:5}))
+games.push(g('logic-villain','׳ ׳‘׳-׳¢׳','׳×׳›׳ ׳ ׳׳–׳™׳׳× ׳ ׳‘׳-׳¢׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ¦¹','׳׳•׳’׳™׳§׳”','logic',{mode:'villain',totalQ:5}))
+
+games.push(g('count-lambdas','׳¡׳₪׳™׳¨׳× ׳׳׳‘׳“׳•׳×','׳¡׳₪׳•׳¨ ׳׳׳‘׳“׳•׳× ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'lambdas',max:20,totalQ:10}))
+games.push(g('count-xis','׳¡׳₪׳™׳¨׳× ׳§׳¡׳׳™','׳¡׳₪׳•׳¨ ׳§׳¡׳׳™ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'xis',max:20,totalQ:10}))
+
+games.push(g('react-octogint','׳×׳’׳•׳‘׳” ׳©׳׳•׳ ׳™׳','׳׳—׳¥ ׳¢׳ ׳©׳׳•׳ ׳™׳ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'octogint'}))
+games.push(g('react-pizzicato','׳×׳’׳•׳‘׳” ׳₪׳™׳¦׳™׳§׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳™׳¦׳™׳§׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'pizzicato'}))
+
+// BULK ADDITION 33 ג€” Infinity Wave
+games.push(g('math-infinity','׳׳™׳ ׳¡׳•׳£','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳™׳ ׳¡׳•׳£.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'infinity',timePerQ:25,totalQ:4}))
+games.push(g('math-continuum','׳¨׳¦׳£','׳—׳©׳‘ ׳¨׳¦׳£ ׳׳¡׳₪׳¨׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'continuum',timePerQ:25,totalQ:4}))
+games.push(g('math-ordinal','׳¡׳“׳•׳¨','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™׳ ׳¡׳“׳•׳¨׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ordinal',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-vr-3','׳–׳™׳›׳¨׳•׳ VR 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ VR.','נ¥½','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'vr'}))
+games.push(g('mem-vr-5','׳–׳™׳›׳¨׳•׳ VR 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ VR.','נ¥½','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'vr'}))
+
+games.push(g('pattern-mandelbrot','׳“׳₪׳•׳¡ ׳׳ ׳“׳׳‘׳¨׳•׳˜','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳ ׳“׳׳‘׳¨׳•׳˜.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'mandelbrot',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-julia','׳“׳₪׳•׳¡ ׳’\'׳•׳׳™׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳’\'׳•׳׳™׳”.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'julia',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-acrostic','׳׳§׳¨׳•׳¡׳˜׳™׳›׳•׳','׳–׳”׳” ׳׳§׳¨׳•׳¡׳˜׳™׳›׳•׳ ׳‘׳©׳₪׳”.','נ”₪','׳©׳₪׳”','word',{mode:'acrostic',totalQ:8}))
+games.push(g('word-palindrome','׳₪׳׳™׳ ׳“׳¨׳•׳','׳–׳”׳” ׳₪׳׳™׳ ׳“׳¨׳•׳ ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'palindrome',totalQ:8}))
+
+games.push(g('focus-sundog','׳¡׳׳ ׳“׳•׳’','׳–׳”׳” ׳¡׳׳ ׳“׳•׳’.','נ…','׳§׳©׳‘','focusFind',{mode:'sundog',totalQ:10}))
+games.push(g('focus-moon-bow','׳§׳©׳× ׳™׳¨׳—','׳–׳”׳” ׳§׳©׳× ׳™׳¨׳—.','נ™','׳§׳©׳‘','focusFind',{mode:'moonBow',totalQ:10}))
+
+games.push(g('aim-archery','׳§׳©׳×׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳©׳×׳•׳×.','נ¹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'archery',targets:10,duration:30}))
+games.push(g('aim-shuriken','׳©׳•׳¨׳™׳§׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳©׳•׳¨׳™׳§׳.','נ¥·','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'shuriken',targets:10,duration:30}))
+
+games.push(g('typing-5g','׳”׳§׳׳“׳× 5G','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ 5G.','נ“¶','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'5g',totalWords:5}))
+games.push(g('typing-edge','׳”׳§׳׳“׳× Edge','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Edge computing.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'edge',totalWords:5}))
+
+games.push(g('seq-icos-thirtysix','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 56 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:56,speed:200,mode:'icosThirtySix'}))
+games.push(g('seq-icos-thirtyseven','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 57 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:57,speed:200,mode:'icosThirtySeven'}))
+
+games.push(g('nback-centum-2','Centum N-Back 2','Centum N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'centum'}))
+games.push(g('nback-centum-3','Centum N-Back 3','Centum N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'centum'}))
+
+games.push(g('corsi-20x20-5','Corsi 20x20 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 20x20.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:20}))
+games.push(g('corsi-20x20-6','Corsi 20x20 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 20x20.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:20}))
+
+games.push(g('flanker-5g','׳₪׳׳ ׳§׳¨ 5G','׳–׳”׳” 5G ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“¶','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'5g'}))
+games.push(g('flanker-edge','׳₪׳׳ ׳§׳¨ Edge','׳–׳”׳” Edge ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'edge'}))
+
+games.push(g('taskswitch-5g','5G ׳׳• LTE','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ 5G ׳-LTE.','נ“¶','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'5g'}))
+games.push(g('taskswitch-edge','Edge ׳׳• Fog','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Edge ׳-Fog.','נ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'edge'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-5g','Go/No-Go 5G','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳§׳ ׳™ 5G ׳׳¡׳•׳™׳׳™׳.','נ“¶','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'5g'}))
+games.push(g('gongo-edge','Go/No-Go Edge','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳©׳×׳™׳•׳× Edge ׳׳¡׳•׳™׳׳•׳×.','נ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'edge'}))
+
+games.push(g('stopsignal-5g','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ 5G','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳×׳§׳ 5G ׳׳¡׳•׳™׳.','נ“¶','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'5g'}))
+games.push(g('stopsignal-edge','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Edge','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳×׳©׳×׳™׳× Edge ׳׳¡׳•׳™׳׳×.','נ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'edge'}))
+
+games.push(g('keeptrack-5g','׳׳¢׳§׳‘ 5G','׳–׳›׳¨ ׳׳× ׳”׳×׳§׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“¶','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'5g'}))
+games.push(g('keeptrack-edge','׳׳¢׳§׳‘ Edge','׳–׳›׳¨ ׳׳× ׳”׳×׳©׳×׳™׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'edge'}))
+
+games.push(g('mentrot-ambiguous-hologram','׳”׳•׳׳•׳’׳¨׳׳” ׳“׳•-׳׳©׳׳¢׳™׳×','׳–׳”׳” ׳׳ ׳”׳•׳׳•׳’׳¨׳׳” ׳“׳•-׳׳©׳׳¢׳™׳×.','ג¨','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousHologram'}))
+games.push(g('mentrot-impossible-hypercube','׳”׳™׳₪׳¨׳§׳•׳‘׳™׳™׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳”׳™׳₪׳¨׳§׳•׳‘׳™׳™׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleHypercube'}))
+
+games.push(g('vissearch-valse','׳—׳™׳₪׳•׳© ׳•׳׳׳¡','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳•׳׳׳¡ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'valse'}))
+games.push(g('vissearch-gavotte','׳—׳™׳₪׳•׳© ׳’׳׳‘׳•׳˜','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳׳‘׳•׳˜ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'gavotte'}))
+
+games.push(g('compare-tremolo','׳”׳©׳•׳•׳׳× ׳˜׳¨׳׳•׳׳•','׳”׳©׳•׳•׳” ׳˜׳¨׳׳•׳׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'tremolo',totalQ:10}))
+games.push(g('compare-vibrato','׳”׳©׳•׳•׳׳× ׳•׳™׳‘׳¨׳˜׳•','׳”׳©׳•׳•׳” ׳•׳™׳‘׳¨׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'vibrato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-time-travel','׳׳¡׳¢ ׳‘׳–׳׳','׳×׳›׳ ׳ ׳׳¡׳¢ ׳‘׳–׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','ג°','׳׳•׳’׳™׳§׳”','logic',{mode:'timeTravel',totalQ:5}))
+games.push(g('logic-parallel-universe','׳™׳§׳•׳ ׳׳§׳‘׳™׳','׳₪׳×׳•׳¨ ׳‘׳¢׳™׳” ׳‘׳™׳§׳•׳ ׳׳§׳‘׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ','׳׳•׳’׳™׳§׳”','logic',{mode:'parallelUniverse',totalQ:5}))
+
+games.push(g('count-hadrons','׳¡׳₪׳™׳¨׳× ׳”׳“׳¨׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳”׳“׳¨׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'hadrons',max:20,totalQ:10}))
+games.push(g('count-leptons','׳¡׳₪׳™׳¨׳× ׳׳₪׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳₪׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'leptons',max:20,totalQ:10}))
+
+games.push(g('react-nonagint','׳×׳’׳•׳‘׳” ׳×׳©׳¢׳™׳','׳׳—׳¥ ׳¢׳ ׳×׳©׳¢׳™׳ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'nonagint'}))
+games.push(g('react-tremolo','׳×׳’׳•׳‘׳” ׳˜׳¨׳׳•׳׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳˜׳¨׳׳•׳׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'tremolo'}))
+
+// BULK ADDITION 34 ג€” Transcendent Wave
+games.push(g('math-cardinal','׳׳•׳ ׳”','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™׳ ׳׳•׳ ׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cardinal',timePerQ:25,totalQ:4}))
+games.push(g('math-transfinite','׳˜׳¨׳ ׳¡-׳¡׳•׳₪׳™','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™׳ ׳˜׳¨׳ ׳¡-׳¡׳•׳₪׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'transfinite',timePerQ:25,totalQ:4}))
+games.push(g('math-ultrafilter','׳׳•׳׳˜׳¨׳”-׳₪׳™׳׳˜׳¨','׳—׳©׳‘ ׳׳•׳׳˜׳¨׳”-׳₪׳™׳׳˜׳¨׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ultrafilter',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-5g-3','׳–׳™׳›׳¨׳•׳ 5G 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ 5G.','נ“¶','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'5g'}))
+games.push(g('mem-5g-5','׳–׳™׳›׳¨׳•׳ 5G 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ 5G.','נ“¶','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'5g'}))
+
+games.push(g('pattern-sierpinski','׳“׳₪׳•׳¡ ׳¡׳™׳¨׳₪׳™׳ ׳¡׳§׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳™׳¨׳₪׳™׳ ׳¡׳§׳™.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'sierpinski',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-koch','׳“׳₪׳•׳¡ ׳§׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳§׳•׳.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'koch',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-anagram','׳׳ ׳’׳¨׳׳”','׳–׳”׳” ׳׳ ׳’׳¨׳׳” ׳‘׳©׳₪׳”.','נ”€','׳©׳₪׳”','word',{mode:'anagram',totalQ:8}))
+games.push(g('word-cryptogram','׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳׳”','׳–׳”׳” ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳׳” ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'cryptogram',totalQ:8}))
+
+games.push(g('focus-gloriole','׳’׳׳•׳¨׳™׳•׳','׳–׳”׳” ׳’׳׳•׳¨׳™׳•׳.','נ…','׳§׳©׳‘','focusFind',{mode:'gloriole',totalQ:10}))
+games.push(g('focus-anti-crepuscular','׳׳ ׳˜׳™-׳§׳¨׳₪׳•׳¡׳§׳•׳׳¨','׳–׳”׳” ׳§׳¨׳ ׳׳ ׳˜׳™-׳§׳¨׳₪׳•׳¡׳§׳•׳׳¨׳™׳×.','נ‡','׳§׳©׳‘','focusFind',{mode:'antiCrepuscular',totalQ:10}))
+
+games.push(g('aim-fencing-epic','׳¡׳™׳•׳£ ׳׳₪׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳™׳•׳£ ׳׳₪׳™.','נ₪÷','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'fencingEpic',targets:10,duration:30}))
+games.push(g('aim-paintball','׳₪׳™׳™׳ ׳˜׳‘׳•׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳₪׳™׳™׳ ׳˜׳‘׳•׳.','נ¨','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'paintball',targets:10,duration:30}))
+
+games.push(g('typing-gis','׳”׳§׳׳“׳× GIS','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ GIS.','נ—÷ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'gis',totalWords:5}))
+games.push(g('typing-hpc','׳”׳§׳׳“׳× HPC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ HPC.','נ’»','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'hpc',totalWords:5}))
+
+games.push(g('seq-icos-thirtyeight','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 58 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:58,speed:200,mode:'icosThirtyEight'}))
+games.push(g('seq-icos-thirtynine','׳¨׳¦׳£ ׳—׳׳™׳©׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 59 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:59,speed:200,mode:'icosThirtyNine'}))
+
+games.push(g('nback-ducent-2','Ducent N-Back 2','Ducent N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'ducent'}))
+games.push(g('nback-ducent-3','Ducent N-Back 3','Ducent N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'ducent'}))
+
+games.push(g('corsi-20x20-7','Corsi 20x20 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 20x20.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:20}))
+games.push(g('corsi-20x20-8','Corsi 20x20 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 20x20.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:20}))
+
+games.push(g('flanker-gis','׳₪׳׳ ׳§׳¨ GIS','׳–׳”׳” GIS ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ—÷ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'gis'}))
+games.push(g('flanker-hpc','׳₪׳׳ ׳§׳¨ HPC','׳–׳”׳” HPC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ’»','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'hpc'}))
+
+games.push(g('taskswitch-gis','GIS ׳׳• GPS','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ GIS ׳-GPS.','נ—÷ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'gis'}))
+games.push(g('taskswitch-hpc','HPC ׳׳• ׳§׳׳׳¡׳˜׳¨','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ HPC ׳׳§׳׳׳¡׳˜׳¨.','נ’»','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'hpc'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-gis','Go/No-Go GIS','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳¢׳¨׳›׳•׳× GIS ׳׳¡׳•׳™׳׳•׳×.','נ—÷ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'gis'}))
+games.push(g('gongo-hpc','Go/No-Go HPC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳¢׳¨׳›׳•׳× HPC ׳׳¡׳•׳™׳׳•׳×.','נ’»','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'hpc'}))
+
+games.push(g('stopsignal-gis','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ GIS','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳׳¢׳¨׳›׳× GIS ׳׳¡׳•׳™׳׳×.','נ—÷ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'gis'}))
+games.push(g('stopsignal-hpc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ HPC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳׳¢׳¨׳›׳× HPC ׳׳¡׳•׳™׳׳×.','נ’»','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'hpc'}))
+
+games.push(g('keeptrack-gis','׳׳¢׳§׳‘ GIS','׳–׳›׳¨ ׳׳× ׳”׳׳¢׳¨׳›׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ—÷ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'gis'}))
+games.push(g('keeptrack-hpc','׳׳¢׳§׳‘ HPC','׳–׳›׳¨ ׳׳× ׳”׳׳¢׳¨׳›׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ’»','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'hpc'}))
+
+games.push(g('mentrot-ambiguous-fractal','׳₪׳¨׳§׳˜׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳¨׳§׳˜׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousFractal'}))
+games.push(g('mentrot-impossible-tesseract','׳˜׳¡׳¨׳׳§׳˜ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳˜׳¡׳¨׳׳§׳˜ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ§','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleTesseract'}))
+
+games.push(g('vissearch-march','׳—׳™׳₪׳•׳© ׳׳׳¨׳©','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳׳¨׳© ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'march'}))
+games.push(g('vissearch-gigue','׳—׳™׳₪׳•׳© ׳’׳™׳’','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳™׳’ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'gigue'}))
+
+games.push(g('compare-glissando','׳”׳©׳•׳•׳׳× ׳’׳׳™׳¡׳ ׳“׳•','׳”׳©׳•׳•׳” ׳’׳׳™׳¡׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'glissando',totalQ:10}))
+games.push(g('compare-arpeggio','׳”׳©׳•׳•׳׳× ׳׳¨׳₪׳’\'׳™׳•','׳”׳©׳•׳•׳” ׳׳¨׳₪׳’\'׳™׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'arpeggio',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-astronaut','׳׳¡׳˜׳¨׳•׳ ׳׳•׳˜','׳׳¨׳’׳ ׳׳©׳™׳׳× ׳—׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ€','׳׳•׳’׳™׳§׳”','logic',{mode:'astronaut',totalQ:5}))
+games.push(g('logic-mars','׳׳׳¨׳¡','׳×׳›׳ ׳ ׳׳•׳©׳‘׳” ׳‘׳׳׳“׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ×','׳׳•׳’׳™׳§׳”','logic',{mode:'mars',totalQ:5}))
+
+games.push(g('count-bosons','׳¡׳₪׳™׳¨׳× ׳‘׳•׳–׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳‘׳•׳–׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'bosons',max:20,totalQ:10}))
+games.push(g('count-fermions','׳¡׳₪׳™׳¨׳× ׳₪׳¨׳׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳¨׳׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'fermions',max:20,totalQ:10}))
+
+games.push(g('react-centum','׳×׳’׳•׳‘׳” ׳׳׳”','׳׳—׳¥ ׳¢׳ ׳׳׳” ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'centum'}))
+games.push(g('react-glissando','׳×׳’׳•׳‘׳” ׳’׳׳™׳¡׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳’׳׳™׳¡׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'glissando'}))
+
+// BULK ADDITION 35 ג€” Absolute Wave
+games.push(g('math-surreal','׳¡׳•׳¨׳™׳׳׳™׳¡׳˜׳™','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™׳ ׳¡׳•׳¨׳™׳׳׳™׳¡׳˜׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'surreal',timePerQ:25,totalQ:4}))
+games.push(g('math-hyperreal','׳”׳™׳₪׳¨-׳¨׳™׳׳׳™','׳—׳©׳‘ ׳׳¡׳₪׳¨׳™׳ ׳”׳™׳₪׳¨-׳¨׳™׳׳׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'hyperreal',timePerQ:25,totalQ:4}))
+games.push(g('math-surreal-game','׳׳©׳—׳§ ׳¡׳•׳¨׳™׳׳׳™׳¡׳˜׳™','׳—׳©׳‘ ׳׳©׳—׳§ ׳¡׳•׳¨׳™׳׳׳™׳¡׳˜׳™.','נ®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'surrealGame',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-gis-3','׳–׳™׳›׳¨׳•׳ GIS 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ GIS.','נ—÷ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'gis'}))
+games.push(g('mem-gis-5','׳–׳™׳›׳¨׳•׳ GIS 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ GIS.','נ—÷ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'gis'}))
+
+games.push(g('pattern-lorenz','׳“׳₪׳•׳¡ ׳׳•׳¨׳ ׳¥','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳¨׳ ׳¥.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'lorenz',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-rossler','׳“׳₪׳•׳¡ ׳¨׳•׳¡׳׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳•׳¡׳׳¨.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'rossler',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-rebus','׳¨׳‘׳•׳¡','׳–׳”׳” ׳¨׳‘׳•׳¡ ׳‘׳©׳₪׳”.','נ§©','׳©׳₪׳”','word',{mode:'rebus',totalQ:8}))
+games.push(g('word-charade','׳©׳¨׳™׳™׳“','׳–׳”׳” ׳©׳¨׳™׳™׳“ ׳‘׳©׳₪׳”.','נ­','׳©׳₪׳”','word',{mode:'charade',totalQ:8}))
+
+games.push(g('focus-crown-flash','׳›׳×׳¨ ׳₪׳׳׳©','׳–׳”׳” ׳›׳×׳¨ ׳₪׳׳׳©.','נ‘‘','׳§׳©׳‘','focusFind',{mode:'crownFlash',totalQ:10}))
+games.push(g('focus-st-elmo','׳׳© ׳§׳“׳•׳©׳”','׳–׳”׳” ׳׳© ׳§׳“׳•׳©׳” ׳©׳ ׳¡׳ ׳˜ ׳׳׳׳•׳¡.','ג¡','׳§׳©׳‘','focusFind',{mode:'stElmo',totalQ:10}))
+
+games.push(g('aim-laser-tag','׳׳™׳™׳–׳¨ ׳˜׳׳’','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳™׳™׳–׳¨ ׳˜׳׳’.','נ”«','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'laserTag',targets:10,duration:30}))
+games.push(g('aim-water-polo','׳•׳•׳˜׳¨ ׳₪׳•׳׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳•׳•׳˜׳¨ ׳₪׳•׳׳•.','נ₪½','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'waterPolo',targets:10,duration:30}))
+
+games.push(g('typing-3d-printing','׳”׳§׳׳“׳× ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“.','נ–¨ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'3dPrinting',totalWords:5}))
+games.push(g('typing-cad','׳”׳§׳׳“׳× CAD','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CAD.','נ“','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cad',totalWords:5}))
+
+games.push(g('seq-icos-forty','׳¨׳¦׳£ ׳©׳©׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 60 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:60,speed:200,mode:'icosForty'}))
+games.push(g('seq-icos-fortyone','׳¨׳¦׳£ ׳©׳©׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 61 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:61,speed:200,mode:'icosFortyOne'}))
+
+games.push(g('nback-trecent-2','Trecent N-Back 2','Trecent N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'trecent'}))
+games.push(g('nback-trecent-3','Trecent N-Back 3','Trecent N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'trecent'}))
+
+games.push(g('corsi-21x21-5','Corsi 21x21 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 21x21.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:21}))
+games.push(g('corsi-21x21-6','Corsi 21x21 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 21x21.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:21}))
+
+games.push(g('flanker-3d-printing','׳₪׳׳ ׳§׳¨ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“','׳–׳”׳” ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“ ׳׳¨׳›׳–׳™׳× ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¨ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'3dPrinting'}))
+games.push(g('flanker-cad','׳₪׳׳ ׳§׳¨ CAD','׳–׳”׳” CAD ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cad'}))
+
+games.push(g('taskswitch-3d-printing','׳”׳“׳₪׳¡׳” ׳׳• ׳¡׳¨׳™׳§׳”','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ׳”׳“׳₪׳¡׳” ׳׳¡׳¨׳™׳§׳”.','נ–¨ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'3dPrinting'}))
+games.push(g('taskswitch-cad','CAD ׳׳• CAM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CAD ׳-CAM.','נ“','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cad'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-3d-printing','Go/No-Go ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳˜׳›׳ ׳•׳׳•׳’׳™׳•׳× ׳”׳“׳₪׳¡׳” ׳׳¡׳•׳™׳׳•׳×.','נ–¨ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'3dPrinting'}))
+games.push(g('gongo-cad','Go/No-Go CAD','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳×׳•׳›׳ ׳•׳× CAD ׳׳¡׳•׳™׳׳•׳×.','נ“','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cad'}))
+
+games.push(g('stopsignal-3d-printing','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳˜׳›׳ ׳•׳׳•׳’׳™׳™׳× ׳”׳“׳₪׳¡׳” ׳׳¡׳•׳™׳׳×.','נ–¨ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'3dPrinting'}))
+games.push(g('stopsignal-cad','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CAD','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳×׳•׳›׳ ׳× CAD ׳׳¡׳•׳™׳׳×.','נ“','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cad'}))
+
+games.push(g('keeptrack-3d-printing','׳׳¢׳§׳‘ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“','׳–׳›׳¨ ׳׳× ׳”׳˜׳›׳ ׳•׳׳•׳’׳™׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¨ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'3dPrinting'}))
+games.push(g('keeptrack-cad','׳׳¢׳§׳‘ CAD','׳–׳›׳¨ ׳׳× ׳”׳×׳•׳›׳ ׳” ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cad'}))
+
+games.push(g('mentrot-ambiguous-cantor','׳§׳ ׳˜׳•׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳§׳ ׳˜׳•׳¨ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousCantor'}))
+games.push(g('mentrot-impossible-mobius','׳׳¡׳¨׳’׳× ׳׳‘׳™׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×','׳–׳”׳” ׳׳ ׳׳¡׳¨׳’׳× ׳׳‘׳™׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™׳×.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleMobius'}))
+
+games.push(g('vissearch-sarabande','׳—׳™׳₪׳•׳© ׳¡׳¨׳‘׳ ׳“','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳¨׳‘׳ ׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'sarabande'}))
+games.push(g('vissearch-gigue','׳—׳™׳₪׳•׳© ׳’׳™׳’','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳™׳’ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'gigue'}))
+
+games.push(g('compare-fermata','׳”׳©׳•׳•׳׳× ׳₪׳¨׳׳˜׳”','׳”׳©׳•׳•׳” ׳₪׳¨׳׳˜׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'fermata',totalQ:10}))
+games.push(g('compare-caesura','׳”׳©׳•׳•׳׳× ׳¦׳–׳•׳¨׳”','׳”׳©׳•׳•׳” ׳¦׳–׳•׳¨׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'caesura',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-wizard','׳§׳•׳¡׳','׳׳¨׳’׳ ׳׳©׳™׳׳× ׳§׳•׳¡׳׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ§™','׳׳•׳’׳™׳§׳”','logic',{mode:'wizard',totalQ:5}))
+games.push(g('logic-knight','׳׳‘׳™׳¨','׳׳¨׳’׳ ׳׳©׳™׳׳× ׳׳‘׳™׳¨׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','ג”ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'knight',totalQ:5}))
+
+games.push(g('count-quarks','׳¡׳₪׳™׳¨׳× ׳§׳•׳•׳׳¨׳§׳™׳','׳¡׳₪׳•׳¨ ׳§׳•׳•׳׳¨׳§׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'quarks',max:20,totalQ:10}))
+games.push(g('count-antiquarks','׳¡׳₪׳™׳¨׳× ׳׳ ׳˜׳™-׳§׳•׳•׳׳¨׳§׳™׳','׳¡׳₪׳•׳¨ ׳׳ ׳˜׳™-׳§׳•׳•׳׳¨׳§׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'antiquarks',max:20,totalQ:10}))
+
+games.push(g('react-ducent','׳×׳’׳•׳‘׳” ׳׳׳×׳™׳™׳','׳׳—׳¥ ׳¢׳ ׳׳׳×׳™׳™׳ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'ducent'}))
+games.push(g('react-fermata','׳×׳’׳•׳‘׳” ׳₪׳¨׳׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳¨׳׳˜׳” ׳׳•׳₪׳™׳¢׳”.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'fermata'}))
+
+// BULK ADDITION 36 ג€” Eternal Wave
+games.push(g('math-axiom','׳׳§׳¡׳™׳•׳׳”','׳‘׳“׳•׳§ ׳׳§׳¡׳™׳•׳׳•׳× ׳׳×׳׳˜׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'axiom',timePerQ:25,totalQ:4}))
+games.push(g('math-theorem','׳׳©׳₪׳˜','׳”׳•׳›׳— ׳׳©׳₪׳˜׳™׳ ׳׳×׳׳˜׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'theorem',timePerQ:25,totalQ:4}))
+games.push(g('math-lemma','׳׳׳”','׳”׳•׳›׳— ׳׳׳•׳× ׳׳×׳׳˜׳™׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'lemma',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-3d-printing-3','׳–׳™׳›׳¨׳•׳ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“ 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“.','נ–¨ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'3dPrinting'}))
+games.push(g('mem-3d-printing-5','׳–׳™׳›׳¨׳•׳ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“ 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ ׳”׳“׳₪׳¡׳× ׳×׳׳× ׳׳׳“.','נ–¨ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'3dPrinting'}))
+
+games.push(g('pattern-barnsley','׳“׳₪׳•׳¡ ׳‘׳¨׳ ׳¡׳׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳‘׳¨׳ ׳¡׳׳™.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'barnsley',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-apollonian','׳“׳₪׳•׳¡ ׳׳₪׳•׳׳•׳ ׳™','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳₪׳•׳׳•׳ ׳™.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'apollonian',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-tongue-twister','׳₪׳•׳×׳—׳ ׳׳©׳•׳','׳–׳”׳” ׳₪׳•׳×׳—׳ ׳׳©׳•׳ ׳‘׳©׳₪׳”.','נ‘…','׳©׳₪׳”','word',{mode:'tongueTwister',totalQ:8}))
+games.push(g('word-spoonerism','׳¡׳₪׳•׳ ׳¨׳™׳–׳','׳–׳”׳” ׳¡׳₪׳•׳ ׳¨׳™׳–׳ ׳‘׳©׳₪׳”.','נ¥„','׳©׳₪׳”','word',{mode:'spoonerism',totalQ:8}))
+
+games.push(g('focus-virga','׳•׳™׳¨׳’׳”','׳–׳”׳” ׳•׳™׳¨׳’׳”.','נ§ן¸','׳§׳©׳‘','focusFind',{mode:'virga',totalQ:10}))
+games.push(g('focus-catatumbo','׳§׳˜׳׳˜׳•׳׳‘׳•','׳–׳”׳” ׳‘׳¨׳§ ׳§׳˜׳׳˜׳•׳׳‘׳•.','ג¡','׳§׳©׳‘','focusFind',{mode:'catatumbo',totalQ:10}))
+
+games.push(g('aim-bowling','׳‘׳׳•׳׳™׳ ׳’','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳‘׳׳•׳׳™׳ ׳’.','נ³','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'bowling',targets:10,duration:30}))
+games.push(g('aim-cricket','׳§׳¨׳™׳§׳˜','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳™׳§׳˜.','נ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'cricket',targets:10,duration:30}))
+
+games.push(g('typing-cam','׳”׳§׳׳“׳× CAM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CAM.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cam',totalWords:5}))
+games.push(g('typing-plm','׳”׳§׳׳“׳× PLM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ PLM.','נ“‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'plm',totalWords:5}))
+
+games.push(g('seq-icos-fortytwo','׳¨׳¦׳£ ׳©׳©׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 62 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:62,speed:200,mode:'icosFortyTwo'}))
+games.push(g('seq-icos-fortythree','׳¨׳¦׳£ ׳©׳©׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 63 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:63,speed:200,mode:'icosFortyThree'}))
+
+games.push(g('nback-quingent-2','Quingent N-Back 2','Quingent N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'quingent'}))
+games.push(g('nback-quingent-3','Quingent N-Back 3','Quingent N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'quingent'}))
+
+games.push(g('corsi-21x21-7','Corsi 21x21 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 21x21.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:21}))
+games.push(g('corsi-21x21-8','Corsi 21x21 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 21x21.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:21}))
+
+games.push(g('flanker-cam','׳₪׳׳ ׳§׳¨ CAM','׳–׳”׳” CAM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cam'}))
+games.push(g('flanker-plm','׳₪׳׳ ׳§׳¨ PLM','׳–׳”׳” PLM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“‹','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'plm'}))
+
+games.push(g('taskswitch-cam','CAM ׳׳• CNC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CAM ׳-CNC.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cam'}))
+games.push(g('taskswitch-plm','PLM ׳׳• ERP','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ PLM ׳-ERP.','נ“‹','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'plm'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-cam','Go/No-Go CAM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳¢׳¨׳›׳•׳× CAM ׳׳¡׳•׳™׳׳•׳×.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cam'}))
+games.push(g('gongo-plm','Go/No-Go PLM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳¢׳¨׳›׳•׳× PLM ׳׳¡׳•׳™׳׳•׳×.','נ“‹','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'plm'}))
+
+games.push(g('stopsignal-cam','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CAM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳׳¢׳¨׳›׳× CAM ׳׳¡׳•׳™׳׳×.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cam'}))
+games.push(g('stopsignal-plm','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ PLM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢׳” ׳׳¢׳¨׳›׳× PLM ׳׳¡׳•׳™׳׳×.','נ“‹','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'plm'}))
+
+games.push(g('keeptrack-cam','׳׳¢׳§׳‘ CAM','׳–׳›׳¨ ׳׳× ׳”׳׳¢׳¨׳›׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cam'}))
+games.push(g('keeptrack-plm','׳׳¢׳§׳‘ PLM','׳–׳›׳¨ ׳׳× ׳”׳׳¢׳¨׳›׳× ׳”׳׳—׳¨׳•׳ ׳” ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'plm'}))
+
+games.push(g('mentrot-ambiguous-klein','׳‘׳§׳‘׳•׳§ ׳§׳׳™׳™׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳‘׳§׳‘׳•׳§ ׳§׳׳™׳™׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousKlein'}))
+games.push(g('mentrot-impossible-torus','׳˜׳•׳¨׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳˜׳•׳¨׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ©','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleTorus'}))
+
+games.push(g('vissearch-toccata','׳—׳™׳₪׳•׳© ׳˜׳•׳§׳˜׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳˜׳•׳§׳˜׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'toccata'}))
+games.push(g('vissearch-fugue','׳—׳™׳₪׳•׳© ׳₪׳•׳’׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳•׳’׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'fugue'}))
+
+games.push(g('compare-forte','׳”׳©׳•׳•׳׳× ׳₪׳•׳¨׳˜׳”','׳”׳©׳•׳•׳” ׳₪׳•׳¨׳˜׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'forte',totalQ:10}))
+games.push(g('compare-piano','׳”׳©׳•׳•׳׳× ׳₪׳™׳׳ ׳•','׳”׳©׳•׳•׳” ׳₪׳™׳׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'piano',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-dragon','׳“׳¨׳§׳•׳','׳׳¨׳’׳ ׳׳©׳™׳׳× ׳“׳¨׳§׳•׳ ׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ‰','׳׳•׳’׳™׳§׳”','logic',{mode:'dragon',totalQ:5}))
+games.push(g('logic-phoenix','׳¢׳•׳£ ׳”׳—׳•׳','׳׳¨׳’׳ ׳׳©׳™׳׳× ׳¢׳•׳£ ׳”׳—׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ”¥','׳׳•׳’׳™׳§׳”','logic',{mode:'phoenix',totalQ:5}))
+
+games.push(g('count-gravitons','׳¡׳₪׳™׳¨׳× ׳’׳¨׳‘׳™׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳’׳¨׳‘׳™׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gravitons',max:20,totalQ:10}))
+games.push(g('count-photinos','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos',max:20,totalQ:10}))
+
+games.push(g('react-quingent','׳×׳’׳•׳‘׳” ׳—׳׳© ׳׳׳•׳×','׳׳—׳¥ ׳¢׳ ׳—׳׳© ׳׳׳•׳× ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'quingent'}))
+games.push(g('react-forte','׳×׳’׳•׳‘׳” ׳₪׳•׳¨׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳•׳¨׳˜׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'forte'}))
+
+// BULK ADDITION 37 ג€” Ultimate Infinity Wave
+games.push(g('math-corollary','׳׳¡׳§׳ ׳”','׳—׳©׳‘ ׳׳¡׳§׳ ׳•׳× ׳׳×׳׳˜׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'corollary',timePerQ:25,totalQ:4}))
+games.push(g('math-conjecture','׳”׳©׳¢׳¨׳”','׳‘׳“׳•׳§ ׳”׳©׳¢׳¨׳•׳× ׳׳×׳׳˜׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'conjecture',timePerQ:25,totalQ:4}))
+games.push(g('math-paradox','׳₪׳¨׳“׳•׳§׳¡','׳₪׳×׳•׳¨ ׳₪׳¨׳“׳•׳§׳¡׳™׳ ׳׳×׳׳˜׳™׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'paradox',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-cam-3','׳–׳™׳›׳¨׳•׳ CAM 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ CAM.','נ”§','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'cam'}))
+games.push(g('mem-cam-5','׳–׳™׳›׳¨׳•׳ CAM 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ CAM.','נ”§','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'cam'}))
+
+games.push(g('pattern-dragon','׳“׳₪׳•׳¡ ׳“׳¨׳§׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳“׳¨׳§׳•׳.','נ‰','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'dragon',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-phoenix','׳“׳₪׳•׳¡ ׳¢׳•׳£ ׳”׳—׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¢׳•׳£ ׳”׳—׳•׳.','נ”¥','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'phoenix',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-malapropism','׳׳׳₪׳¨׳•׳₪׳™׳–׳','׳–׳”׳” ׳׳׳₪׳¨׳•׳₪׳™׳–׳ ׳‘׳©׳₪׳”.','נ˜„','׳©׳₪׳”','word',{mode:'malapropism',totalQ:8}))
+games.push(g('word-portmanteau','׳₪׳•׳¨׳˜׳׳ ׳˜׳•','׳–׳”׳” ׳₪׳•׳¨׳˜׳׳ ׳˜׳• ׳‘׳©׳₪׳”.','נ§³','׳©׳₪׳”','word',{mode:'portmanteau',totalQ:8}))
+
+games.push(g('focus-kern-pct','Kern PCT','׳–׳”׳” Kern PCT.','נ…','׳§׳©׳‘','focusFind',{mode:'kernPCT',totalQ:10}))
+games.push(g('focus-mirage','׳׳¨׳׳”','׳–׳”׳” ׳׳¨׳׳” ׳׳•׳¨׳›׳‘׳×.','נן¸','׳§׳©׳‘','focusFind',{mode:'mirage',totalQ:10}))
+
+games.push(g('aim-surfing','׳’׳׳™׳©׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳’׳׳™׳©׳”.','נ„','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'surfing',targets:10,duration:30}))
+games.push(g('aim-skateboarding','׳¡׳§׳™׳™׳˜׳‘׳•׳¨׳“','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳§׳™׳™׳˜׳‘׳•׳¨׳“.','נ›¹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'skateboarding',targets:10,duration:30}))
+
+games.push(g('typing-erp','׳”׳§׳׳“׳× ERP','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ERP.','נ“‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'erp',totalWords:5}))
+games.push(g('typing-crm','׳”׳§׳׳“׳× CRM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CRM.','נ‘¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'crm',totalWords:5}))
+
+games.push(g('seq-icos-fortyfour','׳¨׳¦׳£ ׳©׳©׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 64 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:64,speed:200,mode:'icosFortyFour'}))
+games.push(g('seq-icos-fortyfive','׳¨׳¦׳£ ׳©׳©׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 65 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:65,speed:200,mode:'icosFortyFive'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-22x22-5','Corsi 22x22 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 22x22.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:22}))
+games.push(g('corsi-22x22-6','Corsi 22x22 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 22x22.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:22}))
+
+games.push(g('flanker-erp','׳₪׳׳ ׳§׳¨ ERP','׳–׳”׳” ERP ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“‹','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'erp'}))
+games.push(g('flanker-crm','׳₪׳׳ ׳§׳¨ CRM','׳–׳”׳” CRM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ‘¥','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'crm'}))
+
+games.push(g('taskswitch-erp','ERP ׳׳• SCM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ERP ׳-SCM.','נ“‹','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'erp'}))
+games.push(g('taskswitch-crm','CRM ׳׳• SFA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CRM ׳-SFA.','נ‘¥','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'crm'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-erp','Go/No-Go ERP','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ ERP ׳׳¡׳•׳™׳׳™׳.','נ“‹','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'erp'}))
+games.push(g('gongo-crm','Go/No-Go CRM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ CRM ׳׳¡׳•׳™׳׳™׳.','נ‘¥','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'crm'}))
+
+games.push(g('stopsignal-erp','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ERP','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ ERP ׳׳¡׳•׳™׳.','נ“‹','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'erp'}))
+games.push(g('stopsignal-crm','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CRM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ CRM ׳׳¡׳•׳™׳.','נ‘¥','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'crm'}))
+
+games.push(g('keeptrack-erp','׳׳¢׳§׳‘ ERP','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'erp'}))
+games.push(g('keeptrack-crm','׳׳¢׳§׳‘ CRM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ‘¥','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'crm'}))
+
+games.push(g('mentrot-ambiguous-lissajous','׳׳™׳¡׳׳–\'׳• ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳™׳¡׳׳–\'׳• ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousLissajous'}))
+games.push(g('mentrot-impossible-klein','׳‘׳§׳‘׳•׳§ ׳§׳׳™׳™׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳‘׳§׳‘׳•׳§ ׳§׳׳™׳™׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleKlein'}))
+
+games.push(g('vissearch-capriccio','׳—׳™׳₪׳•׳© ׳§׳₪׳¨׳™׳¦\'׳™׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳₪׳¨׳™׳¦\'׳™׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'capriccio'}))
+games.push(g('vissearch-fantasia','׳—׳™׳₪׳•׳© ׳₪׳ ׳˜׳–׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳ ׳˜׳–׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'fantasia'}))
+
+games.push(g('compare-crescendo','׳”׳©׳•׳•׳׳× ׳§׳¨׳©׳ ׳“׳•','׳”׳©׳•׳•׳” ׳§׳¨׳©׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'crescendo',totalQ:10}))
+games.push(g('compare-decrescendo','׳”׳©׳•׳•׳׳× ׳“׳§׳¨׳©׳ ׳“׳•','׳”׳©׳•׳•׳” ׳“׳§׳¨׳©׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'decrescendo',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-chess-mate','׳׳˜ ׳©׳—׳׳˜','׳”׳‘׳ ׳׳˜ ׳‘׳©׳—׳׳˜ ׳׳₪׳™ ׳›׳׳׳™׳.','ג™ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'chessMate',totalQ:5}))
+games.push(g('logic-go-endgame','׳¡׳•׳£ ׳׳©׳—׳§ ׳’׳•','׳₪׳×׳•׳¨ ׳¡׳•׳£ ׳׳©׳—׳§ ׳’׳• ׳׳₪׳™ ׳›׳׳׳™׳.','ג«','׳׳•׳’׳™׳§׳”','logic',{mode:'goEndgame',totalQ:5}))
+
+games.push(g('count-axions','׳¡׳₪׳™׳¨׳× ׳׳§׳¡׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳§׳¡׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'axions',max:20,totalQ:10}))
+games.push(g('count-dilatons','׳¡׳₪׳™׳¨׳× ׳“׳™׳׳׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳“׳™׳׳׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'dilatons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-crescendo','׳×׳’׳•׳‘׳” ׳§׳¨׳©׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳§׳¨׳©׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'crescendo'}))
+
+// BULK ADDITION 38 ג€” Final Boss Wave
+games.push(g('math-proof','׳”׳•׳›׳—׳”','׳”׳•׳›׳— ׳׳©׳₪׳˜ ׳׳×׳׳˜׳™.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'proof',timePerQ:25,totalQ:4}))
+games.push(g('math-contradiction','׳¡׳×׳™׳¨׳”','׳׳¦׳ ׳¡׳×׳™׳¨׳” ׳׳•׳’׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'contradiction',timePerQ:25,totalQ:4}))
+games.push(g('math-induction','׳׳™׳ ׳“׳•׳§׳¦׳™׳”','׳”׳•׳›׳— ׳‘׳׳™׳ ׳“׳•׳§׳¦׳™׳” ׳׳×׳׳˜׳™׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'induction',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-erp-3','׳–׳™׳›׳¨׳•׳ ERP 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ ERP.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'erp'}))
+games.push(g('mem-erp-5','׳–׳™׳›׳¨׳•׳ ERP 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ ERP.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'erp'}))
+
+games.push(g('pattern-chaos','׳“׳₪׳•׳¡ ׳›׳׳•׳¡','׳”׳©׳׳ ׳¨׳¦׳£ ׳›׳׳•׳˜׳™.','נ€','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'chaos',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-order','׳“׳₪׳•׳¡ ׳¡׳“׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳“׳•׳¨.','נ“','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'order',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-oxymoron','׳׳•׳§׳¡׳™׳׳•׳¨׳•׳','׳–׳”׳” ׳׳•׳§׳¡׳™׳׳•׳¨׳•׳ ׳‘׳©׳₪׳”.','נ”„','׳©׳₪׳”','word',{mode:'oxymoron',totalQ:8}))
+games.push(g('word-zeugma','׳–׳•׳’׳׳”','׳–׳”׳” ׳–׳•׳’׳׳” ׳‘׳©׳₪׳”.','נ”—','׳©׳₪׳”','word',{mode:'zeugma',totalQ:8}))
+
+games.push(g('focus-aurora','׳–׳•׳”׳¨ ׳§׳•׳˜׳‘׳™','׳–׳”׳” ׳–׳•׳”׳¨ ׳§׳•׳˜׳‘׳™.','נ','׳§׳©׳‘','focusFind',{mode:'aurora',totalQ:10}))
+games.push(g('focus-supernova','׳¡׳•׳₪׳¨׳ ׳•׳‘׳”','׳–׳”׳” ׳¡׳•׳₪׳¨׳ ׳•׳‘׳”.','ג­','׳§׳©׳‘','focusFind',{mode:'supernova',totalQ:10}))
+
+games.push(g('aim-snowboarding','׳¡׳ ׳•׳‘׳•׳¨׳“','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳ ׳•׳‘׳•׳¨׳“.','נ‚','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'snowboarding',targets:10,duration:30}))
+games.push(g('aim-skiing','׳¡׳§׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳§׳™.','ג›·ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'skiing',targets:10,duration:30}))
+
+games.push(g('typing-scm','׳”׳§׳׳“׳× SCM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SCM.','נ“¦','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'scm',totalWords:5}))
+games.push(g('typing-sfa','׳”׳§׳׳“׳× SFA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SFA.','נ“±','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'sfa',totalWords:5}))
+
+games.push(g('seq-icos-fortysix','׳¨׳¦׳£ ׳©׳™׳©׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 66 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:66,speed:200,mode:'icosFortySix'}))
+games.push(g('seq-icos-fortyseven','׳¨׳¦׳£ ׳©׳™׳©׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 67 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:67,speed:200,mode:'icosFortySeven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-22x22-7','Corsi 22x22 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 22x22.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:22}))
+games.push(g('corsi-22x22-8','Corsi 22x22 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 22x22.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:22}))
+
+games.push(g('flanker-scm','׳₪׳׳ ׳§׳¨ SCM','׳–׳”׳” SCM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“¦','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'scm'}))
+games.push(g('flanker-sfa','׳₪׳׳ ׳§׳¨ SFA','׳–׳”׳” SFA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“±','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'sfa'}))
+
+games.push(g('taskswitch-scm','SCM ׳׳• SRM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SCM ׳-SRM.','נ“¦','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'scm'}))
+games.push(g('taskswitch-sfa','SFA ׳׳• CRM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SFA ׳-CRM.','נ“±','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'sfa'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-scm','Go/No-Go SCM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SCM ׳׳¡׳•׳™׳׳™׳.','נ“¦','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'scm'}))
+games.push(g('gongo-sfa','Go/No-Go SFA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SFA ׳׳¡׳•׳™׳׳™׳.','נ“±','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'sfa'}))
+
+games.push(g('stopsignal-scm','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SCM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SCM ׳׳¡׳•׳™׳.','נ“¦','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'scm'}))
+games.push(g('stopsignal-sfa','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SFA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SFA ׳׳¡׳•׳™׳.','נ“±','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'sfa'}))
+
+games.push(g('keeptrack-scm','׳׳¢׳§׳‘ SCM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'scm'}))
+games.push(g('keeptrack-sfa','׳׳¢׳§׳‘ SFA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“±','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'sfa'}))
+
+games.push(g('mentrot-ambiguous-poincare','׳₪׳•׳׳ ׳§׳¨׳” ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳•׳׳ ׳§׳¨׳” ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPoincare'}))
+games.push(g('mentrot-impossible-riemann','׳¨׳™׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳¨׳™׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleRiemann'}))
+
+games.push(g('vissearch-chaconne','׳—׳™׳₪׳•׳© ׳©׳׳§׳•׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳©׳׳§׳•׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'chaconne'}))
+games.push(g('vissearch-ricercar','׳—׳™׳₪׳•׳© ׳¨׳™׳¦\'׳¨׳§׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳™׳¦\'׳¨׳§׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'ricercar'}))
+
+games.push(g('compare-staccato','׳”׳©׳•׳•׳׳× ׳¡׳˜׳§׳˜׳•','׳”׳©׳•׳•׳” ׳¡׳˜׳§׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'staccato',totalQ:10}))
+games.push(g('compare-legato','׳”׳©׳•׳•׳׳× ׳׳’׳˜׳•','׳”׳©׳•׳•׳” ׳׳’׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'legato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-bridge','׳’׳©׳¨','׳‘׳ ׳” ׳’׳©׳¨ ׳׳₪׳™ ׳›׳׳׳™׳.','נ‰','׳׳•׳’׳™׳§׳”','logic',{mode:'bridge',totalQ:5}))
+games.push(g('logic-dam','׳¡׳›׳¨','׳‘׳ ׳” ׳¡׳›׳¨ ׳׳₪׳™ ׳›׳׳׳™׳.','נ§','׳׳•׳’׳™׳§׳”','logic',{mode:'dam',totalQ:5}))
+
+games.push(g('count-photons','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'photons',max:20,totalQ:10}))
+games.push(g('count-phonons','׳¡׳₪׳™׳¨׳× ׳₪׳•׳ ׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳•׳ ׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','נ”','׳§׳©׳‘','counting',{mode:'phonons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-staccato','׳×׳’׳•׳‘׳” ׳¡׳˜׳§׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¡׳˜׳§׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'staccato'}))
+
+// BULK ADDITION 39 ג€” Omega Wave
+games.push(g('math-deduction','׳“׳“׳•׳§׳¦׳™׳”','׳—׳©׳‘ ׳“׳“׳•׳§׳¦׳™׳•׳× ׳׳•׳’׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'deduction',timePerQ:25,totalQ:4}))
+games.push(g('math-abduction','׳׳‘׳“׳•׳§׳¦׳™׳”','׳—׳©׳‘ ׳׳‘׳“׳•׳§׳¦׳™׳•׳× ׳׳•׳’׳™׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'abduction',timePerQ:25,totalQ:4}))
+games.push(g('math-reduction','׳¨׳“׳•׳§׳¦׳™׳”','׳—׳©׳‘ ׳¨׳“׳•׳§׳¦׳™׳•׳× ׳׳×׳׳˜׳™׳•׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'reduction',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-scm-3','׳–׳™׳›׳¨׳•׳ SCM 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ SCM.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'scm'}))
+games.push(g('mem-scm-5','׳–׳™׳›׳¨׳•׳ SCM 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ SCM.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'scm'}))
+
+games.push(g('pattern-golden','׳“׳₪׳•׳¡ ׳–׳”׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳”׳™׳—׳¡ ׳”׳–׳”׳•׳‘.','ג­','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'golden',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-silver','׳“׳₪׳•׳¡ ׳›׳¡׳£','׳”׳©׳׳ ׳¨׳¦׳£ ׳”׳™׳—׳¡ ׳”׳›׳¡׳•׳£.','נ¥ˆ','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'silver',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-alliteration','׳׳׳™׳˜׳¨׳¦׳™׳”','׳–׳”׳” ׳׳׳™׳˜׳¨׳¦׳™׳” ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'alliteration',totalQ:8}))
+games.push(g('word-assonance','׳׳¡׳•׳ ׳ ׳¡','׳–׳”׳” ׳׳¡׳•׳ ׳ ׳¡ ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'assonance',totalQ:8}))
+
+games.push(g('focus-nebula','׳¢׳¨׳₪׳™׳׳™׳×','׳–׳”׳” ׳¢׳¨׳₪׳™׳׳™׳×.','נ','׳§׳©׳‘','focusFind',{mode:'nebula',totalQ:10}))
+games.push(g('focus-pulsar','׳₪׳•׳׳¡׳¨','׳–׳”׳” ׳₪׳•׳׳¡׳¨.','ג­','׳§׳©׳‘','focusFind',{mode:'pulsar',totalQ:10}))
+
+games.push(g('aim-curling','׳§׳™׳¨׳׳™׳ ׳’','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳™׳¨׳׳™׳ ׳’.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'curling',targets:10,duration:30}))
+games.push(g('aim-lacrosse','׳׳§׳¨׳•׳¡','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳§׳¨׳•׳¡.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'lacrosse',targets:10,duration:30}))
+
+games.push(g('typing-srm','׳”׳§׳׳“׳× SRM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SRM.','נ“¦','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'srm',totalWords:5}))
+games.push(g('typing-eam','׳”׳§׳׳“׳× EAM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ EAM.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'eam',totalWords:5}))
+
+games.push(g('seq-icos-fortyeight','׳¨׳¦׳£ ׳©׳™׳©׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 68 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:68,speed:200,mode:'icosFortyEight'}))
+games.push(g('seq-icos-fortynine','׳¨׳¦׳£ ׳©׳™׳©׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 69 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:69,speed:200,mode:'icosFortyNine'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-23x23-5','Corsi 23x23 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 23x23.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:23}))
+games.push(g('corsi-23x23-6','Corsi 23x23 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 23x23.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:23}))
+
+games.push(g('flanker-srm','׳₪׳׳ ׳§׳¨ SRM','׳–׳”׳” SRM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“¦','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'srm'}))
+games.push(g('flanker-eam','׳₪׳׳ ׳§׳¨ EAM','׳–׳”׳” EAM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'eam'}))
+
+games.push(g('taskswitch-srm','SRM ׳׳• MRO','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SRM ׳-MRO.','נ“¦','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'srm'}))
+games.push(g('taskswitch-eam','EAM ׳׳• CMMS','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ EAM ׳-CMMS.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'eam'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-srm','Go/No-Go SRM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SRM ׳׳¡׳•׳™׳׳™׳.','נ“¦','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'srm'}))
+games.push(g('gongo-eam','Go/No-Go EAM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ EAM ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'eam'}))
+
+games.push(g('stopsignal-srm','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SRM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SRM ׳׳¡׳•׳™׳.','נ“¦','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'srm'}))
+games.push(g('stopsignal-eam','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ EAM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ EAM ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'eam'}))
+
+games.push(g('keeptrack-srm','׳׳¢׳§׳‘ SRM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'srm'}))
+games.push(g('keeptrack-eam','׳׳¢׳§׳‘ EAM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'eam'}))
+
+games.push(g('mentrot-ambiguous-lorentz','׳׳•׳¨׳ ׳¥ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳•׳¨׳ ׳¥ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousLorentz'}))
+games.push(g('mentrot-impossible-minkowski','׳׳™׳ ׳§׳•׳‘׳¡׳§׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳™׳ ׳§׳•׳‘׳¡׳§׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleMinkowski'}))
+
+games.push(g('vissearch-rhapsody','׳—׳™׳₪׳•׳© ׳¨׳₪׳¡׳•׳“׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳₪׳¡׳•׳“׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'rhapsody'}))
+games.push(g('vissearch-symphony','׳—׳™׳₪׳•׳© ׳¡׳™׳׳₪׳•׳ ׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳™׳׳₪׳•׳ ׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'symphony'}))
+
+games.push(g('compare-accent','׳”׳©׳•׳•׳׳× ׳׳§׳¡׳ ׳˜','׳”׳©׳•׳•׳” ׳׳§׳¡׳ ׳˜ ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'accent',totalQ:10}))
+games.push(g('compare-marcato','׳”׳©׳•׳•׳׳× ׳׳¨׳§׳˜׳•','׳”׳©׳•׳•׳” ׳׳¨׳§׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'marcato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-pyramid','׳₪׳™׳¨׳׳™׳“׳”','׳‘׳ ׳” ׳₪׳™׳¨׳׳™׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ”÷','׳׳•׳’׳™׳§׳”','logic',{mode:'pyramid',totalQ:5}))
+games.push(g('logic-sphinx','׳¡׳₪׳™׳ ׳§׳¡','׳₪׳×׳•׳¨ ׳—׳™׳“׳× ׳¡׳₪׳™׳ ׳§׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ¦','׳׳•׳’׳™׳§׳”','logic',{mode:'sphinx',totalQ:5}))
+
+games.push(g('count-neutrinos','׳¡׳₪׳™׳¨׳× ׳ ׳™׳™׳˜׳¨׳™׳ ׳•׳¡','׳¡׳₪׳•׳¨ ׳ ׳™׳™׳˜׳¨׳™׳ ׳•׳¡ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'neutrinos',max:20,totalQ:10}))
+games.push(g('count-wimps','׳¡׳₪׳™׳¨׳× WIMP','׳¡׳₪׳•׳¨ WIMP ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'wimps',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-accent','׳×׳’׳•׳‘׳” ׳׳§׳¡׳ ׳˜','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳§׳¡׳ ׳˜ ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'accent'}))
+
+// BULK ADDITION 40 ג€” Grand Finale Wave
+games.push(g('math-synthesis','׳¡׳™׳ ׳×׳–׳”','׳¡׳™׳ ׳×׳– ׳¨׳¢׳™׳•׳ ׳•׳× ׳׳×׳׳˜׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'synthesis',timePerQ:25,totalQ:4}))
+games.push(g('math-analysis','׳׳ ׳׳™׳–׳”','׳‘׳¦׳¢ ׳׳ ׳׳™׳–׳” ׳׳×׳׳˜׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'analysis',timePerQ:25,totalQ:4}))
+games.push(g('math-evaluation','׳”׳¢׳¨׳›׳”','׳”׳¢׳¨׳ ׳‘׳¢׳™׳•׳× ׳׳×׳׳˜׳™׳•׳× ׳׳•׳¨׳›׳‘׳•׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'evaluation',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-srm-3','׳–׳™׳›׳¨׳•׳ SRM 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ SRM.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'srm'}))
+games.push(g('mem-srm-5','׳–׳™׳›׳¨׳•׳ SRM 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ SRM.','נ“¦','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'srm'}))
+
+games.push(g('pattern-platinum','׳“׳₪׳•׳¡ ׳₪׳׳˜׳™׳ ׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳”׳™׳—׳¡ ׳”׳₪׳׳˜׳™׳ ׳™.','נ¥‡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'platinum',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-bronze','׳“׳₪׳•׳¡ ׳׳¨׳“','׳”׳©׳׳ ׳¨׳¦׳£ ׳”׳™׳—׳¡ ׳”׳׳¨׳“׳™.','נ¥‰','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'bronze',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-hyperbole','׳”׳™׳₪׳¨׳‘׳•׳׳”','׳–׳”׳” ׳”׳™׳₪׳¨׳‘׳•׳׳” ׳‘׳©׳₪׳”.','נ“¢','׳©׳₪׳”','word',{mode:'hyperbole',totalQ:8}))
+games.push(g('word-litotes','׳׳™׳˜׳•׳˜׳¡','׳–׳”׳” ׳׳™׳˜׳•׳˜׳¡ ׳‘׳©׳₪׳”.','נ”‡','׳©׳₪׳”','word',{mode:'litotes',totalQ:8}))
+
+games.push(g('focus-quasar','׳§׳•׳•׳׳–׳¨','׳–׳”׳” ׳§׳•׳•׳׳–׳¨.','ג­','׳§׳©׳‘','focusFind',{mode:'quasar',totalQ:10}))
+games.push(g('focus-blazar','׳‘׳׳–׳¨','׳–׳”׳” ׳‘׳׳–׳¨.','נ','׳§׳©׳‘','focusFind',{mode:'blazar',totalQ:10}))
+
+games.push(g('aim-handball','׳”׳׳ ׳“׳‘׳•׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳”׳׳ ׳“׳‘׳•׳.','נ₪¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'handball',targets:10,duration:30}))
+games.push(g('aim-hockey','׳”׳•׳§׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳”׳•׳§׳™.','נ’','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'hockey',targets:10,duration:30}))
+
+games.push(g('typing-mro','׳”׳§׳׳“׳× MRO','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ MRO.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'mro',totalWords:5}))
+games.push(g('typing-cmms','׳”׳§׳׳“׳× CMMS','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CMMS.','נ“‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cmms',totalWords:5}))
+
+games.push(g('seq-icos-fifty','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 70 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:70,speed:200,mode:'icosFifty'}))
+games.push(g('seq-icos-fiftyone','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 71 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:71,speed:200,mode:'icosFiftyOne'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-23x23-7','Corsi 23x23 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 23x23.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:23}))
+games.push(g('corsi-23x23-8','Corsi 23x23 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 23x23.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:23}))
+
+games.push(g('flanker-mro','׳₪׳׳ ׳§׳¨ MRO','׳–׳”׳” MRO ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'mro'}))
+games.push(g('flanker-cmms','׳₪׳׳ ׳§׳¨ CMMS','׳–׳”׳” CMMS ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“‹','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cmms'}))
+
+games.push(g('taskswitch-mro','MRO ׳׳• FSM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ MRO ׳-FSM.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'mro'}))
+games.push(g('taskswitch-cmms','CMMS ׳׳• EAM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CMMS ׳-EAM.','נ“‹','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cmms'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-mro','Go/No-Go MRO','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ MRO ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'mro'}))
+games.push(g('gongo-cmms','Go/No-Go CMMS','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ CMMS ׳׳¡׳•׳™׳׳™׳.','נ“‹','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cmms'}))
+
+games.push(g('stopsignal-mro','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ MRO','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ MRO ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'mro'}))
+games.push(g('stopsignal-cmms','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CMMS','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ CMMS ׳׳¡׳•׳™׳.','נ“‹','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cmms'}))
+
+games.push(g('keeptrack-mro','׳׳¢׳§׳‘ MRO','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'mro'}))
+games.push(g('keeptrack-cmms','׳׳¢׳§׳‘ CMMS','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“‹','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cmms'}))
+
+games.push(g('mentrot-ambiguous-schwarzschild','׳©׳•׳•׳¨׳¦׳©׳™׳׳“ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳©׳•׳•׳¨׳¦׳©׳™׳׳“ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousSchwarzschild'}))
+games.push(g('mentrot-impossible-kerr','׳§׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳§׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleKerr'}))
+
+games.push(g('vissearch-sonata','׳—׳™׳₪׳•׳© ׳¡׳•׳ ׳˜׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳•׳ ׳˜׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'sonata'}))
+games.push(g('vissearch-concerto','׳—׳™׳₪׳•׳© ׳§׳•׳ ׳¦\'׳¨׳˜׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳•׳ ׳¦\'׳¨׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'concerto'}))
+
+games.push(g('compare-tenuto','׳”׳©׳•׳•׳׳× ׳˜׳ ׳•׳˜׳•','׳”׳©׳•׳•׳” ׳˜׳ ׳•׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'tenuto',totalQ:10}))
+games.push(g('compare-sforzando','׳”׳©׳•׳•׳׳× ׳¡׳₪׳•׳¨׳¦׳׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¡׳₪׳•׳¨׳¦׳׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'sforzando',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-colosseum','׳§׳•׳׳•׳¡׳™׳׳•׳','׳‘׳ ׳” ׳§׳•׳׳•׳¡׳™׳׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'colosseum',totalQ:5}))
+games.push(g('logic-taj-mahal','׳˜׳׳’\' ׳׳”׳','׳‘׳ ׳” ׳˜׳׳’\' ׳׳”׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ•','׳׳•׳’׳™׳§׳”','logic',{mode:'tajMahal',totalQ:5}))
+
+games.push(g('count-gluons','׳¡׳₪׳™׳¨׳× ׳’׳׳•׳׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳’׳׳•׳׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gluons',max:20,totalQ:10}))
+games.push(g('count-mesons','׳¡׳₪׳™׳¨׳× ׳׳–׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳–׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'mesons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-tenuto','׳×׳’׳•׳‘׳” ׳˜׳ ׳•׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳˜׳ ׳•׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'tenuto'}))
+
+// BULK ADDITION 41 ג€” True Final Wave
+games.push(g('math-topology','׳˜׳•׳₪׳•׳׳•׳’׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳•׳₪׳•׳׳•׳’׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'topology',timePerQ:25,totalQ:4}))
+games.push(g('math-geometry','׳’׳™׳׳•׳׳˜׳¨׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳׳×׳§׳“׳׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'geometry',timePerQ:25,totalQ:4}))
+games.push(g('math-algebra','׳׳׳’׳‘׳¨׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳׳’׳‘׳¨׳” ׳׳×׳§׳“׳׳•׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'algebra',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-mro-3','׳–׳™׳›׳¨׳•׳ MRO 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ MRO.','נ”§','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'mro'}))
+games.push(g('mem-mro-5','׳–׳™׳›׳¨׳•׳ MRO 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ MRO.','נ”§','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'mro'}))
+
+games.push(g('pattern-torus','׳“׳₪׳•׳¡ ׳˜׳•׳¨׳•׳¡','׳”׳©׳׳ ׳¨׳¦׳£ ׳˜׳•׳¨׳•׳¡.','נ©','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'torus',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-sphere','׳“׳₪׳•׳¡ ׳›׳“׳•׳¨','׳”׳©׳׳ ׳¨׳¦׳£ ׳›׳“׳•׳¨.','ג×','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'sphere',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-cliche','׳§׳׳™׳©׳”','׳–׳”׳” ׳§׳׳™׳©׳” ׳‘׳©׳₪׳”.','נ”„','׳©׳₪׳”','word',{mode:'cliche',totalQ:8}))
+games.push(g('word-euphemism','׳׳•׳₪׳׳™׳–׳','׳–׳”׳” ׳׳•׳₪׳׳™׳–׳ ׳‘׳©׳₪׳”.','נ₪«','׳©׳₪׳”','word',{mode:'euphemism',totalQ:8}))
+
+games.push(g('focus-magnetar','׳׳’׳ ׳˜׳׳¨','׳–׳”׳” ׳׳’׳ ׳˜׳׳¨.','נ§²','׳§׳©׳‘','focusFind',{mode:'magnetar',totalQ:10}))
+games.push(g('focus-white-hole','׳—׳•׳¨ ׳׳‘׳','׳–׳”׳” ׳—׳•׳¨ ׳׳‘׳.','ג×','׳§׳©׳‘','focusFind',{mode:'whiteHole',totalQ:10}))
+
+games.push(g('aim-rowing','׳—׳×׳™׳¨׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳—׳×׳™׳¨׳”.','נ£','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'rowing',targets:10,duration:30}))
+games.push(g('aim-cycling','׳¨׳›׳™׳‘׳× ׳׳•׳₪׳ ׳™׳™׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¨׳›׳™׳‘׳× ׳׳•׳₪׳ ׳™׳™׳.','נ´','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'cycling',targets:10,duration:30}))
+
+games.push(g('typing-fsm','׳”׳§׳׳“׳× FSM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ FSM.','ג™ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'fsm',totalWords:5}))
+games.push(g('typing-bim','׳”׳§׳׳“׳× BIM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ BIM.','נ—ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'bim',totalWords:5}))
+
+games.push(g('seq-icos-fiftytwo','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 72 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:72,speed:200,mode:'icosFiftyTwo'}))
+games.push(g('seq-icos-fiftythree','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 73 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:73,speed:200,mode:'icosFiftyThree'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-24x24-5','Corsi 24x24 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 24x24.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:24}))
+games.push(g('corsi-24x24-6','Corsi 24x24 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 24x24.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:24}))
+
+games.push(g('flanker-fsm','׳₪׳׳ ׳§׳¨ FSM','׳–׳”׳” FSM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג™ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'fsm'}))
+games.push(g('flanker-bim','׳₪׳׳ ׳§׳¨ BIM','׳–׳”׳” BIM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ—ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'bim'}))
+
+games.push(g('taskswitch-fsm','FSM ׳׳• DFA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ FSM ׳-DFA.','ג™ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'fsm'}))
+games.push(g('taskswitch-bim','BIM ׳׳• CAD','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ BIM ׳-CAD.','נ—ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'bim'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-fsm','Go/No-Go FSM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ FSM ׳׳¡׳•׳™׳׳™׳.','ג™ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'fsm'}))
+games.push(g('gongo-bim','Go/No-Go BIM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ BIM ׳׳¡׳•׳™׳׳™׳.','נ—ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'bim'}))
+
+games.push(g('stopsignal-fsm','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ FSM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ FSM ׳׳¡׳•׳™׳.','ג™ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'fsm'}))
+games.push(g('stopsignal-bim','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ BIM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ BIM ׳׳¡׳•׳™׳.','נ—ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'bim'}))
+
+games.push(g('keeptrack-fsm','׳׳¢׳§׳‘ FSM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'fsm'}))
+games.push(g('keeptrack-bim','׳׳¢׳§׳‘ BIM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ—ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'bim'}))
+
+games.push(g('mentrot-ambiguous-newman','׳ ׳™׳•׳׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳ ׳™׳•׳׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousNewman'}))
+games.push(g('mentrot-impossible-einstein','׳׳™׳™׳ ׳©׳˜׳™׳™׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳™׳™׳ ׳©׳˜׳™׳™׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleEinstein'}))
+
+games.push(g('vissearch-etude','׳—׳™׳₪׳•׳© ׳׳×׳™׳•׳“','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳×׳™׳•׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'etude'}))
+games.push(g('vissearch-suite','׳—׳™׳₪׳•׳© ׳¡׳•׳•׳™׳˜׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳•׳•׳™׳˜׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'suite'}))
+
+games.push(g('compare-adagio','׳”׳©׳•׳•׳׳× ׳׳“׳׳’\'׳™׳•','׳”׳©׳•׳•׳” ׳׳“׳׳’\'׳™׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'adagio',totalQ:10}))
+games.push(g('compare-andante','׳”׳©׳•׳•׳׳× ׳׳ ׳“׳ ׳˜׳”','׳”׳©׳•׳•׳” ׳׳ ׳“׳ ׳˜׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'andante',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-parthenon','׳₪׳¨׳×׳ ׳•׳','׳‘׳ ׳” ׳₪׳¨׳×׳ ׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'parthenon',totalQ:5}))
+games.push(g('logic-hanging-gardens','׳’׳ ׳™ ׳×׳׳•׳™׳™׳','׳‘׳ ׳” ׳’׳ ׳™׳ ׳×׳׳•׳™׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ¿','׳׳•׳’׳™׳§׳”','logic',{mode:'hangingGardens',totalQ:5}))
+
+games.push(g('count-inflatons','׳¡׳₪׳™׳¨׳× ׳׳™׳ ׳₪׳׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳™׳ ׳₪׳׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'inflatons',max:20,totalQ:10}))
+games.push(g('count-curvons','׳¡׳₪׳™׳¨׳× ׳§׳¨׳‘׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳§׳¨׳‘׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'curvons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-adagio','׳×׳’׳•׳‘׳” ׳׳“׳׳’\'׳™׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳“׳׳’\'׳™׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'adagio'}))
+
+// BULK ADDITION 42 ג€” Ultra Wave
+games.push(g('math-calculus','׳—׳©׳‘׳•׳ ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳—׳©׳‘׳•׳ ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'calculus',timePerQ:25,totalQ:4}))
+games.push(g('math-probability','׳”׳¡׳×׳‘׳¨׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳”׳¡׳×׳‘׳¨׳•׳× ׳׳×׳§׳“׳׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'probability',timePerQ:25,totalQ:4}))
+games.push(g('math-statistics','׳¡׳˜׳˜׳™׳¡׳˜׳™׳§׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¡׳˜׳˜׳™׳¡׳˜׳™׳§׳”.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'statistics',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-fsm-3','׳–׳™׳›׳¨׳•׳ FSM 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ FSM.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'fsm'}))
+games.push(g('mem-fsm-5','׳–׳™׳›׳¨׳•׳ FSM 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ FSM.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'fsm'}))
+
+games.push(g('pattern-cube','׳“׳₪׳•׳¡ ׳§׳•׳‘׳™׳”','׳”׳©׳׳ ׳¨׳¦׳£ ׳§׳•׳‘׳™׳”.','נ²','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'cube',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-tetrahedron','׳“׳₪׳•׳¡ ׳˜׳˜׳¨׳׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳˜׳˜׳¨׳׳”׳“׳¨׳•׳.','נ”÷','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'tetrahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-epigram','׳׳₪׳™׳’׳¨׳׳”','׳–׳”׳” ׳׳₪׳™׳’׳¨׳׳” ׳‘׳©׳₪׳”.','ג¨','׳©׳₪׳”','word',{mode:'epigram',totalQ:8}))
+games.push(g('word-aphorism','׳׳₪׳•׳¨׳™׳–׳','׳–׳”׳” ׳׳₪׳•׳¨׳™׳–׳ ׳‘׳©׳₪׳”.','נ’¡','׳©׳₪׳”','word',{mode:'aphorism',totalQ:8}))
+
+games.push(g('focus-gamma-ray','׳§׳¨׳ ׳™ ׳’׳׳','׳–׳”׳” ׳§׳¨׳ ׳™ ׳’׳׳.','ג˜¢ן¸','׳§׳©׳‘','focusFind',{mode:'gammaRay',totalQ:10}))
+games.push(g('focus-cosmic-ray','׳§׳¨׳ ׳™׳™׳ ׳§׳•׳¡׳׳™׳•׳×','׳–׳”׳” ׳§׳¨׳ ׳™׳™׳ ׳§׳•׳¡׳׳™׳•׳×.','נ','׳§׳©׳‘','focusFind',{mode:'cosmicRay',totalQ:10}))
+
+games.push(g('aim-polo','׳₪׳•׳׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳₪׳•׳׳•.','נ‡','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'polo',targets:10,duration:30}))
+games.push(g('aim-rugby','׳¨׳׳’׳‘׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¨׳׳’׳‘׳™.','נ‰','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'rugby',targets:10,duration:30}))
+
+games.push(g('typing-dfa','׳”׳§׳׳“׳× DFA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ DFA.','ג™ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'dfa',totalWords:5}))
+games.push(g('typing-nfa','׳”׳§׳׳“׳× NFA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ NFA.','נ”—','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'nfa',totalWords:5}))
+
+games.push(g('seq-icos-fiftyfour','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 74 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:74,speed:200,mode:'icosFiftyFour'}))
+games.push(g('seq-icos-fiftyfive','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 75 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:75,speed:200,mode:'icosFiftyFive'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-24x24-7','Corsi 24x24 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 24x24.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:24}))
+games.push(g('corsi-24x24-8','Corsi 24x24 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 24x24.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:24}))
+
+games.push(g('flanker-dfa','׳₪׳׳ ׳§׳¨ DFA','׳–׳”׳” DFA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','ג™ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'dfa'}))
+games.push(g('flanker-nfa','׳₪׳׳ ׳§׳¨ NFA','׳–׳”׳” NFA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”—','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'nfa'}))
+
+games.push(g('taskswitch-dfa','DFA ׳׳• PDA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ DFA ׳-PDA.','ג™ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'dfa'}))
+games.push(g('taskswitch-nfa','NFA ׳׳• DFA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ NFA ׳-DFA.','נ”—','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'nfa'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-dfa','Go/No-Go DFA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ DFA ׳׳¡׳•׳™׳׳™׳.','ג™ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'dfa'}))
+games.push(g('gongo-nfa','Go/No-Go NFA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ NFA ׳׳¡׳•׳™׳׳™׳.','נ”—','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'nfa'}))
+
+games.push(g('stopsignal-dfa','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ DFA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ DFA ׳׳¡׳•׳™׳.','ג™ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'dfa'}))
+games.push(g('stopsignal-nfa','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ NFA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ NFA ׳׳¡׳•׳™׳.','נ”—','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'nfa'}))
+
+games.push(g('keeptrack-dfa','׳׳¢׳§׳‘ DFA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'dfa'}))
+games.push(g('keeptrack-nfa','׳׳¢׳§׳‘ NFA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”—','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'nfa'}))
+
+games.push(g('mentrot-ambiguous-hawking','׳”׳•׳§׳™׳ ׳’ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳”׳•׳§׳™׳ ׳’ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousHawking'}))
+games.push(g('mentrot-impossible-maxwell','׳׳§׳¡׳•׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳§׳¡׳•׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleMaxwell'}))
+
+games.push(g('vissearch-nocturne','׳—׳™׳₪׳•׳© ׳ ׳•׳§׳˜׳•׳¨׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳ ׳•׳§׳˜׳•׳¨׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'nocturne'}))
+games.push(g('vissearch-prelude','׳—׳™׳₪׳•׳© ׳₪׳¨׳׳•׳“','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳¨׳׳•׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'prelude'}))
+
+games.push(g('compare-vivace','׳”׳©׳•׳•׳׳× ׳•׳™׳•׳•׳׳¦׳”','׳”׳©׳•׳•׳” ׳•׳™׳•׳•׳׳¦׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'vivace',totalQ:10}))
+games.push(g('compare-allegro','׳”׳©׳•׳•׳׳× ׳׳׳’׳¨׳•','׳”׳©׳•׳•׳” ׳׳׳’׳¨׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'allegro',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-great-wall','׳—׳•׳׳” ׳¡׳™׳ ׳™׳×','׳‘׳ ׳” ׳—׳•׳׳” ׳¡׳™׳ ׳™׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ§±','׳׳•׳’׳™׳§׳”','logic',{mode:'greatWall',totalQ:5}))
+games.push(g('logic-petra','׳₪׳˜׳¨׳”','׳‘׳ ׳” ׳₪׳˜׳¨׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'petra',totalQ:5}))
+
+games.push(g('count-moduli','׳¡׳₪׳™׳¨׳× ׳׳•׳“׳•׳׳™','׳¡׳₪׳•׳¨ ׳׳•׳“׳•׳׳™ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'moduli',max:20,totalQ:10}))
+games.push(g('count-tachyon','׳¡׳₪׳™׳¨׳× ׳˜׳›׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳˜׳›׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'tachyons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-vivace','׳×׳’׳•׳‘׳” ׳•׳™׳•׳•׳׳¦׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳•׳™׳•׳•׳׳¦׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'vivace'}))
+
+// BULK ADDITION 43 ג€” Mega Wave
+games.push(g('math-trigonometry','׳˜׳¨׳™׳’׳•׳ ׳•׳׳˜׳¨׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳¨׳™׳’׳•׳ ׳•׳׳˜׳¨׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'trigonometry',timePerQ:25,totalQ:4}))
+games.push(g('math-linear-algebra','׳׳׳’׳‘׳¨׳” ׳׳™׳ ׳™׳׳¨׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳׳’׳‘׳¨׳” ׳׳™׳ ׳™׳׳¨׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'linearAlgebra',timePerQ:25,totalQ:4}))
+games.push(g('math-differential-equations','׳׳©׳•׳•׳׳•׳× ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳•׳×','׳—׳©׳‘ ׳׳©׳•׳•׳׳•׳× ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳•׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'differentialEquations',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-dfa-3','׳–׳™׳›׳¨׳•׳ DFA 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ DFA.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'dfa'}))
+games.push(g('mem-dfa-5','׳–׳™׳›׳¨׳•׳ DFA 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ DFA.','ג™ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'dfa'}))
+
+games.push(g('pattern-octahedron','׳“׳₪׳•׳¡ ׳׳•׳§׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳•׳§׳˜׳”׳“׳¨׳•׳.','נ’','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'octahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-dodecahedron','׳“׳₪׳•׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'dodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-parable','׳׳©׳','׳–׳”׳” ׳׳©׳ ׳‘׳©׳₪׳”.','נ•ן¸','׳©׳₪׳”','word',{mode:'parable',totalQ:8}))
+games.push(g('word-fable','׳׳’׳“׳”','׳–׳”׳” ׳׳’׳“׳” ׳‘׳©׳₪׳”.','נ¦','׳©׳₪׳”','word',{mode:'fable',totalQ:8}))
+
+games.push(g('focus-dark-matter','׳—׳•׳׳¨ ׳׳₪׳','׳–׳”׳” ׳—׳•׳׳¨ ׳׳₪׳.','ג«','׳§׳©׳‘','focusFind',{mode:'darkMatter',totalQ:10}))
+games.push(g('focus-dark-energy','׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳”','׳–׳”׳” ׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳”.','ג«','׳§׳©׳‘','focusFind',{mode:'darkEnergy',totalQ:10}))
+
+games.push(g('aim-boxing','׳׳’׳¨׳•׳£','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳’׳¨׳•׳£.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'boxing',targets:10,duration:30}))
+games.push(g('aim-wrestling','׳”׳™׳׳‘׳§׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳”׳™׳׳‘׳§׳•׳×.','נ₪¼','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'wrestling',targets:10,duration:30}))
+
+games.push(g('typing-pda','׳”׳§׳׳“׳× PDA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ PDA.','נ“±','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'pda',totalWords:5}))
+games.push(g('typing-tm','׳”׳§׳׳“׳× TM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Turing Machine.','נ§ ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'tm',totalWords:5}))
+
+games.push(g('seq-icos-fiftysix','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 76 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:76,speed:200,mode:'icosFiftySix'}))
+games.push(g('seq-icos-fiftyseven','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 77 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:77,speed:200,mode:'icosFiftySeven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-25x25-5','Corsi 25x25 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 25x25.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:25}))
+games.push(g('corsi-25x25-6','Corsi 25x25 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 25x25.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:25}))
+
+games.push(g('flanker-pda','׳₪׳׳ ׳§׳¨ PDA','׳–׳”׳” PDA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“±','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'pda'}))
+games.push(g('flanker-tm','׳₪׳׳ ׳§׳¨ TM','׳–׳”׳” TM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§ ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'tm'}))
+
+games.push(g('taskswitch-pda','PDA ׳׳• DPDA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ PDA ׳-DPDA.','נ“±','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'pda'}))
+games.push(g('taskswitch-tm','TM ׳׳• LBA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ TM ׳-LBA.','נ§ ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'tm'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-pda','Go/No-Go PDA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ PDA ׳׳¡׳•׳™׳׳™׳.','נ“±','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'pda'}))
+games.push(g('gongo-tm','Go/No-Go TM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ TM ׳׳¡׳•׳™׳׳™׳.','נ§ ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'tm'}))
+
+games.push(g('stopsignal-pda','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ PDA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ PDA ׳׳¡׳•׳™׳.','נ“±','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'pda'}))
+games.push(g('stopsignal-tm','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ TM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ TM ׳׳¡׳•׳™׳.','נ§ ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'tm'}))
+
+games.push(g('keeptrack-pda','׳׳¢׳§׳‘ PDA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“±','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'pda'}))
+games.push(g('keeptrack-tm','׳׳¢׳§׳‘ TM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'tm'}))
+
+games.push(g('mentrot-ambiguous-dirac','׳“׳™׳¨׳׳§ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳“׳™׳¨׳׳§ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousDirac'}))
+games.push(g('mentrot-impossible-bohr','׳‘׳•׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳‘׳•׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleBohr'}))
+
+games.push(g('vissearch-ballade','׳—׳™׳₪׳•׳© ׳‘׳׳“׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳‘׳׳“׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'ballade'}))
+games.push(g('vissearch-mazurka','׳—׳™׳₪׳•׳© ׳׳–׳•׳¨׳§׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳–׳•׳¨׳§׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'mazurka'}))
+
+games.push(g('compare-largo','׳”׳©׳•׳•׳׳× ׳׳¨׳’׳•','׳”׳©׳•׳•׳” ׳׳¨׳’׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'largo',totalQ:10}))
+games.push(g('compare-presto','׳”׳©׳•׳•׳׳× ׳₪׳¨׳¡׳˜׳•','׳”׳©׳•׳•׳” ׳₪׳¨׳¡׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'presto',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-macchu-picchu','׳׳׳¦\'׳• ׳₪׳™׳¦\'׳•','׳‘׳ ׳” ׳׳׳¦\'׳• ׳₪׳™׳¦\'׳• ׳׳₪׳™ ׳›׳׳׳™׳.','נ”ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'macchuPicchu',totalQ:5}))
+games.push(g('logic-angkor-wat','׳׳ ׳’׳§׳•׳¨ ׳•׳׳˜','׳‘׳ ׳” ׳׳ ׳’׳§׳•׳¨ ׳•׳׳˜ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'angkorWat',totalQ:5}))
+
+games.push(g('count-skyrmion','׳¡׳₪׳™׳¨׳× ׳¡׳§׳™׳¨׳׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳¡׳§׳™׳¨׳׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'skyrmions',max:20,totalQ:10}))
+games.push(g('count-monopole','׳¡׳₪׳™׳¨׳× ׳׳•׳ ׳•׳₪׳•׳׳™׳','׳¡׳₪׳•׳¨ ׳׳•׳ ׳•׳₪׳•׳׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'monopoles',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-largo','׳×׳’׳•׳‘׳” ׳׳¨׳’׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳¨׳’׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'largo'}))
+
+// BULK ADDITION 44 ג€” Giga Wave
+games.push(g('math-number-theory','׳×׳•׳¨׳× ׳׳¡׳₪׳¨׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳¡׳₪׳¨׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'numberTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-discrete','׳׳×׳׳˜׳™׳§׳” ׳‘׳“׳™׳“׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳×׳׳˜׳™׳§׳” ׳‘׳“׳™׳“׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'discrete',timePerQ:25,totalQ:4}))
+games.push(g('math-complex-analysis','׳׳ ׳׳™׳–׳” ׳׳¨׳•׳›׳‘׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳׳¨׳•׳›׳‘׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'complexAnalysis',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-pda-3','׳–׳™׳›׳¨׳•׳ PDA 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ PDA.','נ“±','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'pda'}))
+games.push(g('mem-pda-5','׳–׳™׳›׳¨׳•׳ PDA 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ PDA.','נ“±','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'pda'}))
+
+games.push(g('pattern-icosahedron','׳“׳₪׳•׳¡ ׳׳™׳§׳•׳¡׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳׳™׳§׳•׳¡׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'icosahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-rhombicosidodecahedron','׳“׳₪׳•׳¡ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'rhombicosidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-simile','׳“׳™׳׳•׳™','׳–׳”׳” ׳“׳™׳׳•׳™ ׳‘׳©׳₪׳”.','נ…','׳©׳₪׳”','word',{mode:'simile',totalQ:8}))
+games.push(g('word-metaphor','׳׳˜׳₪׳•׳¨׳”','׳–׳”׳” ׳׳˜׳₪׳•׳¨׳” ׳‘׳©׳₪׳”.','נ­','׳©׳₪׳”','word',{mode:'metaphor',totalQ:8}))
+
+games.push(g('focus-string-theory','׳×׳•׳¨׳× ׳”׳׳™׳×׳¨׳™׳','׳–׳”׳” ׳×׳•׳¨׳× ׳׳™׳×׳¨׳™׳.','נ»','׳§׳©׳‘','focusFind',{mode:'stringTheory',totalQ:10}))
+games.push(g('focus-loop-quantum','׳׳•׳׳׳•׳× ׳§׳•׳•׳ ׳˜׳™׳•׳×','׳–׳”׳” ׳׳•׳׳׳•׳× ׳§׳•׳•׳ ׳˜׳™׳•׳×.','נ€','׳§׳©׳‘','focusFind',{mode:'loopQuantum',totalQ:10}))
+
+games.push(g('aim-martial-arts','׳׳•׳׳ ׳•׳™׳•׳× ׳׳—׳™׳׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳•׳׳ ׳•׳™׳•׳× ׳׳—׳™׳׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'martialArts',targets:10,duration:30}))
+games.push(g('aim-gymnastics','׳”׳×׳¢׳׳׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳”׳×׳¢׳׳׳•׳×.','נ₪¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'gymnastics',targets:10,duration:30}))
+
+games.push(g('typing-lba','׳”׳§׳׳“׳× LBA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ LBA.','נ§®','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'lba',totalWords:5}))
+games.push(g('typing-ram','׳”׳§׳׳“׳× RAM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ RAM.','נ’¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ram',totalWords:5}))
+
+games.push(g('seq-icos-fiftyeight','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 78 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:78,speed:200,mode:'icosFiftyEight'}))
+games.push(g('seq-icos-fiftynine','׳¨׳¦׳£ ׳©׳‘׳¢׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 79 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:79,speed:200,mode:'icosFiftyNine'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-25x25-7','Corsi 25x25 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 25x25.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:25}))
+games.push(g('corsi-25x25-8','Corsi 25x25 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 25x25.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:25}))
+
+games.push(g('flanker-lba','׳₪׳׳ ׳§׳¨ LBA','׳–׳”׳” LBA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§®','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'lba'}))
+games.push(g('flanker-ram','׳₪׳׳ ׳§׳¨ RAM','׳–׳”׳” RAM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ’¾','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ram'}))
+
+games.push(g('taskswitch-lba','LBA ׳׳• NTM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ LBA ׳-NTM.','נ§®','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'lba'}))
+games.push(g('taskswitch-ram','RAM ׳׳• ROM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ RAM ׳-ROM.','נ’¾','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ram'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-lba','Go/No-Go LBA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ LBA ׳׳¡׳•׳™׳׳™׳.','נ§®','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'lba'}))
+games.push(g('gongo-ram','Go/No-Go RAM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ RAM ׳׳¡׳•׳™׳׳™׳.','נ’¾','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ram'}))
+
+games.push(g('stopsignal-lba','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ LBA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ LBA ׳׳¡׳•׳™׳.','נ§®','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'lba'}))
+games.push(g('stopsignal-ram','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ RAM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ RAM ׳׳¡׳•׳™׳.','נ’¾','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ram'}))
+
+games.push(g('keeptrack-lba','׳׳¢׳§׳‘ LBA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§®','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'lba'}))
+games.push(g('keeptrack-ram','׳׳¢׳§׳‘ RAM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ’¾','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ram'}))
+
+games.push(g('mentrot-ambiguous-heisenberg','׳”׳™׳™׳–׳ ׳‘׳¨׳’ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳”׳™׳™׳–׳ ׳‘׳¨׳’ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousHeisenberg'}))
+games.push(g('mentrot-impossible-schrodinger','׳©׳¨׳“׳™׳ ׳’׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳©׳¨׳“׳™׳ ׳’׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleSchrodinger'}))
+
+games.push(g('vissearch-impromptu','׳—׳™׳₪׳•׳© ׳׳™׳׳₪׳¨׳•׳׳₪׳˜׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳׳₪׳¨׳•׳׳₪׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'impromptu'}))
+games.push(g('vissearch-intermezzo','׳—׳™׳₪׳•׳© ׳׳™׳ ׳˜׳¨׳׳¦׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳ ׳˜׳¨׳׳¦׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'intermezzo'}))
+
+games.push(g('compare-rubato','׳”׳©׳•׳•׳׳× ׳¨׳•׳‘׳׳˜׳•','׳”׳©׳•׳•׳” ׳¨׳•׳‘׳׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'rubato',totalQ:10}))
+games.push(g('compare-sostenuto','׳”׳©׳•׳•׳׳× ׳¡׳•׳¡׳˜׳ ׳•׳˜׳•','׳”׳©׳•׳•׳” ׳¡׳•׳¡׳˜׳ ׳•׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'sostenuto',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-christ-redeemer','׳™׳©׳• ׳”׳’׳•׳׳','׳‘׳ ׳” ׳₪׳¡׳ ׳™׳©׳• ׳”׳’׳•׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ—¿','׳׳•׳’׳™׳§׳”','logic',{mode:'christRedeemer',totalQ:5}))
+games.push(g('logic-easter-island','׳׳™ ׳”׳₪׳¡׳—׳','׳‘׳ ׳” ׳₪׳¡׳׳™ ׳׳™ ׳”׳₪׳¡׳—׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ—¿','׳׳•׳’׳™׳§׳”','logic',{mode:'easterIsland',totalQ:5}))
+
+games.push(g('count-merons','׳¡׳₪׳™׳¨׳× ׳׳¨׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳¨׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'merons',max:20,totalQ:10}))
+games.push(g('count-instantons','׳¡׳₪׳™׳¨׳× ׳׳™׳ ׳¡׳˜׳ ׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳™׳ ׳¡׳˜׳ ׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'instantons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-rubato','׳×׳’׳•׳‘׳” ׳¨׳•׳‘׳׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¨׳•׳‘׳׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'rubato'}))
+
+// BULK ADDITION 45 ג€” Tera Wave
+games.push(g('math-numerical-analysis','׳׳ ׳׳™׳–׳” ׳ ׳•׳׳¨׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳ ׳•׳׳¨׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'numericalAnalysis',timePerQ:25,totalQ:4}))
+games.push(g('math-optimization','׳׳•׳₪׳˜׳™׳׳™׳–׳¦׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳•׳₪׳˜׳™׳׳™׳–׳¦׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'optimization',timePerQ:25,totalQ:4}))
+games.push(g('math-operations-research','׳—׳§׳¨ ׳‘׳™׳¦׳•׳¢׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳—׳§׳¨ ׳‘׳™׳¦׳•׳¢׳™׳.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'operationsResearch',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-lba-3','׳–׳™׳›׳¨׳•׳ LBA 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ LBA.','נ§®','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'lba'}))
+games.push(g('mem-lba-5','׳–׳™׳›׳¨׳•׳ LBA 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ LBA.','נ§®','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'lba'}))
+
+games.push(g('pattern-snub-cube','׳“׳₪׳•׳¡ ׳¡׳ ׳׳‘ ׳§׳•׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳ ׳׳‘ ׳§׳•׳‘.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'snubCube',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-great-rhombicosidodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¢','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatRhombicosidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-irony','׳׳™׳¨׳•׳ ׳™׳”','׳–׳”׳” ׳׳™׳¨׳•׳ ׳™׳” ׳‘׳©׳₪׳”.','נ˜','׳©׳₪׳”','word',{mode:'irony',totalQ:8}))
+games.push(g('word-sarcasm','׳¡׳¨׳§׳–׳','׳–׳”׳” ׳¡׳¨׳§׳–׳ ׳‘׳©׳₪׳”.','נ™ƒ','׳©׳₪׳”','word',{mode:'sarcasm',totalQ:8}))
+
+games.push(g('focus-holographic','׳”׳•׳׳•׳’׳¨׳₪׳™׳”','׳–׳”׳” ׳”׳•׳׳•׳’׳¨׳₪׳™׳”.','ג¨','׳§׳©׳‘','focusFind',{mode:'holographic',totalQ:10}))
+games.push(g('focus-entanglement','׳©׳–׳™׳¨׳” ׳§׳•׳•׳ ׳˜׳™׳×','׳–׳”׳” ׳©׳–׳™׳¨׳” ׳§׳•׳•׳ ׳˜׳™׳×.','נ”—','׳§׳©׳‘','focusFind',{mode:'entanglement',totalQ:10}))
+
+games.push(g('aim-diving','׳¦׳׳™׳׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¦׳׳™׳׳”.','נ₪¿','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'diving',targets:10,duration:30}))
+games.push(g('aim-climbing','׳˜׳™׳₪׳•׳¡','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳˜׳™׳₪׳•׳¡.','נ§—','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'climbing',targets:10,duration:30}))
+
+games.push(g('typing-rom','׳”׳§׳׳“׳× ROM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ROM.','נ’¾','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'rom',totalWords:5}))
+games.push(g('typing-cpu','׳”׳§׳׳“׳× CPU','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CPU.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cpu',totalWords:5}))
+
+games.push(g('seq-icos-sixty','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 80 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:80,speed:200,mode:'icosSixty'}))
+games.push(g('seq-icos-sixtyone','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 81 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:81,speed:200,mode:'icosSixtyOne'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-26x26-5','Corsi 26x26 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 26x26.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:26}))
+games.push(g('corsi-26x26-6','Corsi 26x26 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 26x26.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:26}))
+
+games.push(g('flanker-rom','׳₪׳׳ ׳§׳¨ ROM','׳–׳”׳” ROM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ’¾','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'rom'}))
+games.push(g('flanker-cpu','׳₪׳׳ ׳§׳¨ CPU','׳–׳”׳” CPU ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cpu'}))
+
+games.push(g('taskswitch-rom','ROM ׳׳• EEPROM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ROM ׳-EEPROM.','נ’¾','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'rom'}))
+games.push(g('taskswitch-cpu','CPU ׳׳• GPU','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CPU ׳-GPU.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cpu'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-rom','Go/No-Go ROM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ ROM ׳׳¡׳•׳™׳׳™׳.','נ’¾','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'rom'}))
+games.push(g('gongo-cpu','Go/No-Go CPU','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ CPU ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cpu'}))
+
+games.push(g('stopsignal-rom','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ROM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ ROM ׳׳¡׳•׳™׳.','נ’¾','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'rom'}))
+games.push(g('stopsignal-cpu','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CPU','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ CPU ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cpu'}))
+
+games.push(g('keeptrack-rom','׳׳¢׳§׳‘ ROM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ’¾','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'rom'}))
+games.push(g('keeptrack-cpu','׳׳¢׳§׳‘ CPU','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cpu'}))
+
+games.push(g('mentrot-ambiguous-planck','׳₪׳׳׳ ׳§ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳׳׳ ׳§ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPlanck'}))
+games.push(g('mentrot-impossible-boltzmann','׳‘׳•׳׳¦׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳‘׳•׳׳¦׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleBoltzmann'}))
+
+games.push(g('vissearch-scherzo','׳—׳™׳₪׳•׳© ׳¡׳§׳¨׳¦׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳§׳¨׳¦׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'scherzo'}))
+games.push(g('vissearch-lied','׳—׳™׳₪׳•׳© ׳׳™׳“','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'lied'}))
+
+games.push(g('compare-andantino','׳”׳©׳•׳•׳׳× ׳׳ ׳“׳ ׳˜׳™׳ ׳•','׳”׳©׳•׳•׳” ׳׳ ׳“׳ ׳˜׳™׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'andantino',totalQ:10}))
+games.push(g('compare-larghetto','׳”׳©׳•׳•׳׳× ׳׳¨׳’\'׳˜׳•','׳”׳©׳•׳•׳” ׳׳¨׳’\'׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'larghetto',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-stonehenge','׳¡׳˜׳•׳ ׳”׳ ׳’','׳‘׳ ׳” ׳¡׳˜׳•׳ ׳”׳ ׳’ ׳׳₪׳™ ׳›׳׳׳™׳.','נ—¿','׳׳•׳’׳™׳§׳”','logic',{mode:'stonehenge',totalQ:5}))
+games.push(g('logic-acropolis','׳׳§׳¨׳•׳₪׳•׳׳™׳¡','׳‘׳ ׳” ׳׳§׳¨׳•׳₪׳•׳׳™׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'acropolis',totalQ:5}))
+
+games.push(g('count-anyon','׳¡׳₪׳™׳¨׳× ׳׳ ׳™׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳ ׳™׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'anyons',max:20,totalQ:10}))
+games.push(g('count-spinon','׳¡׳₪׳™׳¨׳× ׳¡׳₪׳™׳ ׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳¡׳₪׳™׳ ׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'spinons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-andantino','׳×׳’׳•׳‘׳” ׳׳ ׳“׳ ׳˜׳™׳ ׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳ ׳“׳ ׳˜׳™׳ ׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'andantino'}))
+
+// BULK ADDITION 46 ג€” Peta Wave
+games.push(g('math-game-theory','׳×׳•׳¨׳× ׳”׳׳©׳—׳§׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳©׳—׳§׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'gameTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-information-theory','׳×׳•׳¨׳× ׳”׳׳™׳“׳¢','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳™׳“׳¢.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'informationTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-control-theory','׳×׳•׳¨׳× ׳”׳‘׳§׳¨׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳‘׳§׳¨׳”.','נ›ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'controlTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-rom-3','׳–׳™׳›׳¨׳•׳ ROM 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ ROM.','נ’¾','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'rom'}))
+games.push(g('mem-rom-5','׳–׳™׳›׳¨׳•׳ ROM 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ ROM.','נ’¾','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'rom'}))
+
+games.push(g('pattern-disdyakis-triacontahedron','׳“׳₪׳•׳¡ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳˜׳¨׳™׳׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳˜׳¨׳™׳׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'disdyakisTriacontahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-pentagonal-hexecontahedron','׳“׳₪׳•׳¡ ׳₪׳ ׳˜׳’׳•׳ ׳ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳₪׳ ׳˜׳’׳•׳ ׳ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'pentagonalHexecontahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-pun','׳׳©׳—׳§ ׳׳™׳׳™׳','׳–׳”׳” ׳׳©׳—׳§ ׳׳™׳׳™׳ ׳‘׳©׳₪׳”.','נ˜„','׳©׳₪׳”','word',{mode:'pun',totalQ:8}))
+games.push(g('word-riddle','׳—׳™׳“׳”','׳–׳”׳” ׳—׳™׳“׳” ׳‘׳©׳₪׳”.','נ₪”','׳©׳₪׳”','word',{mode:'riddle',totalQ:8}))
+
+games.push(g('focus-decoherence','׳“׳§׳•׳”׳¨׳ ׳¡','׳–׳”׳” ׳“׳§׳•׳”׳¨׳ ׳¡ ׳§׳•׳•׳ ׳˜׳™.','ג›ן¸','׳§׳©׳‘','focusFind',{mode:'decoherence',totalQ:10}))
+games.push(g('focus-renormalization','׳¨׳™׳ ׳•׳¨׳׳׳™׳–׳¦׳™׳”','׳–׳”׳” ׳¨׳™׳ ׳•׳¨׳׳׳™׳–׳¦׳™׳”.','נ”„','׳§׳©׳‘','focusFind',{mode:'renormalization',totalQ:10}))
+
+games.push(g('aim-archery','׳§׳©׳×׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳©׳×׳•׳×.','נ¹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'archery',targets:10,duration:30}))
+games.push(g('aim-shooting','׳™׳¨׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳™׳¨׳™.','נ”«','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'shooting',targets:10,duration:30}))
+
+games.push(g('typing-gpu','׳”׳§׳׳“׳× GPU','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ GPU.','נ®','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'gpu',totalWords:5}))
+games.push(g('typing-fpga','׳”׳§׳׳“׳× FPGA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ FPGA.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'fpga',totalWords:5}))
+
+games.push(g('seq-icos-sixtytwo','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 82 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:82,speed:200,mode:'icosSixtyTwo'}))
+games.push(g('seq-icos-sixtythree','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 83 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:83,speed:200,mode:'icosSixtyThree'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-26x26-7','Corsi 26x26 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 26x26.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:26}))
+games.push(g('corsi-26x26-8','Corsi 26x26 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 26x26.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:26}))
+
+games.push(g('flanker-gpu','׳₪׳׳ ׳§׳¨ GPU','׳–׳”׳” GPU ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ®','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'gpu'}))
+games.push(g('flanker-fpga','׳₪׳׳ ׳§׳¨ FPGA','׳–׳”׳” FPGA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'fpga'}))
+
+games.push(g('taskswitch-gpu','GPU ׳׳• TPU','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ GPU ׳-TPU.','נ®','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'gpu'}))
+games.push(g('taskswitch-fpga','FPGA ׳׳• ASIC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ FPGA ׳-ASIC.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'fpga'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-gpu','Go/No-Go GPU','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ GPU ׳׳¡׳•׳™׳׳™׳.','נ®','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'gpu'}))
+games.push(g('gongo-fpga','Go/No-Go FPGA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ FPGA ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'fpga'}))
+
+games.push(g('stopsignal-gpu','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ GPU','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ GPU ׳׳¡׳•׳™׳.','נ®','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'gpu'}))
+games.push(g('stopsignal-fpga','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ FPGA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ FPGA ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'fpga'}))
+
+games.push(g('keeptrack-gpu','׳׳¢׳§׳‘ GPU','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ®','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'gpu'}))
+games.push(g('keeptrack-fpga','׳׳¢׳§׳‘ FPGA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'fpga'}))
+
+games.push(g('mentrot-ambiguous-fermi','׳₪׳¨׳׳™ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳¨׳׳™ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousFermi'}))
+games.push(g('mentrot-impossible-bose','׳‘׳•׳– ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳‘׳•׳– ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleBose'}))
+
+games.push(g('vissearch-toccata','׳—׳™׳₪׳•׳© ׳˜׳•׳§׳׳˜׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳˜׳•׳§׳׳˜׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'toccata'}))
+games.push(g('vissearch-fugue','׳—׳™׳₪׳•׳© ׳₪׳•׳’׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳•׳’׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'fugue'}))
+
+games.push(g('compare-moderato','׳”׳©׳•׳•׳׳× ׳׳•׳“׳¨׳˜׳•','׳”׳©׳•׳•׳” ׳׳•׳“׳¨׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'moderato',totalQ:10}))
+games.push(g('compare-maestoso','׳”׳©׳•׳•׳׳× ׳׳׳¡׳˜׳•׳–׳•','׳”׳©׳•׳•׳” ׳׳׳¡׳˜׳•׳–׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'maestoso',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-bagan','׳‘׳׳’׳׳','׳‘׳ ׳” ׳‘׳׳’׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'bagan',totalQ:5}))
+games.push(g('logic-sigiriya','׳¡׳™׳’׳™׳¨׳™׳”','׳‘׳ ׳” ׳¡׳™׳’׳™׳¨׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ¦','׳׳•׳’׳™׳§׳”','logic',{mode:'sigiriya',totalQ:5}))
+
+games.push(g('count-holon','׳¡׳₪׳™׳¨׳× ׳”׳•׳׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳”׳•׳׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'holons',max:20,totalQ:10}))
+games.push(g('count-fracton','׳¡׳₪׳™׳¨׳× ׳₪׳¨׳§׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳₪׳¨׳§׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'fractons',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-moderato','׳×׳’׳•׳‘׳” ׳׳•׳“׳¨׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳•׳“׳¨׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'moderato'}))
+
+// BULK ADDITION 47 ג€” Exa Wave
+games.push(g('math-chaos-theory','׳×׳•׳¨׳× ׳”׳›׳׳•׳¡','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳›׳׳•׳¡.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'chaosTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-fractal-geometry','׳’׳™׳׳•׳׳˜׳¨׳™׳™׳× ׳₪׳¨׳§׳˜׳׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳™׳× ׳₪׳¨׳§׳˜׳׳™׳.','נ¿','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'fractalGeometry',timePerQ:25,totalQ:4}))
+games.push(g('math-wavelets','׳׳•׳ ׳—׳™ Wavelets','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× Wavelets.','נ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'wavelets',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-gpu-3','׳–׳™׳›׳¨׳•׳ GPU 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ GPU.','נ®','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'gpu'}))
+games.push(g('mem-gpu-5','׳–׳™׳›׳¨׳•׳ GPU 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ GPU.','נ®','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'gpu'}))
+
+games.push(g('pattern-triakis-icosahedron','׳“׳₪׳•׳¡ ׳˜׳¨׳™׳׳§׳™׳¡ ׳׳™׳§׳•׳¡׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳˜׳¨׳™׳׳§׳™׳¡ ׳׳™׳§׳•׳¡׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'triakisIcosahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-deltohedron','׳“׳₪׳•׳¡ ׳“׳׳×׳•׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳“׳׳×׳•׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'deltohedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-analogy','׳׳ ׳׳•׳’׳™׳”','׳–׳”׳” ׳׳ ׳׳•׳’׳™׳” ׳‘׳©׳₪׳”.','נ”—','׳©׳₪׳”','word',{mode:'analogy',totalQ:8}))
+games.push(g('word-synonym','׳׳™׳׳” ׳ ׳¨׳“׳₪׳×','׳–׳”׳” ׳׳™׳׳” ׳ ׳¨׳“׳₪׳× ׳‘׳©׳₪׳”.','נ”„','׳©׳₪׳”','word',{mode:'synonym',totalQ:8}))
+
+games.push(g('focus-superconductivity','׳׳•׳׳™׳›׳•׳×-׳¢׳','׳–׳”׳” ׳׳•׳׳™׳›׳•׳×-׳¢׳.','ג¡','׳§׳©׳‘','focusFind',{mode:'superconductivity',totalQ:10}))
+games.push(g('focus-superfluidity','׳¢׳-׳ ׳•׳–׳׳™׳•׳×','׳–׳”׳” ׳¢׳-׳ ׳•׳–׳׳™׳•׳×.','נ’§','׳§׳©׳‘','focusFind',{mode:'superfluidity',totalQ:10}))
+
+games.push(g('aim-fencing','׳¡׳™׳£','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳™׳£.','ג”ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'fencing',targets:10,duration:30}))
+games.push(g('aim-judo','׳’\'׳•׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳’\'׳•׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'judo',targets:10,duration:30}))
+
+games.push(g('typing-tpu','׳”׳§׳׳“׳× TPU','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ TPU.','נ§ ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'tpu',totalWords:5}))
+games.push(g('typing-asic','׳”׳§׳׳“׳× ASIC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ASIC.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'asic',totalWords:5}))
+
+games.push(g('seq-icos-sixtyfour','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 84 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:84,speed:200,mode:'icosSixtyFour'}))
+games.push(g('seq-icos-sixtyfive','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 85 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:85,speed:200,mode:'icosSixtyFive'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-27x27-5','Corsi 27x27 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 27x27.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:27}))
+games.push(g('corsi-27x27-6','Corsi 27x27 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 27x27.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:27}))
+
+games.push(g('flanker-tpu','׳₪׳׳ ׳§׳¨ TPU','׳–׳”׳” TPU ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§ ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'tpu'}))
+games.push(g('flanker-asic','׳₪׳׳ ׳§׳¨ ASIC','׳–׳”׳” ASIC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'asic'}))
+
+games.push(g('taskswitch-tpu','TPU ׳׳• NPU','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ TPU ׳-NPU.','נ§ ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'tpu'}))
+games.push(g('taskswitch-asic','ASIC ׳׳• SoC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ASIC ׳-SoC.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'asic'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-tpu','Go/No-Go TPU','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ TPU ׳׳¡׳•׳™׳׳™׳.','נ§ ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'tpu'}))
+games.push(g('gongo-asic','Go/No-Go ASIC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ ASIC ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'asic'}))
+
+games.push(g('stopsignal-tpu','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ TPU','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ TPU ׳׳¡׳•׳™׳.','נ§ ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'tpu'}))
+games.push(g('stopsignal-asic','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ASIC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ ASIC ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'asic'}))
+
+games.push(g('keeptrack-tpu','׳׳¢׳§׳‘ TPU','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'tpu'}))
+games.push(g('keeptrack-asic','׳׳¢׳§׳‘ ASIC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'asic'}))
+
+games.push(g('mentrot-ambiguous-pauli','׳₪׳׳•׳׳™ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳׳•׳׳™ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPauli'}))
+games.push(g('mentrot-impossible-gellmann','׳’׳׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳’׳׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleGellMann'}))
+
+games.push(g('vissearch-passacaglia','׳—׳™׳₪׳•׳© ׳₪׳¡׳§׳׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳¡׳§׳׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'passacaglia'}))
+games.push(g('vissearch-ground','׳—׳™׳₪׳•׳© ׳’׳¨׳׳•׳ ׳“','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳¨׳׳•׳ ׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'ground'}))
+
+games.push(g('compare-grave','׳”׳©׳•׳•׳׳× ׳’׳¨׳‘׳”','׳”׳©׳•׳•׳” ׳’׳¨׳‘׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'grave',totalQ:10}))
+games.push(g('compare-trionfale','׳”׳©׳•׳•׳׳× ׳˜׳¨׳™׳•׳ ׳₪׳׳”','׳”׳©׳•׳•׳” ׳˜׳¨׳™׳•׳ ׳₪׳׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'trionfale',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-borobudur','׳‘׳•׳¨׳•׳‘׳•׳“׳•׳¨','׳‘׳ ׳” ׳‘׳•׳¨׳•׳‘׳•׳“׳•׳¨ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'borobudur',totalQ:5}))
+games.push(g('logic-mont-saint-michel','׳׳•׳-׳¡׳-׳׳™׳©׳','׳‘׳ ׳” ׳׳•׳-׳¡׳-׳׳™׳©׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'montSaintMichel',totalQ:5}))
+
+games.push(g('count-majoron','׳¡׳₪׳™׳¨׳× ׳׳’\'׳•׳¨׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳׳’\'׳•׳¨׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'majorons',max:20,totalQ:10}))
+games.push(g('count-axino','׳¡׳₪׳™׳¨׳× ׳׳§׳¡׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳׳§׳¡׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'axinos',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-grave','׳×׳’׳•׳‘׳” ׳’׳¨׳‘׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳’׳¨׳‘׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'grave'}))
+
+// BULK ADDITION 48 ג€” Zetta Wave
+games.push(g('math-signal-processing','׳¢׳™׳‘׳•׳“ ׳׳•׳×׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¢׳™׳‘׳•׳“ ׳׳•׳×׳•׳×.','נ“¡','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'signalProcessing',timePerQ:25,totalQ:4}))
+games.push(g('math-image-processing','׳¢׳™׳‘׳•׳“ ׳×׳׳•׳ ׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¢׳™׳‘׳•׳“ ׳×׳׳•׳ ׳•׳×.','נ–¼ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'imageProcessing',timePerQ:25,totalQ:4}))
+games.push(g('math-machine-learning','׳׳׳™׳“׳× ׳׳›׳•׳ ׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳׳™׳“׳× ׳׳›׳•׳ ׳”.','נ₪–','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'machineLearning',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-tpu-3','׳–׳™׳›׳¨׳•׳ TPU 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ TPU.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'tpu'}))
+games.push(g('mem-tpu-5','׳–׳™׳›׳¨׳•׳ TPU 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ TPU.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'tpu'}))
+
+games.push(g('pattern-great-dodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatDodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-stellated-dodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¡׳˜׳׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¡׳˜׳׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallStellatedDodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-antonym','׳׳™׳׳” ׳ ׳’׳“׳™׳×','׳–׳”׳” ׳׳™׳׳” ׳ ׳’׳“׳™׳× ׳‘׳©׳₪׳”.','נ”„','׳©׳₪׳”','word',{mode:'antonym',totalQ:8}))
+games.push(g('word-homonym','׳”׳•׳׳•׳ ׳™׳','׳–׳”׳” ׳”׳•׳׳•׳ ׳™׳ ׳‘׳©׳₪׳”.','נ”₪','׳©׳₪׳”','word',{mode:'homonym',totalQ:8}))
+
+games.push(g('focus-bose-einstein','׳‘׳•׳–-׳׳™׳™׳ ׳©׳˜׳™׳™׳','׳–׳”׳” ׳§׳•׳ ׳“׳ ׳¡׳˜ ׳‘׳•׳–-׳׳™׳™׳ ׳©׳˜׳™׳™׳.','ג„ן¸','׳§׳©׳‘','focusFind',{mode:'boseEinstein',totalQ:10}))
+games.push(g('focus-fermi-dirac','׳₪׳¨׳׳™-׳“׳™׳¨׳׳§','׳–׳”׳” ׳¡׳˜׳˜׳™׳¡׳˜׳™׳§׳× ׳₪׳¨׳׳™-׳“׳™׳¨׳׳§.','ג›ן¸','׳§׳©׳‘','focusFind',{mode:'fermiDirac',totalQ:10}))
+
+games.push(g('aim-karate','׳§׳¨׳׳˜׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳׳˜׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'karate',targets:10,duration:30}))
+games.push(g('aim-taekwondo','׳˜׳׳§׳•׳•׳ ׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳˜׳׳§׳•׳•׳ ׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'taekwondo',targets:10,duration:30}))
+
+games.push(g('typing-npu','׳”׳§׳׳“׳× NPU','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ NPU.','נ§ ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'npu',totalWords:5}))
+games.push(g('typing-soc','׳”׳§׳׳“׳× SoC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SoC.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'soc',totalWords:5}))
+
+games.push(g('seq-icos-sixtysix','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 86 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:86,speed:200,mode:'icosSixtySix'}))
+games.push(g('seq-icos-sixtyseven','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 87 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:87,speed:200,mode:'icosSixtySeven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-27x27-7','Corsi 27x27 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 27x27.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:27}))
+games.push(g('corsi-27x27-8','Corsi 27x27 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 27x27.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:27}))
+
+games.push(g('flanker-npu','׳₪׳׳ ׳§׳¨ NPU','׳–׳”׳” NPU ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§ ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'npu'}))
+games.push(g('flanker-soc','׳₪׳׳ ׳§׳¨ SoC','׳–׳”׳” SoC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'soc'}))
+
+games.push(g('taskswitch-npu','NPU ׳׳• IPU','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ NPU ׳-IPU.','נ§ ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'npu'}))
+games.push(g('taskswitch-soc','SoC ׳׳• SiP','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SoC ׳-SiP.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'soc'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-npu','Go/No-Go NPU','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ NPU ׳׳¡׳•׳™׳׳™׳.','נ§ ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'npu'}))
+games.push(g('gongo-soc','Go/No-Go SoC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SoC ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'soc'}))
+
+games.push(g('stopsignal-npu','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ NPU','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ NPU ׳׳¡׳•׳™׳.','נ§ ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'npu'}))
+games.push(g('stopsignal-soc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SoC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SoC ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'soc'}))
+
+games.push(g('keeptrack-npu','׳׳¢׳§׳‘ NPU','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'npu'}))
+games.push(g('keeptrack-soc','׳׳¢׳§׳‘ SoC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'soc'}))
+
+games.push(g('mentrot-ambiguous-noether','׳ ׳×׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳ ׳×׳¨ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousNoether'}))
+games.push(g('mentrot-impossible-galois','׳’׳׳׳•׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳’׳׳׳•׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleGalois'}))
+
+games.push(g('vissearch-aria','׳—׳™׳₪׳•׳© ׳׳¨׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳¨׳™׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'aria'}))
+games.push(g('vissearch-cantata','׳—׳™׳₪׳•׳© ׳§׳ ׳˜׳˜׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳ ׳˜׳˜׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'cantata'}))
+
+games.push(g('compare-pastorale','׳”׳©׳•׳•׳׳× ׳₪׳¡׳˜׳•׳¨׳׳”','׳”׳©׳•׳•׳” ׳₪׳¡׳˜׳•׳¨׳׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'pastorale',totalQ:10}))
+games.push(g('compare-ritardando','׳”׳©׳•׳•׳׳× ׳¨׳™׳˜׳¨׳“׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¨׳™׳˜׳¨׳“׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'ritardando',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-sagrada-familia','׳¡׳’׳¨׳“׳” ׳₪׳׳™׳׳™׳”','׳‘׳ ׳” ׳¡׳’׳¨׳“׳” ׳₪׳׳™׳׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','ג›×','׳׳•׳’׳™׳§׳”','logic',{mode:'sagradaFamilia',totalQ:5}))
+games.push(g('logic-alhambra','׳׳׳”׳׳‘׳¨׳”','׳‘׳ ׳” ׳׳׳”׳׳‘׳¨׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'alhambra',totalQ:5}))
+
+games.push(g('count-goldstone','׳¡׳₪׳™׳¨׳× ׳’׳•׳׳“׳¡׳˜׳•׳ ׳™׳','׳¡׳₪׳•׳¨ ׳’׳•׳׳“׳¡׳˜׳•׳ ׳™׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'goldstones',max:20,totalQ:10}))
+games.push(g('count-higgs','׳¡׳₪׳™׳¨׳× ׳”׳™׳’׳¡','׳¡׳₪׳•׳¨ ׳‘׳•׳–׳•׳ ׳™ ׳”׳™׳’׳¡ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'higgs',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-pastorale','׳×׳’׳•׳‘׳” ׳₪׳¡׳˜׳•׳¨׳׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳¡׳˜׳•׳¨׳׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'pastorale'}))
+
+// BULK ADDITION 49 ג€” Yotta Wave
+games.push(g('math-cryptography','׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳§׳¨׳™׳₪׳˜׳•׳’׳¨׳₪׳™׳”.','נ”','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cryptography',timePerQ:25,totalQ:4}))
+games.push(g('math-error-correcting','׳§׳•׳“ ׳×׳™׳§׳•׳ ׳©׳’׳™׳׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳§׳•׳“ ׳×׳™׳§׳•׳ ׳©׳’׳™׳׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'errorCorrecting',timePerQ:25,totalQ:4}))
+games.push(g('math-compression','׳“׳—׳™׳¡׳× ׳׳™׳“׳¢','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳“׳—׳™׳¡׳× ׳׳™׳“׳¢.','נ—ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'compression',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-npu-3','׳–׳™׳›׳¨׳•׳ NPU 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ NPU.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'npu'}))
+games.push(g('mem-npu-5','׳–׳™׳›׳¨׳•׳ NPU 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ NPU.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'npu'}))
+
+games.push(g('pattern-great-icosihemidodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatIcosihemidodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-icosihemidodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallIcosihemidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-paradox','׳₪׳¨׳“׳•׳§׳¡','׳–׳”׳” ׳₪׳¨׳“׳•׳§׳¡ ׳‘׳©׳₪׳”.','נ₪¯','׳©׳₪׳”','word',{mode:'paradox',totalQ:8}))
+games.push(g('word-ambiguity','׳“׳•-׳׳©׳׳¢׳•׳×','׳–׳”׳” ׳“׳•-׳׳©׳׳¢׳•׳× ׳‘׳©׳₪׳”.','נ€','׳©׳₪׳”','word',{mode:'ambiguity',totalQ:8}))
+
+games.push(g('focus-higgs-field','׳©׳“׳” ׳”׳™׳’׳¡','׳–׳”׳” ׳©׳“׳” ׳”׳™׳’׳¡.','ג¡','׳§׳©׳‘','focusFind',{mode:'higgsField',totalQ:10}))
+games.push(g('focus-inflaton-field','׳©׳“׳” ׳׳™׳ ׳₪׳׳˜׳•׳','׳–׳”׳” ׳©׳“׳” ׳׳™׳ ׳₪׳׳˜׳•׳.','נ','׳§׳©׳‘','focusFind',{mode:'inflatonField',totalQ:10}))
+
+games.push(g('aim-kung-fu','׳§׳•׳ ׳’ ׳₪׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳•׳ ׳’ ׳₪׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kungFu',targets:10,duration:30}))
+games.push(g('aim-muay-thai','׳׳•׳™ ׳×׳׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳•׳™ ׳×׳׳™.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'muayThai',targets:10,duration:30}))
+
+games.push(g('typing-ipu','׳”׳§׳׳“׳× IPU','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ IPU.','נ§ ','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ipu',totalWords:5}))
+games.push(g('typing-sip','׳”׳§׳׳“׳× SiP','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SiP.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'sip',totalWords:5}))
+
+games.push(g('seq-icos-sixtyeight','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 88 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:88,speed:200,mode:'icosSixtyEight'}))
+games.push(g('seq-icos-sixtynine','׳¨׳¦׳£ ׳©׳׳•׳ ׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 89 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:89,speed:200,mode:'icosSixtyNine'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-28x28-5','Corsi 28x28 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 28x28.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:28}))
+games.push(g('corsi-28x28-6','Corsi 28x28 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 28x28.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:28}))
+
+games.push(g('flanker-ipu','׳₪׳׳ ׳§׳¨ IPU','׳–׳”׳” IPU ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ§ ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ipu'}))
+games.push(g('flanker-sip','׳₪׳׳ ׳§׳¨ SiP','׳–׳”׳” SiP ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'sip'}))
+
+games.push(g('taskswitch-ipu','IPU ׳׳• DSP','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ IPU ׳-DSP.','נ§ ','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ipu'}))
+games.push(g('taskswitch-sip','SiP ׳׳• MCM','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SiP ׳-MCM.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'sip'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-ipu','Go/No-Go IPU','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ IPU ׳׳¡׳•׳™׳׳™׳.','נ§ ','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ipu'}))
+games.push(g('gongo-sip','Go/No-Go SiP','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SiP ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'sip'}))
+
+games.push(g('stopsignal-ipu','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ IPU','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ IPU ׳׳¡׳•׳™׳.','נ§ ','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ipu'}))
+games.push(g('stopsignal-sip','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SiP','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SiP ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'sip'}))
+
+games.push(g('keeptrack-ipu','׳׳¢׳§׳‘ IPU','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ipu'}))
+games.push(g('keeptrack-sip','׳׳¢׳§׳‘ SiP','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'sip'}))
+
+games.push(g('mentrot-ambiguous-turing','׳˜׳™׳•׳¨׳™׳ ׳’ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳˜׳™׳•׳¨׳™׳ ׳’ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousTuring'}))
+games.push(g('mentrot-impossible-von-neumann','׳₪׳•׳ ׳ ׳™׳•׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳₪׳•׳ ׳ ׳™׳•׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleVonNeumann'}))
+
+games.push(g('vissearch-requiem','׳—׳™׳₪׳•׳© ׳¨׳§׳•׳•׳™׳׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳§׳•׳•׳™׳׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'requiem'}))
+games.push(g('vissearch-oratorio','׳—׳™׳₪׳•׳© ׳׳•׳¨׳˜׳•׳¨׳™׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳•׳¨׳˜׳•׳¨׳™׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'oratorio'}))
+
+games.push(g('compare-accelerando','׳”׳©׳•׳•׳׳× ׳׳§׳¡׳׳¨׳ ׳“׳•','׳”׳©׳•׳•׳” ׳׳§׳¡׳׳¨׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'accelerando',totalQ:10}))
+games.push(g('compare-rallentando','׳”׳©׳•׳•׳׳× ׳¨׳׳ ׳˜׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¨׳׳ ׳˜׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'rallentando',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-notre-dame','׳ ׳•׳˜׳¨׳“׳׳','׳‘׳ ׳” ׳ ׳•׳˜׳¨׳“׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','ג›×','׳׳•׳’׳™׳§׳”','logic',{mode:'notreDame',totalQ:5}))
+games.push(g('logic-sagrada-familia','׳¡׳’׳¨׳“׳” ׳₪׳׳™׳׳™׳”','׳‘׳ ׳” ׳¡׳’׳¨׳“׳” ׳₪׳׳™׳׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','ג›×','׳׳•׳’׳™׳§׳”','logic',{mode:'sagradaFamilia',totalQ:5}))
+
+games.push(g('count-wino','׳¡׳₪׳™׳¨׳× ׳•׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳•׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'winos',max:20,totalQ:10}))
+games.push(g('count-photino','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-accelerando','׳×׳’׳•׳‘׳” ׳׳§׳¡׳׳¨׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳§׳¡׳׳¨׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'accelerando'}))
+
+// BULK ADDITION 50 ג€” Ronna Wave
+games.push(g('math-graph-theory','׳×׳•׳¨׳× ׳”׳’׳¨׳₪׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳’׳¨׳₪׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'graphTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-coding-theory','׳×׳•׳¨׳× ׳”׳§׳™׳“׳•׳“','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳§׳™׳“׳•׳“.','נ“¡','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'codingTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-computational-complexity','׳¡׳™׳‘׳•׳›׳™׳•׳× ׳—׳™׳©׳•׳‘׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¡׳™׳‘׳•׳›׳™׳•׳× ׳—׳™׳©׳•׳‘׳™׳×.','נ§®','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'computationalComplexity',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-ipu-3','׳–׳™׳›׳¨׳•׳ IPU 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ IPU.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'ipu'}))
+games.push(g('mem-ipu-5','׳–׳™׳›׳¨׳•׳ IPU 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ IPU.','נ§ ','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'ipu'}))
+
+games.push(g('pattern-great-dodecicosidodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatDodecicosidodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-dodecicosidodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳“׳•׳“׳§׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳“׳•׳“׳§׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallDodecicosidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-euphemism','׳׳•׳₪׳׳™׳–׳','׳–׳”׳” ׳׳•׳₪׳׳™׳–׳ ׳‘׳©׳₪׳”.','נ₪','׳©׳₪׳”','word',{mode:'euphemism',totalQ:8}))
+games.push(g('word-dysphemism','׳“׳™׳¡׳₪׳׳™׳–׳','׳–׳”׳” ׳“׳™׳¡׳₪׳׳™׳–׳ ׳‘׳©׳₪׳”.','נ˜₪','׳©׳₪׳”','word',{mode:'dysphemism',totalQ:8}))
+
+games.push(g('focus-topological-insulator','׳׳‘׳•׳“׳“ ׳˜׳•׳₪׳•׳׳•׳’׳™','׳–׳”׳” ׳׳‘׳•׳“׳“ ׳˜׳•׳₪׳•׳׳•׳’׳™.','נ”·','׳§׳©׳‘','focusFind',{mode:'topologicalInsulator',totalQ:10}))
+games.push(g('focus-weyl-semimetal','׳׳˜׳׳ ׳•׳™׳™׳','׳–׳”׳” ׳׳˜׳׳ ׳•׳™׳™׳.','נ’','׳§׳©׳‘','focusFind',{mode:'weylSemimetal',totalQ:10}))
+
+games.push(g('aim-capoeira','׳§׳₪׳•׳׳™׳¨׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳₪׳•׳׳™׳¨׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'capoeira',targets:10,duration:30}))
+games.push(g('aim-sumo','׳¡׳•׳׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳•׳׳•.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'sumo',targets:10,duration:30}))
+
+games.push(g('typing-dsp','׳”׳§׳׳“׳× DSP','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ DSP.','נ“»','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'dsp',totalWords:5}))
+games.push(g('typing-mcm','׳”׳§׳׳“׳× MCM','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ MCM.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'mcm',totalWords:5}))
+
+games.push(g('seq-icos-seventy','׳¨׳¦׳£ ׳×׳©׳¢׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 90 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:90,speed:200,mode:'icosSeventy'}))
+games.push(g('seq-icos-seventyone','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 91 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:91,speed:200,mode:'icosSeventyOne'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-28x28-7','Corsi 28x28 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 28x28.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:28}))
+games.push(g('corsi-28x28-8','Corsi 28x28 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 28x28.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:28}))
+
+games.push(g('flanker-dsp','׳₪׳׳ ׳§׳¨ DSP','׳–׳”׳” DSP ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ“»','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'dsp'}))
+games.push(g('flanker-mcm','׳₪׳׳ ׳§׳¨ MCM','׳–׳”׳” MCM ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'mcm'}))
+
+games.push(g('taskswitch-dsp','DSP ׳׳• RISC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ DSP ׳-RISC.','נ“»','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'dsp'}))
+games.push(g('taskswitch-mcm','MCM ׳׳• WSI','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ MCM ׳-WSI.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'mcm'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-dsp','Go/No-Go DSP','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ DSP ׳׳¡׳•׳™׳׳™׳.','נ“»','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'dsp'}))
+games.push(g('gongo-mcm','Go/No-Go MCM','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ MCM ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'mcm'}))
+
+games.push(g('stopsignal-dsp','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ DSP','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ DSP ׳׳¡׳•׳™׳.','נ“»','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'dsp'}))
+games.push(g('stopsignal-mcm','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ MCM','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ MCM ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'mcm'}))
+
+games.push(g('keeptrack-dsp','׳׳¢׳§׳‘ DSP','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ“»','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'dsp'}))
+games.push(g('keeptrack-mcm','׳׳¢׳§׳‘ MCM','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'mcm'}))
+
+games.push(g('mentrot-ambiguous-shannon','׳©׳ ׳•׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳©׳ ׳•׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousShannon'}))
+games.push(g('mentrot-impossible-hamming','׳”׳׳™׳ ׳’ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳”׳׳™׳ ׳’ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleHamming'}))
+
+games.push(g('vissearch-mass','׳—׳™׳₪׳•׳© ׳׳¡׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳¡׳” ׳׳•׳–׳™׳§׳׳™׳×.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'mass'}))
+games.push(g('vissearch-magnificat','׳—׳™׳₪׳•׳© ׳׳’׳ ׳™׳₪׳™׳§׳˜','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳’׳ ׳™׳₪׳™׳§׳˜ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'magnificat'}))
+
+games.push(g('compare-crescendo','׳”׳©׳•׳•׳׳× ׳§׳¨׳©׳ ׳“׳•','׳”׳©׳•׳•׳” ׳§׳¨׳©׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'crescendo',totalQ:10}))
+games.push(g('compare-diminuendo','׳”׳©׳•׳•׳׳× ׳“׳™׳׳™׳ ׳•׳׳ ׳“׳•','׳”׳©׳•׳•׳” ׳“׳™׳׳™׳ ׳•׳׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'diminuendo',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-hagia-sophia','׳”׳׳™׳” ׳¡׳•׳₪׳™׳”','׳‘׳ ׳” ׳”׳׳™׳” ׳¡׳•׳₪׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ•','׳׳•׳’׳™׳§׳”','logic',{mode:'hagiaSophia',totalQ:5}))
+games.push(g('logic-blue-mosque','׳”׳׳¡׳’׳“ ׳”׳›׳—׳•׳','׳‘׳ ׳” ׳׳¡׳’׳“ ׳›׳—׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ•','׳׳•׳’׳™׳§׳”','logic',{mode:'blueMosque',totalQ:5}))
+
+games.push(g('count-gravitino','׳¡׳₪׳™׳¨׳× ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gravitinos',max:20,totalQ:10}))
+games.push(g('count-photino','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-crescendo','׳×׳’׳•׳‘׳” ׳§׳¨׳©׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳§׳¨׳©׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'crescendo'}))
+
+// BULK ADDITION 51 ג€” Quetta Wave
+games.push(g('math-topology','׳˜׳•׳₪׳•׳׳•׳’׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳•׳₪׳•׳׳•׳’׳™׳”.','נ©','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'topology',timePerQ:25,totalQ:4}))
+games.push(g('math-algebraic-geometry','׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳׳׳’׳‘׳¨׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳׳׳’׳‘׳¨׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'algebraicGeometry',timePerQ:25,totalQ:4}))
+games.push(g('math-differential-geometry','׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'differentialGeometry',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-dsp-3','׳–׳™׳›׳¨׳•׳ DSP 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ DSP.','נ“»','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'dsp'}))
+games.push(g('mem-dsp-5','׳–׳™׳›׳¨׳•׳ DSP 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ DSP.','נ“»','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'dsp'}))
+
+games.push(g('pattern-great-icosidodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatIcosidodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-icosidodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallIcosidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-oxymoron','׳׳•׳§׳¡׳™׳׳•׳¨׳•׳','׳–׳”׳” ׳׳•׳§׳¡׳™׳׳•׳¨׳•׳ ׳‘׳©׳₪׳”.','נ˜µ','׳©׳₪׳”','word',{mode:'oxymoron',totalQ:8}))
+games.push(g('word-pleonasm','׳₪׳׳™׳׳•׳ ׳–׳','׳–׳”׳” ׳₪׳׳™׳׳•׳ ׳–׳ ׳‘׳©׳₪׳”.','נ—£ן¸','׳©׳₪׳”','word',{mode:'pleonasm',totalQ:8}))
+
+games.push(g('focus-dirac-sea','׳™׳ ׳“׳™׳¨׳׳§','׳–׳”׳” ׳™׳ ׳“׳™׳¨׳׳§.','נ','׳§׳©׳‘','focusFind',{mode:'diracSea',totalQ:10}))
+games.push(g('focus-casimir-effect','׳׳₪׳§׳˜ ׳§׳–׳™׳׳™׳¨','׳–׳”׳” ׳׳₪׳§׳˜ ׳§׳–׳™׳׳™׳¨.','ג›ן¸','׳§׳©׳‘','focusFind',{mode:'casimirEffect',totalQ:10}))
+
+games.push(g('aim-savate','׳¡׳׳‘׳׳˜','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳׳‘׳׳˜.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'savate',targets:10,duration:30}))
+games.push(g('aim-kickboxing','׳§׳™׳§׳‘׳•׳§׳¡','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳™׳§׳‘׳•׳§׳¡.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kickboxing',targets:10,duration:30}))
+
+games.push(g('typing-risc','׳”׳§׳׳“׳× RISC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ RISC.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'risc',totalWords:5}))
+games.push(g('typing-wsi','׳”׳§׳׳“׳× WSI','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ WSI.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'wsi',totalWords:5}))
+
+games.push(g('seq-icos-seventytwo','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 92 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:92,speed:200,mode:'icosSeventyTwo'}))
+games.push(g('seq-icos-seventythree','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 93 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:93,speed:200,mode:'icosSeventyThree'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-29x29-5','Corsi 29x29 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 29x29.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:29}))
+games.push(g('corsi-29x29-6','Corsi 29x29 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 29x29.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:29}))
+
+games.push(g('flanker-risc','׳₪׳׳ ׳§׳¨ RISC','׳–׳”׳” RISC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'risc'}))
+games.push(g('flanker-wsi','׳₪׳׳ ׳§׳¨ WSI','׳–׳”׳” WSI ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'wsi'}))
+
+games.push(g('taskswitch-risc','RISC ׳׳• CISC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ RISC ׳-CISC.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'risc'}))
+games.push(g('taskswitch-wsi','WSI ׳׳• MCP','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ WSI ׳-MCP.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'wsi'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-risc','Go/No-Go RISC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ RISC ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'risc'}))
+games.push(g('gongo-wsi','Go/No-Go WSI','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ WSI ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'wsi'}))
+
+games.push(g('stopsignal-risc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ RISC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ RISC ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'risc'}))
+games.push(g('stopsignal-wsi','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ WSI','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ WSI ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'wsi'}))
+
+games.push(g('keeptrack-risc','׳׳¢׳§׳‘ RISC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'risc'}))
+games.push(g('keeptrack-wsi','׳׳¢׳§׳‘ WSI','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'wsi'}))
+
+games.push(g('mentrot-ambiguous-cantor','׳§׳ ׳˜׳•׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳§׳ ׳˜׳•׳¨ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousCantor'}))
+games.push(g('mentrot-impossible-godel','׳’׳“׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳’׳“׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleGodel'}))
+
+games.push(g('vissearch-te-deum','׳—׳™׳₪׳•׳© ׳˜׳” ׳“׳׳•׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳˜׳” ׳“׳׳•׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'teDeum'}))
+games.push(g('vissearch-veni-creator','׳—׳™׳₪׳•׳© ׳•׳ ׳™ ׳§׳¨׳™׳׳˜׳•׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳•׳ ׳™ ׳§׳¨׳™׳׳˜׳•׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'veniCreator'}))
+
+games.push(g('compare-staccato','׳”׳©׳•׳•׳׳× ׳¡׳˜׳§׳׳˜׳•','׳”׳©׳•׳•׳” ׳¡׳˜׳§׳׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'staccato',totalQ:10}))
+games.push(g('compare-legato','׳”׳©׳•׳•׳׳× ׳׳’׳׳˜׳•','׳”׳©׳•׳•׳” ׳׳’׳׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'legato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-petra','׳₪׳˜׳¨׳”','׳‘׳ ׳” ׳₪׳˜׳¨׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'petra',totalQ:5}))
+games.push(g('logic-ephesus','׳׳₪׳¡׳•׳¡','׳‘׳ ׳” ׳׳₪׳¡׳•׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'ephesus',totalQ:5}))
+
+games.push(g('count-slepton','׳¡׳₪׳™׳¨׳× ׳¡׳׳₪׳˜׳•׳','׳¡׳₪׳•׳¨ ׳¡׳׳₪׳˜׳•׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'sleptons',max:20,totalQ:10}))
+games.push(g('count-squark','׳¡׳₪׳™׳¨׳× ׳¡׳§׳•׳•׳׳¨׳§','׳¡׳₪׳•׳¨ ׳¡׳§׳•׳•׳׳¨׳§ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'squarks',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-staccato','׳×׳’׳•׳‘׳” ׳¡׳˜׳§׳׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¡׳˜׳§׳׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'staccato'}))
+
+// BULK ADDITION 52 ג€” Ronna Wave 2
+games.push(g('math-category-theory','׳×׳•׳¨׳× ׳”׳§׳˜׳’׳•׳¨׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ”—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'categoryTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-homotopy-theory','׳×׳•׳¨׳× ׳”׳”׳•׳׳•׳˜׳•׳₪׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳•׳׳•׳˜׳•׳₪׳™׳”.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'homotopyTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-k-theory','׳×׳•׳¨׳× K','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× K.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'kTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-risc-3','׳–׳™׳›׳¨׳•׳ RISC 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ RISC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'risc'}))
+games.push(g('mem-risc-5','׳–׳™׳›׳¨׳•׳ RISC 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ RISC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'risc'}))
+
+games.push(g('pattern-great-stellated-dodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¡׳˜׳׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¡׳˜׳׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatStellatedDodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-great-icosidodecahedron-2','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳ 2','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatIcosidodecahedron2',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-hyperbole','׳”׳™׳₪׳¨׳‘׳•׳׳”','׳–׳”׳” ׳”׳™׳₪׳¨׳‘׳•׳׳” ׳‘׳©׳₪׳”.','נ“¢','׳©׳₪׳”','word',{mode:'hyperbole',totalQ:8}))
+games.push(g('word-litotes','׳׳™׳˜׳•׳˜׳¡','׳–׳”׳” ׳׳™׳˜׳•׳˜׳¡ ׳‘׳©׳₪׳”.','נ₪«','׳©׳₪׳”','word',{mode:'litotes',totalQ:8}))
+
+games.push(g('focus-hawking-radiation','׳§׳¨׳™׳ ׳× ׳”׳•׳§׳™׳ ׳’','׳–׳”׳” ׳§׳¨׳™׳ ׳× ׳”׳•׳§׳™׳ ׳’.','ג˜€ן¸','׳§׳©׳‘','focusFind',{mode:'hawkingRadiation',totalQ:10}))
+games.push(g('focus-virtual-particles','׳—׳׳§׳™׳§׳™׳ ׳•׳™׳¨׳˜׳•׳׳׳™׳™׳','׳–׳”׳” ׳—׳׳§׳™׳§׳™׳ ׳•׳™׳¨׳˜׳•׳׳׳™׳™׳.','ג¨','׳§׳©׳‘','focusFind',{mode:'virtualParticles',totalQ:10}))
+
+games.push(g('aim-escrima','׳׳¡׳§׳¨׳™׳׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳¡׳§׳¨׳™׳׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'escrima',targets:10,duration:30}))
+games.push(g('aim-kali','׳§׳׳׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳׳׳™.','ג”ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kali',targets:10,duration:30}))
+
+games.push(g('typing-cisc','׳”׳§׳׳“׳× CISC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CISC.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cisc',totalWords:5}))
+games.push(g('typing-mcp','׳”׳§׳׳“׳× MCP','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ MCP.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'mcp',totalWords:5}))
+
+games.push(g('seq-icos-seventyfour','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 94 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:94,speed:200,mode:'icosSeventyFour'}))
+games.push(g('seq-icos-seventyfive','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 95 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:95,speed:200,mode:'icosSeventyFive'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-29x29-7','Corsi 29x29 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 29x29.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:29}))
+games.push(g('corsi-29x29-8','Corsi 29x29 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 29x29.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:29}))
+
+games.push(g('flanker-cisc','׳₪׳׳ ׳§׳¨ CISC','׳–׳”׳” CISC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cisc'}))
+games.push(g('flanker-mcp','׳₪׳׳ ׳§׳¨ MCP','׳–׳”׳” MCP ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'mcp'}))
+
+games.push(g('taskswitch-cisc','CISC ׳׳• VLIW','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CISC ׳-VLIW.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cisc'}))
+games.push(g('taskswitch-mcp','MCP ׳׳• CMP','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ MCP ׳-CMP.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'mcp'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-cisc','Go/No-Go CISC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ CISC ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cisc'}))
+games.push(g('gongo-mcp','Go/No-Go MCP','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ MCP ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'mcp'}))
+
+games.push(g('stopsignal-cisc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CISC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ CISC ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cisc'}))
+games.push(g('stopsignal-mcp','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ MCP','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ MCP ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'mcp'}))
+
+games.push(g('keeptrack-cisc','׳׳¢׳§׳‘ CISC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cisc'}))
+games.push(g('keeptrack-mcp','׳׳¢׳§׳‘ MCP','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'mcp'}))
+
+games.push(g('mentrot-ambiguous-riemann','׳¨׳™׳׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳¨׳™׳׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousRiemann'}))
+games.push(g('mentrot-impossible-euler','׳׳•׳™׳׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳•׳™׳׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleEuler'}))
+
+games.push(g('vissearch-miserere','׳—׳™׳₪׳•׳© ׳׳™׳–׳¨׳¨׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳–׳¨׳¨׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'miserere'}))
+games.push(g('vissearch-stabat-mater','׳—׳™׳₪׳•׳© ׳¡׳˜׳׳‘׳׳˜ ׳׳׳˜׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳˜׳׳‘׳׳˜ ׳׳׳˜׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'stabatMater'}))
+
+games.push(g('compare-glissando','׳”׳©׳•׳•׳׳× ׳’׳׳™׳¡׳ ׳“׳•','׳”׳©׳•׳•׳” ׳’׳׳™׳¡׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'glissando',totalQ:10}))
+games.push(g('compare-portamento','׳”׳©׳•׳•׳׳× ׳₪׳•׳¨׳˜׳׳ ׳˜׳•','׳”׳©׳•׳•׳” ׳₪׳•׳¨׳˜׳׳ ׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'portamento',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-karnak','׳›׳¨׳ ׳§','׳‘׳ ׳” ׳›׳¨׳ ׳§ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'karnak',totalQ:5}))
+games.push(g('logic-luxor','׳׳•׳§׳¡׳•׳¨','׳‘׳ ׳” ׳׳•׳§׳¡׳•׳¨ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'luxor',totalQ:5}))
+
+games.push(g('count-gluino','׳¡׳₪׳™׳¨׳× ׳’׳׳•׳׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳’׳׳•׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gluinos',max:20,totalQ:10}))
+games.push(g('count-photino-2','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos2',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-glissando','׳×׳’׳•׳‘׳” ׳’׳׳™׳¡׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳’׳׳™׳¡׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'glissando'}))
+
+// BULK ADDITION 53 ג€” Quetta Wave 2
+games.push(g('math-cohomology','׳§׳•׳”׳•׳׳•׳׳•׳’׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳§׳•׳”׳•׳׳•׳׳•׳’׳™׳”.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cohomology',timePerQ:25,totalQ:4}))
+games.push(g('math-homology','׳”׳•׳׳•׳׳•׳’׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳”׳•׳׳•׳׳•׳’׳™׳”.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'homology',timePerQ:25,totalQ:4}))
+games.push(g('math-sheaf-theory','׳×׳•׳¨׳× ׳”׳©׳›׳‘׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳©׳›׳‘׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sheafTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-cisc-3','׳–׳™׳›׳¨׳•׳ CISC 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ CISC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'cisc'}))
+games.push(g('mem-cisc-5','׳–׳™׳›׳¨׳•׳ CISC 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ CISC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'cisc'}))
+
+games.push(g('pattern-great-rhombicosidodecahedron-2','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳ 2','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatRhombicosidodecahedron2',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-rhombicosidodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallRhombicosidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-zeugma','׳–׳•׳’׳׳”','׳–׳”׳” ׳–׳•׳’׳׳” ׳‘׳©׳₪׳”.','נ”—','׳©׳₪׳”','word',{mode:'zeugma',totalQ:8}))
+games.push(g('word-syllepsis','׳¡׳™׳׳₪׳¡׳™׳¡','׳–׳”׳” ׳¡׳™׳׳₪׳¡׳™׳¡ ׳‘׳©׳₪׳”.','נ”€','׳©׳₪׳”','word',{mode:'syllepsis',totalQ:8}))
+
+games.push(g('focus-vacuum-fluctuations','׳×׳ ׳•׳“׳•׳× ׳¨׳™׳§','׳–׳”׳” ׳×׳ ׳•׳“׳•׳× ׳¨׳™׳§.','נ€','׳§׳©׳‘','focusFind',{mode:'vacuumFluctuations',totalQ:10}))
+games.push(g('focus-zero-point-energy','׳׳ ׳¨׳’׳™׳™׳× ׳ ׳§׳•׳“׳× ׳”׳׳₪׳¡','׳–׳”׳” ׳׳ ׳¨׳’׳™׳™׳× ׳ ׳§׳•׳“׳× ׳׳₪׳¡.','ג¡','׳§׳©׳‘','focusFind',{mode:'zeroPointEnergy',totalQ:10}))
+
+games.push(g('aim-silat','׳¡׳™׳׳׳˜','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳™׳׳׳˜.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'silat',targets:10,duration:30}))
+games.push(g('aim-lima-lama','׳׳™׳׳” ׳׳׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳™׳׳” ׳׳׳”.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'limaLama',targets:10,duration:30}))
+
+games.push(g('typing-vliw','׳”׳§׳׳“׳× VLIW','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ VLIW.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'vliw',totalWords:5}))
+games.push(g('typing-cmp','׳”׳§׳׳“׳× CMP','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CMP.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cmp',totalWords:5}))
+
+games.push(g('seq-icos-seventysix','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 96 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:96,speed:200,mode:'icosSeventySix'}))
+games.push(g('seq-icos-seventyseven','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 97 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:97,speed:200,mode:'icosSeventySeven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-30x30-5','Corsi 30x30 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 30x30.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:30}))
+games.push(g('corsi-30x30-6','Corsi 30x30 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 30x30.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:30}))
+
+games.push(g('flanker-vliw','׳₪׳׳ ׳§׳¨ VLIW','׳–׳”׳” VLIW ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'vliw'}))
+games.push(g('flanker-cmp','׳₪׳׳ ׳§׳¨ CMP','׳–׳”׳” CMP ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cmp'}))
+
+games.push(g('taskswitch-vliw','VLIW ׳׳• EPIC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ VLIW ׳-EPIC.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'vliw'}))
+games.push(g('taskswitch-cmp','CMP ׳׳• SMP','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CMP ׳-SMP.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cmp'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-vliw','Go/No-Go VLIW','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ VLIW ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'vliw'}))
+games.push(g('gongo-cmp','Go/No-Go CMP','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ CMP ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cmp'}))
+
+games.push(g('stopsignal-vliw','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ VLIW','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ VLIW ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'vliw'}))
+games.push(g('stopsignal-cmp','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CMP','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ CMP ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cmp'}))
+
+games.push(g('keeptrack-vliw','׳׳¢׳§׳‘ VLIW','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'vliw'}))
+games.push(g('keeptrack-cmp','׳׳¢׳§׳‘ CMP','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cmp'}))
+
+games.push(g('mentrot-ambiguous-poincare','׳₪׳•׳׳ ׳§׳¨׳” ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳•׳׳ ׳§׳¨׳” ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPoincare'}))
+games.push(g('mentrot-impossible-hilbert','׳”׳™׳׳‘׳¨׳˜ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳”׳™׳׳‘׳¨׳˜ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleHilbert'}))
+
+games.push(g('vissearch-salve-regina','׳—׳™׳₪׳•׳© ׳¡׳׳׳‘׳” ׳¨׳’׳™׳ ׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳׳׳‘׳” ׳¨׳’׳™׳ ׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'salveRegina'}))
+games.push(g('vissearch-dies-irae','׳—׳™׳₪׳•׳© ׳“׳™׳׳¡ ׳׳™׳¨׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳“׳™׳׳¡ ׳׳™׳¨׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'diesIrae'}))
+
+games.push(g('compare-tenuto','׳”׳©׳•׳•׳׳× ׳˜׳ ׳•׳˜׳•','׳”׳©׳•׳•׳” ׳˜׳ ׳•׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'tenuto',totalQ:10}))
+games.push(g('compare-marcato','׳”׳©׳•׳•׳׳× ׳׳¨׳§׳׳˜׳•','׳”׳©׳•׳•׳” ׳׳¨׳§׳׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'marcato',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-valley-kings','׳¢׳׳§ ׳”׳׳׳›׳™׳','׳‘׳ ׳” ׳¢׳׳§ ׳”׳׳׳›׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'valleyOfKings',totalQ:5}))
+games.push(g('logic-abu-simbel','׳׳‘׳• ׳¡׳™׳׳‘׳','׳‘׳ ׳” ׳׳‘׳• ׳¡׳™׳׳‘׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'abuSimbel',totalQ:5}))
+
+games.push(g('count-neutralino','׳¡׳₪׳™׳¨׳× ׳ ׳™׳•׳˜׳¨׳׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳ ׳™׳•׳˜׳¨׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'neutralinos',max:20,totalQ:10}))
+games.push(g('count-chargino','׳¡׳₪׳™׳¨׳× ׳¦\'׳¨׳’\'׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳¦\'׳¨׳’\'׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'charginos',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-tenuto','׳×׳’׳•׳‘׳” ׳˜׳ ׳•׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳˜׳ ׳•׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'tenuto'}))
+
+// BULK ADDITION 54 ג€” Ronna Wave 3
+games.push(g('math-elliptic-curves','׳¢׳§׳•׳׳™׳ ׳׳׳™׳₪׳˜׳™׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¢׳§׳•׳׳™׳ ׳׳׳™׳₪׳˜׳™׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ellipticCurves',timePerQ:25,totalQ:4}))
+games.push(g('math-modular-forms','׳¦׳•׳¨׳•׳× ׳׳•׳“׳•׳׳¨׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¦׳•׳¨׳•׳× ׳׳•׳“׳•׳׳¨׳™׳•׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'modularForms',timePerQ:25,totalQ:4}))
+games.push(g('math-galois-theory','׳×׳•׳¨׳× ׳’׳׳•׳׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳’׳׳•׳׳”.','ג”ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'galoisTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-vliw-3','׳–׳™׳›׳¨׳•׳ VLIW 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ VLIW.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'vliw'}))
+games.push(g('mem-vliw-5','׳–׳™׳›׳¨׳•׳ VLIW 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ VLIW.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'vliw'}))
+
+games.push(g('pattern-great-icosihemidodecahedron-2','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳ 2','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatIcosihemidodecahedron2',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-icosihemidodecahedron-2','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳ 2','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳”׳׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallIcosihemidodecahedron2',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-alliteration','׳׳׳™׳˜׳¨׳¦׳™׳”','׳–׳”׳” ׳׳׳™׳˜׳¨׳¦׳™׳” ׳‘׳©׳₪׳”.','נ”„','׳©׳₪׳”','word',{mode:'alliteration',totalQ:8}))
+games.push(g('word-assonance','׳׳¡׳•׳ ׳ ׳¡','׳–׳”׳” ׳׳¡׳•׳ ׳ ׳¡ ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'assonance',totalQ:8}))
+
+games.push(g('focus-quantum-fluctuations','׳×׳ ׳•׳“׳•׳× ׳§׳•׳•׳ ׳˜׳™׳•׳×','׳–׳”׳” ׳×׳ ׳•׳“׳•׳× ׳§׳•׳•׳ ׳˜׳™׳•׳×.','ג›ן¸','׳§׳©׳‘','focusFind',{mode:'quantumFluctuations',totalQ:10}))
+games.push(g('focus-cosmic-microwave','׳§׳¨׳™׳ ׳× ׳׳™׳§׳¨׳•׳’׳ ׳§׳•׳¡׳׳™׳×','׳–׳”׳” ׳§׳¨׳™׳ ׳× ׳׳™׳§׳¨׳•׳’׳ ׳§׳•׳¡׳׳™׳×.','נ','׳§׳©׳‘','focusFind',{mode:'cosmicMicrowave',totalQ:10}))
+
+games.push(g('aim-ninjutsu','׳ ׳™׳ ׳’\'׳™׳˜׳¡׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳ ׳™׳ ׳’\'׳™׳˜׳¡׳•.','נ¥·','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'ninjutsu',targets:10,duration:30}))
+games.push(g('aim-samurai','׳¡׳׳•׳¨׳׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳׳•׳¨׳׳™.','ג”ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'samurai',targets:10,duration:30}))
+
+games.push(g('typing-epic','׳”׳§׳׳“׳× EPIC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ EPIC.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'epic',totalWords:5}))
+games.push(g('typing-smp','׳”׳§׳׳“׳× SMP','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SMP.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'smp',totalWords:5}))
+
+games.push(g('seq-icos-seventyeight','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 98 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:98,speed:200,mode:'icosSeventyEight'}))
+games.push(g('seq-icos-seventynine','׳¨׳¦׳£ ׳×׳©׳¢׳™׳ ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 99 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:99,speed:200,mode:'icosSeventyNine'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-30x30-7','Corsi 30x30 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 30x30.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:30}))
+games.push(g('corsi-30x30-8','Corsi 30x30 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 30x30.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:30}))
+
+games.push(g('flanker-epic','׳₪׳׳ ׳§׳¨ EPIC','׳–׳”׳” EPIC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'epic'}))
+games.push(g('flanker-smp','׳₪׳׳ ׳§׳¨ SMP','׳–׳”׳” SMP ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'smp'}))
+
+games.push(g('taskswitch-epic','EPIC ׳׳• IA-64','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ EPIC ׳-IA-64.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'epic'}))
+games.push(g('taskswitch-smp','SMP ׳׳• NUMA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SMP ׳-NUMA.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'smp'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-epic','Go/No-Go EPIC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ EPIC ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'epic'}))
+games.push(g('gongo-smp','Go/No-Go SMP','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SMP ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'smp'}))
+
+games.push(g('stopsignal-epic','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ EPIC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ EPIC ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'epic'}))
+games.push(g('stopsignal-smp','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SMP','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SMP ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'smp'}))
+
+games.push(g('keeptrack-epic','׳׳¢׳§׳‘ EPIC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'epic'}))
+games.push(g('keeptrack-smp','׳׳¢׳§׳‘ SMP','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'smp'}))
+
+games.push(g('mentrot-ambiguous-mandelbrot','׳׳ ׳“׳׳‘׳¨׳•׳˜ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳ ׳“׳׳‘׳¨׳•׳˜ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousMandelbrot'}))
+games.push(g('mentrot-impossible-julia','׳’\'׳•׳׳™׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳’\'׳•׳׳™׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleJulia'}))
+
+games.push(g('vissearch-pange-lingua','׳—׳™׳₪׳•׳© ׳₪׳׳ ׳” ׳׳™׳ ׳’\'׳•׳׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳׳ ׳” ׳׳™׳ ׳’\'׳•׳׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'pangeLingua'}))
+games.push(g('vissearch-ave-verum','׳—׳™׳₪׳•׳© ׳׳•׳•׳” ׳•׳¨׳•׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳•׳•׳” ׳•׳¨׳•׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'aveVerum'}))
+
+games.push(g('compare-forte','׳”׳©׳•׳•׳׳× ׳₪׳•׳¨׳˜׳”','׳”׳©׳•׳•׳” ׳₪׳•׳¨׳˜׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'forte',totalQ:10}))
+games.push(g('compare-piano','׳”׳©׳•׳•׳׳× ׳₪׳™׳׳ ׳•','׳”׳©׳•׳•׳” ׳₪׳™׳׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'piano',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-taj-mahal','׳˜׳׳’\' ׳׳”׳','׳‘׳ ׳” ׳˜׳׳’\' ׳׳”׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ•','׳׳•׳’׳™׳§׳”','logic',{mode:'tajMahal',totalQ:5}))
+games.push(g('logic-red-fort','׳”׳׳‘׳¦׳¨ ׳”׳׳“׳•׳','׳‘׳ ׳” ׳׳‘׳¦׳¨ ׳׳“׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'redFort',totalQ:5}))
+
+games.push(g('count-photino-3','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'photinos3',max:20,totalQ:10}))
+games.push(g('count-higgsino','׳¡׳₪׳™׳¨׳× ׳”׳™׳’׳¡׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳”׳™׳’׳¡׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'higgsinos',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-forte','׳×׳’׳•׳‘׳” ׳₪׳•׳¨׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳•׳¨׳˜׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'forte'}))
+
+// BULK ADDITION 55 ג€” Quetta Wave 3
+games.push(g('math-algebraic-topology','׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳׳׳’׳‘׳¨׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳׳׳’׳‘׳¨׳™׳×.','נ”—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'algebraicTopology',timePerQ:25,totalQ:4}))
+games.push(g('math-geometric-topology','׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳’׳™׳׳•׳׳˜׳¨׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳’׳™׳׳•׳׳˜׳¨׳™׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'geometricTopology',timePerQ:25,totalQ:4}))
+games.push(g('math-arithmetic-geometry','׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳׳¨׳™׳×׳׳˜׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳׳¨׳™׳×׳׳˜׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'arithmeticGeometry',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-epic-3','׳–׳™׳›׳¨׳•׳ EPIC 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ EPIC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'epic'}))
+games.push(g('mem-epic-5','׳–׳™׳›׳¨׳•׳ EPIC 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ EPIC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'epic'}))
+
+games.push(g('pattern-great-dodecahemicosacron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳”׳׳™׳§׳•׳¡׳§׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳”׳׳™׳§׳•׳¡׳§׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatDodecahemicosacron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-dodecahemicosacron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳“׳•׳“׳§׳”׳׳™׳§׳•׳¡׳§׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳“׳•׳“׳§׳”׳׳™׳§׳•׳¡׳§׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallDodecahemicosacron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-consonance','׳§׳•׳ ׳¡׳•׳ ׳ ׳¡','׳–׳”׳” ׳§׳•׳ ׳¡׳•׳ ׳ ׳¡ ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'consonance',totalQ:8}))
+games.push(g('word-onomatopoeia','׳׳•׳ ׳•׳׳˜׳•׳₪׳™׳׳”','׳–׳”׳” ׳׳•׳ ׳•׳׳˜׳•׳₪׳™׳׳” ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'onomatopoeia',totalQ:8}))
+
+games.push(g('focus-dark-energy-2','׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳” 2','׳–׳”׳” ׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳”.','ג«','׳§׳©׳‘','focusFind',{mode:'darkEnergy2',totalQ:10}))
+games.push(g('focus-dark-matter-2','׳—׳•׳׳¨ ׳׳₪׳ 2','׳–׳”׳” ׳—׳•׳׳¨ ׳׳₪׳.','ג«','׳§׳©׳‘','focusFind',{mode:'darkMatter2',totalQ:10}))
+
+games.push(g('aim-systema','׳¡׳™׳¡׳˜׳׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳™׳¡׳˜׳׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'systema',targets:10,duration:30}))
+games.push(g('aim-pankration','׳₪׳׳ ׳§׳¨׳׳˜׳™׳•׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳₪׳׳ ׳§׳¨׳׳˜׳™׳•׳.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'pankration',targets:10,duration:30}))
+
+games.push(g('typing-ia64','׳”׳§׳׳“׳× IA-64','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ IA-64.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ia64',totalWords:5}))
+games.push(g('typing-numa','׳”׳§׳׳“׳× NUMA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ NUMA.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'numa',totalWords:5}))
+
+games.push(g('seq-icos-eighty','׳¨׳¦׳£ ׳׳׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 100 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:100,speed:200,mode:'icosEighty'}))
+games.push(g('seq-icos-eightyone','׳¨׳¦׳£ ׳׳׳” ׳•׳׳—׳×','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 101 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:101,speed:200,mode:'icosEightyOne'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-31x31-5','Corsi 31x31 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 31x31.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:31}))
+games.push(g('corsi-31x31-6','Corsi 31x31 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 31x31.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:31}))
+
+games.push(g('flanker-ia64','׳₪׳׳ ׳§׳¨ IA-64','׳–׳”׳” IA-64 ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ia64'}))
+games.push(g('flanker-numa','׳₪׳׳ ׳§׳¨ NUMA','׳–׳”׳” NUMA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'numa'}))
+
+games.push(g('taskswitch-ia64','IA-64 ׳׳• x86-64','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ IA-64 ׳-x86-64.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ia64'}))
+games.push(g('taskswitch-numa','NUMA ׳׳• UMA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ NUMA ׳-UMA.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'numa'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-ia64','Go/No-Go IA-64','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ IA-64 ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ia64'}))
+games.push(g('gongo-numa','Go/No-Go NUMA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ NUMA ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'numa'}))
+
+games.push(g('stopsignal-ia64','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ IA-64','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ IA-64 ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ia64'}))
+games.push(g('stopsignal-numa','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ NUMA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ NUMA ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'numa'}))
+
+games.push(g('keeptrack-ia64','׳׳¢׳§׳‘ IA-64','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ia64'}))
+games.push(g('keeptrack-numa','׳׳¢׳§׳‘ NUMA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'numa'}))
+
+games.push(g('mentrot-ambiguous-sierpinski','׳¡׳™׳¨׳₪׳™׳ ׳¡׳§׳™ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳¡׳™׳¨׳₪׳™׳ ׳¡׳§׳™ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousSierpinski'}))
+games.push(g('mentrot-impossible-koch','׳§׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳§׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleKoch'}))
+
+games.push(g('vissearch-agnus-dei','׳—׳™׳₪׳•׳© ׳׳’׳ ׳•׳¡ ׳“׳׳™','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳’׳ ׳•׳¡ ׳“׳׳™ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'agnusDei'}))
+games.push(g('vissearch-kyrie','׳—׳™׳₪׳•׳© ׳§׳™׳¨׳™׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳™׳¨׳™׳™׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'kyrie'}))
+
+games.push(g('compare-mezzo-forte','׳”׳©׳•׳•׳׳× ׳׳¦׳• ׳₪׳•׳¨׳˜׳”','׳”׳©׳•׳•׳” ׳׳¦׳• ׳₪׳•׳¨׳˜׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'mezzoForte',totalQ:10}))
+games.push(g('compare-mezzo-piano','׳”׳©׳•׳•׳׳× ׳׳¦׳• ׳₪׳™׳׳ ׳•','׳”׳©׳•׳•׳” ׳׳¦׳• ׳₪׳™׳׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'mezzoPiano',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-masada','׳׳¦׳“׳”','׳‘׳ ׳” ׳׳¦׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'masada',totalQ:5}))
+games.push(g('logic-herodium','׳”׳¨׳•׳“׳™׳•׳','׳‘׳ ׳” ׳”׳¨׳•׳“׳™׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'herodium',totalQ:5}))
+
+games.push(g('count-wino-2','׳¡׳₪׳™׳¨׳× ׳•׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳•׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'winos2',max:20,totalQ:10}))
+games.push(g('count-zino','׳¡׳₪׳™׳¨׳× ׳–\'׳™׳ ׳•','׳¡׳₪׳•׳¨ ׳–\'׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'zinos',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-mezzo-forte','׳×׳’׳•׳‘׳” ׳׳¦׳• ׳₪׳•׳¨׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳¦׳• ׳₪׳•׳¨׳˜׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mezzoForte'}))
+
+// BULK ADDITION 56 ג€” Ronna Wave 4
+games.push(g('math-spectral-theory','׳×׳•׳¨׳× ׳”׳¡׳₪׳§׳˜׳¨׳•׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳¡׳₪׳§׳˜׳¨׳•׳.','נˆ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'spectralTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-representation-theory','׳×׳•׳¨׳× ׳”׳™׳™׳¦׳•׳’׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳™׳™׳¦׳•׳’׳™׳.','נ­','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'representationTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-harmonic-analysis','׳׳ ׳׳™׳–׳” ׳”׳¨׳׳•׳ ׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳”׳¨׳׳•׳ ׳™׳×.','נµ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'harmonicAnalysis',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-ia64-3','׳–׳™׳›׳¨׳•׳ IA-64 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ IA-64.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'ia64'}))
+games.push(g('mem-ia64-5','׳–׳™׳›׳¨׳•׳ IA-64 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ IA-64.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'ia64'}))
+
+games.push(g('pattern-great-icosacronic-hexecontahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatIcosacronicHexecontahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-icosacronic-hexecontahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallIcosacronicHexecontahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-cacophony','׳§׳§׳•׳₪׳•׳ ׳™׳”','׳–׳”׳” ׳§׳§׳•׳₪׳•׳ ׳™׳” ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'cacophony',totalQ:8}))
+games.push(g('word-euphony','׳׳•׳₪׳•׳ ׳™׳”','׳–׳”׳” ׳׳•׳₪׳•׳ ׳™׳” ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'euphony',totalQ:8}))
+
+games.push(g('focus-neutrino-oscillation','׳×׳ ׳•׳“׳•׳× ׳ ׳™׳•׳˜׳¨׳™׳ ׳•','׳–׳”׳” ׳×׳ ׳•׳“׳•׳× ׳ ׳™׳•׳˜׳¨׳™׳ ׳•.','ג›ן¸','׳§׳©׳‘','focusFind',{mode:'neutrinoOscillation',totalQ:10}))
+games.push(g('focus-solar-wind','׳¨׳•׳— ׳©׳׳©','׳–׳”׳” ׳¨׳•׳— ׳©׳׳©.','ג˜€ן¸','׳§׳©׳‘','focusFind',{mode:'solarWind',totalQ:10}))
+
+games.push(g('aim-hapkido','׳”׳₪׳§׳™׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳”׳₪׳§׳™׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'hapkido',targets:10,duration:30}))
+games.push(g('aim-krav-maga','׳§׳¨׳‘ ׳׳’׳¢','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳‘ ׳׳’׳¢.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kravMaga',targets:10,duration:30}))
+
+games.push(g('typing-x8664','׳”׳§׳׳“׳× x86-64','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ x86-64.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'x8664',totalWords:5}))
+games.push(g('typing-uma','׳”׳§׳׳“׳× UMA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ UMA.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'uma',totalWords:5}))
+
+games.push(g('seq-icos-eightytwo','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 102 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:102,speed:200,mode:'icosEightyTwo'}))
+games.push(g('seq-icos-eightythree','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 103 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:103,speed:200,mode:'icosEightyThree'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-31x31-7','Corsi 31x31 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 31x31.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:31}))
+games.push(g('corsi-31x31-8','Corsi 31x31 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 31x31.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:31}))
+
+games.push(g('flanker-x8664','׳₪׳׳ ׳§׳¨ x86-64','׳–׳”׳” x86-64 ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'x8664'}))
+games.push(g('flanker-uma','׳₪׳׳ ׳§׳¨ UMA','׳–׳”׳” UMA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'uma'}))
+
+games.push(g('taskswitch-x8664','x86-64 ׳׳• ARM64','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ x86-64 ׳-ARM64.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'x8664'}))
+games.push(g('taskswitch-uma','UMA ׳׳• ccNUMA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ UMA ׳-ccNUMA.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'uma'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-x8664','Go/No-Go x86-64','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ x86-64 ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'x8664'}))
+games.push(g('gongo-uma','Go/No-Go UMA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ UMA ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'uma'}))
+
+games.push(g('stopsignal-x8664','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ x86-64','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ x86-64 ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'x8664'}))
+games.push(g('stopsignal-uma','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ UMA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ UMA ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'uma'}))
+
+games.push(g('keeptrack-x8664','׳׳¢׳§׳‘ x86-64','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'x8664'}))
+games.push(g('keeptrack-uma','׳׳¢׳§׳‘ UMA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'uma'}))
+
+games.push(g('mentrot-ambiguous-peano','׳₪׳™׳׳ ׳• ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳™׳׳ ׳• ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPeano'}))
+games.push(g('mentrot-impossible-cantor','׳§׳ ׳˜׳•׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳§׳ ׳˜׳•׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleCantor'}))
+
+games.push(g('vissearch-gloria','׳—׳™׳₪׳•׳© ׳’׳׳•׳¨׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳׳•׳¨׳™׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'gloria'}))
+games.push(g('vissearch-credo','׳—׳™׳₪׳•׳© ׳§׳¨׳“׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳¨׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'credo'}))
+
+games.push(g('compare-sforzando','׳”׳©׳•׳•׳׳× ׳¡׳₪׳•׳¨׳¦׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¡׳₪׳•׳¨׳¦׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'sforzando',totalQ:10}))
+games.push(g('compare-fortepiano','׳”׳©׳•׳•׳׳× ׳₪׳•׳¨׳˜׳₪׳™׳׳ ׳•','׳”׳©׳•׳•׳” ׳₪׳•׳¨׳˜׳₪׳™׳׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'fortepiano',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-qumran','׳§׳•׳׳¨׳׳','׳‘׳ ׳” ׳§׳•׳׳¨׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'qumran',totalQ:5}))
+games.push(g('logic-jericho','׳™׳¨׳™׳—׳•','׳‘׳ ׳” ׳™׳¨׳™׳—׳• ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'jericho',totalQ:5}))
+
+games.push(g('count-gravitino-2','׳¡׳₪׳™׳¨׳× ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gravitinos2',max:20,totalQ:10}))
+games.push(g('count-photino-4','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos4',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-sforzando','׳×׳’׳•׳‘׳” ׳¡׳₪׳•׳¨׳¦׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¡׳₪׳•׳¨׳¦׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'sforzando'}))
+
+// BULK ADDITION 57 ג€” Quetta Wave 4
+games.push(g('math-operator-theory','׳×׳•׳¨׳× ׳”׳׳•׳₪׳¨׳˜׳•׳¨׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳•׳₪׳¨׳˜׳•׳¨׳™׳.','נ›ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'operatorTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-ergodic-theory','׳×׳•׳¨׳× ׳׳¨׳’׳•׳“׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳¨׳’׳•׳“׳™׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ergodicTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-stochastic-processes','׳×׳”׳׳™׳›׳™׳ ׳¡׳˜׳•׳›׳¡׳˜׳™׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳”׳׳™׳›׳™׳ ׳¡׳˜׳•׳›׳¡׳˜׳™׳™׳.','נ²','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'stochasticProcesses',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-x8664-3','׳–׳™׳›׳¨׳•׳ x86-64 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ x86-64.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'x8664'}))
+games.push(g('mem-x8664-5','׳–׳™׳›׳¨׳•׳ x86-64 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ x86-64.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'x8664'}))
+
+games.push(g('pattern-great-dodecacronic-hexecontahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳“׳•׳“׳§׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatDodecacronicHexecontahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-dodecacronic-hexecontahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳“׳•׳“׳§׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳“׳•׳“׳§׳§׳¨׳•׳ ׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallDodecacronicHexecontahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-aphorism','׳׳₪׳•׳¨׳™׳–׳','׳–׳”׳” ׳׳₪׳•׳¨׳™׳–׳ ׳‘׳©׳₪׳”.','נ’¡','׳©׳₪׳”','word',{mode:'aphorism',totalQ:8}))
+games.push(g('word-maxim','׳׳§׳¡׳™׳','׳–׳”׳” ׳׳§׳¡׳™׳ ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'maxim',totalQ:8}))
+
+games.push(g('focus-coronal-mass-ejection','׳”׳©׳׳—׳× ׳”׳׳•׳ ׳™׳× ׳§׳•׳¨׳•׳ ׳׳™׳×','׳–׳”׳” ׳”׳©׳׳—׳× ׳”׳׳•׳ ׳™׳× ׳§׳•׳¨׳•׳ ׳׳™׳×.','ג˜€ן¸','׳§׳©׳‘','focusFind',{mode:'coronalMassEjection',totalQ:10}))
+games.push(g('focus-gamma-ray-burst','׳₪׳™׳¦׳•׳¥ ׳§׳¨׳ ׳™ ׳’׳׳','׳–׳”׳” ׳₪׳™׳¦׳•׳¥ ׳§׳¨׳ ׳™ ׳’׳׳.','נ’¥','׳§׳©׳‘','focusFind',{mode:'gammaRayBurst',totalQ:10}))
+
+games.push(g('aim-bartitsu','׳‘׳¨׳˜׳™׳˜׳¡׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳‘׳¨׳˜׳™׳˜׳¡׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'bartitsu',targets:10,duration:30}))
+games.push(g('aim-sambo','׳¡׳׳‘׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳׳‘׳•.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'sambo',targets:10,duration:30}))
+
+games.push(g('typing-arm64','׳”׳§׳׳“׳× ARM64','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ARM64.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'arm64',totalWords:5}))
+games.push(g('typing-ccnuma','׳”׳§׳׳“׳× ccNUMA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ ccNUMA.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ccnuma',totalWords:5}))
+
+games.push(g('seq-icos-eightyfour','׳¨׳¦׳£ ׳׳׳” ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 104 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:104,speed:200,mode:'icosEightyFour'}))
+games.push(g('seq-icos-eightyfive','׳¨׳¦׳£ ׳׳׳” ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 105 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:105,speed:200,mode:'icosEightyFive'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-32x32-5','Corsi 32x32 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 32x32.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:32}))
+games.push(g('corsi-32x32-6','Corsi 32x32 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 32x32.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:32}))
+
+games.push(g('flanker-arm64','׳₪׳׳ ׳§׳¨ ARM64','׳–׳”׳” ARM64 ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'arm64'}))
+games.push(g('flanker-ccnuma','׳₪׳׳ ׳§׳¨ ccNUMA','׳–׳”׳” ccNUMA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('taskswitch-arm64','ARM64 ׳׳• RISC-V','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ARM64 ׳-RISC-V.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'arm64'}))
+games.push(g('taskswitch-ccnuma','ccNUMA ׳׳• COMA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ ccNUMA ׳-COMA.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-arm64','Go/No-Go ARM64','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ ARM64 ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'arm64'}))
+games.push(g('gongo-ccnuma','Go/No-Go ccNUMA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ ccNUMA ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('stopsignal-arm64','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ARM64','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ ARM64 ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'arm64'}))
+games.push(g('stopsignal-ccnuma','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ ccNUMA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ ccNUMA ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('keeptrack-arm64','׳׳¢׳§׳‘ ARM64','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'arm64'}))
+games.push(g('keeptrack-ccnuma','׳׳¢׳§׳‘ ccNUMA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ccnuma'}))
+
+games.push(g('mentrot-ambiguous-bernoulli','׳‘׳¨׳ ׳•׳׳™ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳‘׳¨׳ ׳•׳׳™ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousBernoulli'}))
+games.push(g('mentrot-impossible-laplace','׳׳₪׳׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳₪׳׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleLaplace'}))
+
+games.push(g('vissearch-sanctus','׳—׳™׳₪׳•׳© ׳¡׳ ׳§׳˜׳•׳¡','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳ ׳§׳˜׳•׳¡ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'sanctus'}))
+games.push(g('vissearch-benedictus','׳—׳™׳₪׳•׳© ׳‘׳ ׳“׳™׳§׳˜׳•׳¡','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳‘׳ ׳“׳™׳§׳˜׳•׳¡ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'benedictus'}))
+
+games.push(g('compare-animato','׳”׳©׳•׳•׳׳× ׳׳ ׳™׳׳˜׳•','׳”׳©׳•׳•׳” ׳׳ ׳™׳׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'animato',totalQ:10}))
+games.push(g('compare-mosso','׳”׳©׳•׳•׳׳× ׳׳•׳¡׳•','׳”׳©׳•׳•׳” ׳׳•׳¡׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'mosso',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-masada-2','׳׳¦׳“׳” 2','׳‘׳ ׳” ׳׳¦׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'masada2',totalQ:5}))
+games.push(g('logic-caesarea','׳§׳™׳¡׳¨׳™׳”','׳‘׳ ׳” ׳§׳™׳¡׳¨׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'caesarea',totalQ:5}))
+
+games.push(g('count-photino-5','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 5','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'photinos5',max:20,totalQ:10}))
+games.push(g('count-gluino-2','׳¡׳₪׳™׳¨׳× ׳’׳׳•׳׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳’׳׳•׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'gluinos2',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-animato','׳×׳’׳•׳‘׳” ׳׳ ׳™׳׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳ ׳™׳׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'animato'}))
+
+// BULK ADDITION 58 ג€” Ronna Wave 5
+games.push(g('math-dynamical-systems','׳׳¢׳¨׳›׳•׳× ׳“׳™׳ ׳׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳¢׳¨׳›׳•׳× ׳“׳™׳ ׳׳™׳•׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'dynamicalSystems',timePerQ:25,totalQ:4}))
+games.push(g('math-chaos-dynamics','׳“׳™׳ ׳׳™׳§׳× ׳›׳׳•׳¡','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳“׳™׳ ׳׳™׳§׳× ׳›׳׳•׳¡.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'chaosDynamics',timePerQ:25,totalQ:4}))
+games.push(g('math-bifurcation-theory','׳×׳•׳¨׳× ׳”׳‘׳™׳₪׳•׳¨׳§׳¦׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳‘׳™׳₪׳•׳¨׳§׳¦׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'bifurcationTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-arm64-3','׳–׳™׳›׳¨׳•׳ ARM64 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ ARM64.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'arm64'}))
+games.push(g('mem-arm64-5','׳–׳™׳›׳¨׳•׳ ARM64 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ ARM64.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'arm64'}))
+
+games.push(g('pattern-great-deltoidal-hexecontahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳“׳׳×׳•׳׳™׳“׳׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳“׳׳×׳•׳׳™׳“׳׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatDeltoidalHexecontahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-deltoidal-hexecontahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳“׳׳×׳•׳׳™׳“׳׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳“׳׳×׳•׳׳™׳“׳׳™ ׳”׳›׳¡׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallDeltoidalHexecontahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-epigram','׳׳₪׳™׳’׳¨׳׳”','׳–׳”׳” ׳׳₪׳™׳’׳¨׳׳” ׳‘׳©׳₪׳”.','ג¨','׳©׳₪׳”','word',{mode:'epigram',totalQ:8}))
+games.push(g('word-proverb','׳₪׳×׳’׳','׳–׳”׳” ׳₪׳×׳’׳ ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'proverb',totalQ:8}))
+
+games.push(g('focus-magnetar','׳׳’׳ ׳˜׳׳¨','׳–׳”׳” ׳׳’׳ ׳˜׳׳¨.','נ','׳§׳©׳‘','focusFind',{mode:'magnetar',totalQ:10}))
+games.push(g('focus-pulsar','׳₪׳•׳׳¡׳׳¨','׳–׳”׳” ׳₪׳•׳׳¡׳׳¨.','ג­','׳§׳©׳‘','focusFind',{mode:'pulsar',totalQ:10}))
+
+games.push(g('aim-kajukenbo','׳§׳׳’\'׳•׳§׳ ׳‘׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳׳’\'׳•׳§׳ ׳‘׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kajukenbo',targets:10,duration:30}))
+games.push(g('aim-shorinji-kenpo','׳©׳•׳¨׳™׳ ׳’\'׳™ ׳§׳׳₪׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳©׳•׳¨׳™׳ ׳’\'׳™ ׳§׳׳₪׳•.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'shorinjiKenpo',targets:10,duration:30}))
+
+games.push(g('typing-riscv','׳”׳§׳׳“׳× RISC-V','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ RISC-V.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'riscv',totalWords:5}))
+games.push(g('typing-coma','׳”׳§׳׳“׳× COMA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ COMA.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'coma',totalWords:5}))
+
+games.push(g('seq-icos-eightysix','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 106 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:106,speed:200,mode:'icosEightySix'}))
+games.push(g('seq-icos-eightyseven','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 107 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:107,speed:200,mode:'icosEightySeven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-32x32-7','Corsi 32x32 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 32x32.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:32}))
+games.push(g('corsi-32x32-8','Corsi 32x32 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 32x32.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:32}))
+
+games.push(g('flanker-riscv','׳₪׳׳ ׳§׳¨ RISC-V','׳–׳”׳” RISC-V ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'riscv'}))
+games.push(g('flanker-coma','׳₪׳׳ ׳§׳¨ COMA','׳–׳”׳” COMA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'coma'}))
+
+games.push(g('taskswitch-riscv','RISC-V ׳׳• MIPS','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ RISC-V ׳-MIPS.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'riscv'}))
+games.push(g('taskswitch-coma','COMA ׳׳• NCC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ COMA ׳-NCC.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'coma'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-riscv','Go/No-Go RISC-V','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ RISC-V ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'riscv'}))
+games.push(g('gongo-coma','Go/No-Go COMA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ COMA ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'coma'}))
+
+games.push(g('stopsignal-riscv','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ RISC-V','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ RISC-V ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'riscv'}))
+games.push(g('stopsignal-coma','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ COMA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ COMA ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'coma'}))
+
+games.push(g('keeptrack-riscv','׳׳¢׳§׳‘ RISC-V','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'riscv'}))
+games.push(g('keeptrack-coma','׳׳¢׳§׳‘ COMA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'coma'}))
+
+games.push(g('mentrot-ambiguous-markov','׳׳¨׳§׳•׳‘ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳¨׳§׳•׳‘ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousMarkov'}))
+games.push(g('mentrot-impossible-chebyshev','׳©׳‘׳™׳©׳‘ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳©׳‘׳™׳©׳‘ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleChebyshev'}))
+
+games.push(g('vissearch-pater-noster','׳—׳™׳₪׳•׳© ׳₪׳׳˜׳¨ ׳ ׳•׳¡׳˜׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳׳˜׳¨ ׳ ׳•׳¡׳˜׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'paterNoster'}))
+games.push(g('vissearch-agnus-dei-2','׳—׳™׳₪׳•׳© ׳׳’׳ ׳•׳¡ ׳“׳׳™ 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳’׳ ׳•׳¡ ׳“׳׳™ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'agnusDei2'}))
+
+games.push(g('compare-morendo','׳”׳©׳•׳•׳׳× ׳׳•׳¨׳ ׳“׳•','׳”׳©׳•׳•׳” ׳׳•׳¨׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'morendo',totalQ:10}))
+games.push(g('compare-perdendosi','׳”׳©׳•׳•׳׳× ׳₪׳¨׳“׳ ׳“׳•׳¡׳™','׳”׳©׳•׳•׳” ׳₪׳¨׳“׳ ׳“׳•׳¡׳™ ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'perdendosi',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-masada-3','׳׳¦׳“׳” 3','׳‘׳ ׳” ׳׳¦׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ°','׳׳•׳’׳™׳§׳”','logic',{mode:'masada3',totalQ:5}))
+games.push(g('logic-gamla','׳’׳׳׳','׳‘׳ ׳” ׳’׳׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'gamla',totalQ:5}))
+
+games.push(g('count-higgsino-2','׳¡׳₪׳™׳¨׳× ׳”׳™׳’׳¡׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳”׳™׳’׳¡׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'higgsinos2',max:20,totalQ:10}))
+games.push(g('count-photino-6','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 6','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos6',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-morendo','׳×׳’׳•׳‘׳” ׳׳•׳¨׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳•׳¨׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'morendo'}))
+
+// BULK ADDITION 59 ג€” Quetta Wave 5
+games.push(g('math-information-theory','׳×׳•׳¨׳× ׳”׳׳™׳ ׳₪׳•׳¨׳׳¦׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳™׳ ׳₪׳•׳¨׳׳¦׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'informationTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-control-theory','׳×׳•׳¨׳× ׳”׳‘׳§׳¨׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳‘׳§׳¨׳”.','נ›ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'controlTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-game-theory','׳×׳•׳¨׳× ׳”׳׳©׳—׳§׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳©׳—׳§׳™׳.','נ²','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'gameTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-riscv-3','׳–׳™׳›׳¨׳•׳ RISC-V 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ RISC-V.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'riscv'}))
+games.push(g('mem-riscv-5','׳–׳™׳›׳¨׳•׳ RISC-V 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ RISC-V.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'riscv'}))
+
+games.push(g('pattern-great-disdyakis-dodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatDisdyakisDodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-disdyakis-dodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallDisdyakisDodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-riddle','׳—׳™׳“׳”','׳–׳”׳” ׳—׳™׳“׳” ׳‘׳©׳₪׳”.','נ₪”','׳©׳₪׳”','word',{mode:'riddle',totalQ:8}))
+games.push(g('word-tongue-twister','׳׳§׳ ׳׳©׳•׳','׳–׳”׳” ׳׳§׳ ׳׳©׳•׳ ׳‘׳©׳₪׳”.','נ‘…','׳©׳₪׳”','word',{mode:'tongueTwister',totalQ:8}))
+
+games.push(g('focus-quasar','׳§׳•׳•׳׳¡׳¨','׳–׳”׳” ׳§׳•׳•׳׳¡׳¨.','ג­','׳§׳©׳‘','focusFind',{mode:'quasar',totalQ:10}))
+games.push(g('focus-blazar','׳‘׳׳–׳׳¨','׳–׳”׳” ׳‘׳׳–׳׳¨.','נ','׳§׳©׳‘','focusFind',{mode:'blazar',totalQ:10}))
+
+games.push(g('aim-jeet-kune-do','׳’\'׳™׳˜ ׳§׳•׳ ׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳’\'׳™׳˜ ׳§׳•׳ ׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'jeetKuneDo',targets:10,duration:30}))
+games.push(g('aim-wing-chun','׳•׳™׳ ׳’ ׳¦\'׳•׳','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳•׳™׳ ׳’ ׳¦\'׳•׳.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'wingChun',targets:10,duration:30}))
+
+games.push(g('typing-mips','׳”׳§׳׳“׳× MIPS','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ MIPS.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'mips',totalWords:5}))
+games.push(g('typing-ncc','׳”׳§׳׳“׳× NCC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ NCC.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ncc',totalWords:5}))
+
+games.push(g('seq-icos-eightyeight','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 108 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:108,speed:200,mode:'icosEightyEight'}))
+games.push(g('seq-icos-eightynine','׳¨׳¦׳£ ׳׳׳” ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 109 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:109,speed:200,mode:'icosEightyNine'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-33x33-5','Corsi 33x33 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 33x33.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:33}))
+games.push(g('corsi-33x33-6','Corsi 33x33 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 33x33.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:33}))
+
+games.push(g('flanker-mips','׳₪׳׳ ׳§׳¨ MIPS','׳–׳”׳” MIPS ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'mips'}))
+games.push(g('flanker-ncc','׳₪׳׳ ׳§׳¨ NCC','׳–׳”׳” NCC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ncc'}))
+
+games.push(g('taskswitch-mips','MIPS ׳׳• SPARC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ MIPS ׳-SPARC.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'mips'}))
+games.push(g('taskswitch-ncc','NCC ׳׳• CC-NUMA','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ NCC ׳-CC-NUMA.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ncc'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-mips','Go/No-Go MIPS','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ MIPS ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'mips'}))
+games.push(g('gongo-ncc','Go/No-Go NCC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ NCC ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ncc'}))
+
+games.push(g('stopsignal-mips','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ MIPS','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ MIPS ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'mips'}))
+games.push(g('stopsignal-ncc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ NCC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ NCC ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ncc'}))
+
+games.push(g('keeptrack-mips','׳׳¢׳§׳‘ MIPS','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'mips'}))
+games.push(g('keeptrack-ncc','׳׳¢׳§׳‘ NCC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ncc'}))
+
+games.push(g('mentrot-ambiguous-weierstrass','׳•׳™׳™׳¨׳©׳˜׳¨׳׳¡ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳•׳™׳™׳¨׳©׳˜׳¨׳׳¡ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousWeierstrass'}))
+games.push(g('mentrot-impossible-legendre','׳׳–\'׳ ׳“׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳–\'׳ ׳“׳¨ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleLegendre'}))
+
+games.push(g('vissearch-ave-maria','׳—׳™׳₪׳•׳© ׳׳•׳•׳” ׳׳¨׳™׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳•׳•׳” ׳׳¨׳™׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'aveMaria'}))
+games.push(g('vissearch-panis-angelicus','׳—׳™׳₪׳•׳© ׳₪׳׳ ׳™׳¡ ׳׳ ׳’\'׳׳™׳§׳•׳¡','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳׳ ׳™׳¡ ׳׳ ׳’\'׳׳™׳§׳•׳¡ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'panisAngelicus'}))
+
+games.push(g('compare-larghetto','׳”׳©׳•׳•׳׳× ׳׳¨׳’\'׳˜׳•','׳”׳©׳•׳•׳” ׳׳¨׳’\'׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'larghetto',totalQ:10}))
+games.push(g('compare-adagietto','׳”׳©׳•׳•׳׳× ׳׳“׳’\'׳™׳˜׳•','׳”׳©׳•׳•׳” ׳׳“׳’\'׳™׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'adagietto',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-gamla-2','׳’׳׳׳ 2','׳‘׳ ׳” ׳’׳׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'gamla2',totalQ:5}))
+games.push(g('logic-hippos','׳”׳™׳₪׳•׳¡','׳‘׳ ׳” ׳”׳™׳₪׳•׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'hippos',totalQ:5}))
+
+games.push(g('count-gluino-3','׳¡׳₪׳™׳¨׳× ׳’׳׳•׳׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳’׳׳•׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gluinos3',max:20,totalQ:10}))
+games.push(g('count-squark-2','׳¡׳₪׳™׳¨׳× ׳¡׳§׳•׳•׳׳¨׳§ 2','׳¡׳₪׳•׳¨ ׳¡׳§׳•׳•׳׳¨׳§ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'squarks2',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-larghetto','׳×׳’׳•׳‘׳” ׳׳¨׳’\'׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳¨׳’\'׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'larghetto'}))
+
+// BULK ADDITION 60 ג€” Final Wave
+games.push(g('math-decision-theory','׳×׳•׳¨׳× ׳”׳”׳—׳׳˜׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳—׳׳˜׳•׳×.','נ¯','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'decisionTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-optimization','׳׳•׳₪׳˜׳™׳׳™׳–׳¦׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳•׳₪׳˜׳™׳׳™׳–׳¦׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'optimization',timePerQ:25,totalQ:4}))
+games.push(g('math-network-theory','׳×׳•׳¨׳× ׳”׳¨׳©׳×׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳¨׳©׳×׳•׳×.','נ•¸ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'networkTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-mips-3','׳–׳™׳›׳¨׳•׳ MIPS 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ MIPS.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'mips'}))
+games.push(g('mem-mips-5','׳–׳™׳›׳¨׳•׳ MIPS 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ MIPS.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'mips'}))
+
+games.push(g('pattern-great-disdyakis-triacontahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳˜׳¨׳™׳׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳˜׳¨׳™׳׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatDisdyakisTriacontahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-disdyakis-triacontahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳˜׳¨׳™׳׳§׳•׳ ׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳“׳™׳¡׳“׳™׳׳§׳™׳¡ ׳˜׳¨׳™׳׳§׳•׳ ׳˜׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallDisdyakisTriacontahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-acronym','׳׳§׳¨׳•׳ ׳™׳','׳–׳”׳” ׳׳§׳¨׳•׳ ׳™׳ ׳‘׳©׳₪׳”.','נ”₪','׳©׳₪׳”','word',{mode:'acronym',totalQ:8}))
+games.push(g('word-backronym','׳‘׳׳§׳¨׳•׳ ׳™׳','׳–׳”׳” ׳‘׳׳§׳¨׳•׳ ׳™׳ ׳‘׳©׳₪׳”.','נ”™','׳©׳₪׳”','word',{mode:'backronym',totalQ:8}))
+
+games.push(g('focus-supernova-2','׳¡׳•׳₪׳¨׳ ׳•׳‘׳” 2','׳–׳”׳” ׳¡׳•׳₪׳¨׳ ׳•׳‘׳”.','נ’¥','׳§׳©׳‘','focusFind',{mode:'supernova2',totalQ:10}))
+games.push(g('focus-neutron-star','׳›׳•׳›׳‘ ׳ ׳™׳™׳˜׳¨׳•׳ ׳™׳','׳–׳”׳” ׳›׳•׳›׳‘ ׳ ׳™׳™׳˜׳¨׳•׳ ׳™׳.','ג­','׳§׳©׳‘','focusFind',{mode:'neutronStar',totalQ:10}))
+
+games.push(g('aim-taekwondo','׳˜׳׳§׳•׳•׳ ׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳˜׳׳§׳•׳•׳ ׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'taekwondo',targets:10,duration:30}))
+games.push(g('aim-karate','׳§׳¨׳׳˜׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳׳˜׳”.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'karate',targets:10,duration:30}))
+
+games.push(g('typing-sparc','׳”׳§׳׳“׳× SPARC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SPARC.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'sparc',totalWords:5}))
+games.push(g('typing-ccnuma','׳”׳§׳׳“׳× CC-NUMA','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CC-NUMA.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ccnuma',totalWords:5}))
+
+games.push(g('seq-icos-ninety','׳¨׳¦׳£ ׳׳׳” ׳•׳¢׳©׳¨','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 110 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:110,speed:200,mode:'icosNinety'}))
+games.push(g('seq-icos-ninetyone','׳¨׳¦׳£ ׳׳׳” ׳•׳׳—׳× ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 111 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:111,speed:200,mode:'icosNinetyOne'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-33x33-7','Corsi 33x33 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 33x33.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:33}))
+games.push(g('corsi-33x33-8','Corsi 33x33 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 33x33.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:33}))
+
+games.push(g('flanker-sparc','׳₪׳׳ ׳§׳¨ SPARC','׳–׳”׳” SPARC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'sparc'}))
+games.push(g('flanker-ccnuma','׳₪׳׳ ׳§׳¨ CC-NUMA','׳–׳”׳” CC-NUMA ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('taskswitch-sparc','SPARC ׳׳• PowerPC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SPARC ׳-PowerPC.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'sparc'}))
+games.push(g('taskswitch-ccnuma','CC-NUMA ׳׳• SCI','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CC-NUMA ׳-SCI.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-sparc','Go/No-Go SPARC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SPARC ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'sparc'}))
+games.push(g('gongo-ccnuma','Go/No-Go CC-NUMA','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ CC-NUMA ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('stopsignal-sparc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SPARC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SPARC ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'sparc'}))
+games.push(g('stopsignal-ccnuma','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CC-NUMA','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ CC-NUMA ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ccnuma'}))
+
+games.push(g('keeptrack-sparc','׳׳¢׳§׳‘ SPARC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'sparc'}))
+games.push(g('keeptrack-ccnuma','׳׳¢׳§׳‘ CC-NUMA','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ccnuma'}))
+
+games.push(g('mentrot-ambiguous-fourier','׳₪׳•׳¨׳™׳™׳” ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳•׳¨׳™׳™׳” ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousFourier'}))
+games.push(g('mentrot-impossible-gauss','׳’׳׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳’׳׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleGauss'}))
+
+games.push(g('vissearch-requiem','׳—׳™׳₪׳•׳© ׳¨׳§׳•׳•׳™׳׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳§׳•׳•׳™׳׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'requiem'}))
+games.push(g('vissearch-te-deum-2','׳—׳™׳₪׳•׳© ׳˜׳” ׳“׳׳•׳ 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳˜׳” ׳“׳׳•׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'teDeum2'}))
+
+games.push(g('compare-andante','׳”׳©׳•׳•׳׳× ׳׳ ׳“׳ ׳˜׳”','׳”׳©׳•׳•׳” ׳׳ ׳“׳ ׳˜׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'andante',totalQ:10}))
+games.push(g('compare-allegretto','׳”׳©׳•׳•׳׳× ׳׳׳’׳¨׳˜׳•','׳”׳©׳•׳•׳” ׳׳׳’׳¨׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'allegretto',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-hippos-2','׳”׳™׳₪׳•׳¡ 2','׳‘׳ ׳” ׳”׳™׳₪׳•׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'hippos2',totalQ:5}))
+games.push(g('logic-sepphoris','׳¡׳₪׳•׳¨׳™׳¡','׳‘׳ ׳” ׳¡׳₪׳•׳¨׳™׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'sepphoris',totalQ:5}))
+
+games.push(g('count-wino-3','׳¡׳₪׳™׳¨׳× ׳•׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳•׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'winos3',max:20,totalQ:10}))
+games.push(g('count-zino-2','׳¡׳₪׳™׳¨׳× ׳–\'׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳–\'׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'zinos2',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-andante','׳×׳’׳•׳‘׳” ׳׳ ׳“׳ ׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳ ׳“׳ ׳˜׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'andante'}))
+
+// BULK ADDITION 61 ג€” Ultra Wave
+games.push(g('math-complex-analysis','׳׳ ׳׳™׳–׳” ׳׳¨׳•׳›׳‘׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳׳¨׳•׳›׳‘׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'complexAnalysis',timePerQ:25,totalQ:4}))
+games.push(g('math-real-analysis','׳׳ ׳׳™׳–׳” ׳׳׳©׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳׳׳©׳™׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'realAnalysis',timePerQ:25,totalQ:4}))
+games.push(g('math-functional-analysis','׳׳ ׳׳™׳–׳” ׳₪׳•׳ ׳§׳¦׳™׳•׳ ׳׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳₪׳•׳ ׳§׳¦׳™׳•׳ ׳׳™׳×.','נ›ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'functionalAnalysis',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-sparc-3','׳–׳™׳›׳¨׳•׳ SPARC 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ SPARC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'sparc'}))
+games.push(g('mem-sparc-5','׳–׳™׳›׳¨׳•׳ SPARC 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ SPARC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'sparc'}))
+
+games.push(g('pattern-great-pentakis-dodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳₪׳ ׳˜׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳₪׳ ׳˜׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatPentakisDodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-pentakis-dodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳₪׳ ׳˜׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳₪׳ ׳˜׳׳§׳™׳¡ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallPentakisDodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-palindrome','׳₪׳׳™׳ ׳“׳¨׳•׳','׳–׳”׳” ׳₪׳׳™׳ ׳“׳¨׳•׳ ׳‘׳©׳₪׳”.','נ”„','׳©׳₪׳”','word',{mode:'palindrome',totalQ:8}))
+games.push(g('word-anagram','׳׳ ׳’׳¨׳','׳–׳”׳” ׳׳ ׳’׳¨׳ ׳‘׳©׳₪׳”.','נ”€','׳©׳₪׳”','word',{mode:'anagram',totalQ:8}))
+
+games.push(g('focus-black-hole','׳—׳•׳¨ ׳©׳—׳•׳¨','׳–׳”׳” ׳—׳•׳¨ ׳©׳—׳•׳¨.','ג«','׳§׳©׳‘','focusFind',{mode:'blackHole',totalQ:10}))
+games.push(g('focus-white-hole','׳—׳•׳¨ ׳׳‘׳','׳–׳”׳” ׳—׳•׳¨ ׳׳‘׳.','ג×','׳§׳©׳‘','focusFind',{mode:'whiteHole',totalQ:10}))
+
+games.push(g('aim-judo','׳’\'׳•׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳’\'׳•׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'judo',targets:10,duration:30}))
+games.push(g('aim-aikido','׳׳™׳™׳§׳™׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳™׳™׳§׳™׳“׳•.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'aikido',targets:10,duration:30}))
+
+games.push(g('typing-powerpc','׳”׳§׳׳“׳× PowerPC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ PowerPC.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'powerpc',totalWords:5}))
+games.push(g('typing-sci','׳”׳§׳׳“׳× SCI','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SCI.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'sci',totalWords:5}))
+
+games.push(g('seq-icos-ninetytwo','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳ ׳™׳™׳ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 112 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:112,speed:200,mode:'icosNinetyTwo'}))
+games.push(g('seq-icos-ninetythree','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳׳•׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 113 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:113,speed:200,mode:'icosNinetyThree'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-34x34-5','Corsi 34x34 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 34x34.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:34}))
+games.push(g('corsi-34x34-6','Corsi 34x34 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 34x34.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:34}))
+
+games.push(g('flanker-powerpc','׳₪׳׳ ׳§׳¨ PowerPC','׳–׳”׳” PowerPC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'powerpc'}))
+games.push(g('flanker-sci','׳₪׳׳ ׳§׳¨ SCI','׳–׳”׳” SCI ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'sci'}))
+
+games.push(g('taskswitch-powerpc','PowerPC ׳׳• Alpha','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ PowerPC ׳-Alpha.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'powerpc'}))
+games.push(g('taskswitch-sci','SCI ׳׳• SGI','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SCI ׳-SGI.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'sci'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-powerpc','Go/No-Go PowerPC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ PowerPC ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'powerpc'}))
+games.push(g('gongo-sci','Go/No-Go SCI','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SCI ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'sci'}))
+
+games.push(g('stopsignal-powerpc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ PowerPC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ PowerPC ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'powerpc'}))
+games.push(g('stopsignal-sci','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SCI','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SCI ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'sci'}))
+
+games.push(g('keeptrack-powerpc','׳׳¢׳§׳‘ PowerPC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'powerpc'}))
+games.push(g('keeptrack-sci','׳׳¢׳§׳‘ SCI','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'sci'}))
+
+games.push(g('mentrot-ambiguous-taylor','׳˜׳™׳™׳׳•׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳˜׳™׳™׳׳•׳¨ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousTaylor'}))
+games.push(g('mentrot-impossible-maclauren','׳׳§׳׳•׳¨׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳§׳׳•׳¨׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleMaclauren'}))
+
+games.push(g('vissearch-miserere-2','׳—׳™׳₪׳•׳© ׳׳™׳–׳¨׳¨׳” 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳–׳¨׳¨׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'miserere2'}))
+games.push(g('vissearch-stabat-mater-2','׳—׳™׳₪׳•׳© ׳¡׳˜׳׳‘׳׳˜ ׳׳׳˜׳¨ 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳˜׳׳‘׳׳˜ ׳׳׳˜׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'stabatMater2'}))
+
+games.push(g('compare-vivace','׳”׳©׳•׳•׳׳× ׳•׳™׳•׳•׳׳¦׳”','׳”׳©׳•׳•׳” ׳•׳™׳•׳•׳׳¦׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'vivace',totalQ:10}))
+games.push(g('compare-presto','׳”׳©׳•׳•׳׳× ׳₪׳¨׳¡׳˜׳•','׳”׳©׳•׳•׳” ׳₪׳¨׳¡׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'presto',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-sepphoris-2','׳¡׳₪׳•׳¨׳™׳¡ 2','׳‘׳ ׳” ׳¡׳₪׳•׳¨׳™׳¡ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'sepphoris2',totalQ:5}))
+games.push(g('logic-bethsaida','׳‘׳™׳× ׳¦׳™׳™׳“׳”','׳‘׳ ׳” ׳‘׳™׳× ׳¦׳™׳™׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'bethsaida',totalQ:5}))
+
+games.push(g('count-neutralino-2','׳¡׳₪׳™׳¨׳× ׳ ׳™׳•׳˜׳¨׳׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳ ׳™׳•׳˜׳¨׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'neutralinos2',max:20,totalQ:10}))
+games.push(g('count-chargino-2','׳¡׳₪׳™׳¨׳× ׳¦\'׳¨׳’\'׳™׳ ׳• 2','׳¡׳₪׳•׳¨ ׳¦\'׳¨׳’\'׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'charginos2',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-vivace','׳×׳’׳•׳‘׳” ׳•׳™׳•׳•׳׳¦׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳•׳™׳•׳•׳׳¦׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'vivace'}))
+
+// BULK ADDITION 62 ג€” Mega Wave
+games.push(g('math-numerical-analysis','׳׳ ׳׳™׳–׳” ׳ ׳•׳׳¨׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳ ׳•׳׳¨׳™׳×.','נ–¥ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'numericalAnalysis',timePerQ:25,totalQ:4}))
+games.push(g('math-approximation-theory','׳×׳•׳¨׳× ׳”׳§׳™׳¨׳•׳‘׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳§׳™׳¨׳•׳‘׳™׳.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'approximationTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-perturbation-theory','׳×׳•׳¨׳× ׳”׳”׳₪׳¨׳¢׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳₪׳¨׳¢׳•׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'perturbationTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-powerpc-3','׳–׳™׳›׳¨׳•׳ PowerPC 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ PowerPC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'powerpc'}))
+games.push(g('mem-powerpc-5','׳–׳™׳›׳¨׳•׳ PowerPC 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ PowerPC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'powerpc'}))
+
+games.push(g('pattern-great-tetrakis-hexahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳˜׳˜׳¨׳׳§׳™׳¡ ׳”׳§׳¡׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳˜׳˜׳¨׳׳§׳™׳¡ ׳”׳§׳¡׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatTetrakisHexahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-tetrakis-hexahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳˜׳˜׳¨׳׳§׳™׳¡ ׳”׳§׳¡׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳˜׳˜׳¨׳׳§׳™׳¡ ׳”׳§׳¡׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallTetrakisHexahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-acrostic','׳׳§׳¨׳•׳¡׳˜׳™׳›׳•׳','׳–׳”׳” ׳׳§׳¨׳•׳¡׳˜׳™׳›׳•׳ ׳‘׳©׳₪׳”.','נ”₪','׳©׳₪׳”','word',{mode:'acrostic',totalQ:8}))
+games.push(g('word-lipogram','׳׳™׳₪׳•׳’׳¨׳','׳–׳”׳” ׳׳™׳₪׳•׳’׳¨׳ ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'lipogram',totalQ:8}))
+
+games.push(g('focus-wormhole','׳—׳׳׳•׳','׳–׳”׳” ׳—׳׳׳•׳.','נ€','׳§׳©׳‘','focusFind',{mode:'wormhole',totalQ:10}))
+games.push(g('focus-singularity','׳¡׳™׳ ׳’׳•׳׳¨׳™׳•׳×','׳–׳”׳” ׳¡׳™׳ ׳’׳•׳׳¨׳™׳•׳×.','ג«','׳§׳©׳‘','focusFind',{mode:'singularity',totalQ:10}))
+
+games.push(g('aim-boxing','׳׳’׳¨׳•׳£','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳’׳¨׳•׳£.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'boxing',targets:10,duration:30}))
+games.push(g('aim-muay-thai','׳׳•׳™ ׳×׳׳™','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳•׳™ ׳×׳׳™.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'muayThai',targets:10,duration:30}))
+
+games.push(g('typing-alpha','׳”׳§׳׳“׳× Alpha','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Alpha.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'alpha',totalWords:5}))
+games.push(g('typing-sgi','׳”׳§׳׳“׳× SGI','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ SGI.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'sgi',totalWords:5}))
+
+games.push(g('seq-icos-ninetyfour','׳¨׳¦׳£ ׳׳׳” ׳•׳׳¨׳‘׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 114 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:114,speed:200,mode:'icosNinetyFour'}))
+games.push(g('seq-icos-ninetyfive','׳¨׳¦׳£ ׳׳׳” ׳•׳—׳׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 115 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:115,speed:200,mode:'icosNinetyFive'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-34x34-7','Corsi 34x34 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 34x34.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:34}))
+games.push(g('corsi-34x34-8','Corsi 34x34 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 34x34.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:34}))
+
+games.push(g('flanker-alpha','׳₪׳׳ ׳§׳¨ Alpha','׳–׳”׳” Alpha ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'alpha'}))
+games.push(g('flanker-sgi','׳₪׳׳ ׳§׳¨ SGI','׳–׳”׳” SGI ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'sgi'}))
+
+games.push(g('taskswitch-alpha','Alpha ׳׳• Itanium','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Alpha ׳-Itanium.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'alpha'}))
+games.push(g('taskswitch-sgi','SGI ׳׳• Cray','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ SGI ׳-Cray.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'sgi'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-alpha','Go/No-Go Alpha','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Alpha ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'alpha'}))
+games.push(g('gongo-sgi','Go/No-Go SGI','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ SGI ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'sgi'}))
+
+games.push(g('stopsignal-alpha','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Alpha','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Alpha ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'alpha'}))
+games.push(g('stopsignal-sgi','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ SGI','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ SGI ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'sgi'}))
+
+games.push(g('keeptrack-alpha','׳׳¢׳§׳‘ Alpha','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'alpha'}))
+games.push(g('keeptrack-sgi','׳׳¢׳§׳‘ SGI','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'sgi'}))
+
+games.push(g('mentrot-ambiguous-lagrange','׳׳’׳¨׳ ׳’\' ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳’׳¨׳ ׳’\' ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousLagrange'}))
+games.push(g('mentrot-impossible-hamilton','׳”׳׳™׳׳˜׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳”׳׳™׳׳˜׳•׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleHamilton'}))
+
+games.push(g('vissearch-gloria-2','׳—׳™׳₪׳•׳© ׳’׳׳•׳¨׳™׳” 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳’׳׳•׳¨׳™׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'gloria2'}))
+games.push(g('vissearch-credo-2','׳—׳™׳₪׳•׳© ׳§׳¨׳“׳• 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳¨׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'credo2'}))
+
+games.push(g('compare-adagio','׳”׳©׳•׳•׳׳× ׳׳“׳’\'׳™׳•','׳”׳©׳•׳•׳” ׳׳“׳’\'׳™׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'adagio',totalQ:10}))
+games.push(g('compare-lento','׳”׳©׳•׳•׳׳× ׳׳ ׳˜׳•','׳”׳©׳•׳•׳” ׳׳ ׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'lento',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-bethsaida-2','׳‘׳™׳× ׳¦׳™׳™׳“׳” 2','׳‘׳ ׳” ׳‘׳™׳× ׳¦׳™׳™׳“׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'bethsaida2',totalQ:5}))
+games.push(g('logic-chorazin','׳›׳•׳¨׳–׳™׳','׳‘׳ ׳” ׳›׳•׳¨׳–׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'chorazin',totalQ:5}))
+
+games.push(g('count-wino-4','׳¡׳₪׳™׳¨׳× ׳•׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳•׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'winos4',max:20,totalQ:10}))
+games.push(g('count-zino-3','׳¡׳₪׳™׳¨׳× ׳–\'׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳–\'׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'zinos3',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-adagio','׳×׳’׳•׳‘׳” ׳׳“׳’\'׳™׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳“׳’\'׳™׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'adagio'}))
+
+// BULK ADDITION 63 ג€” Giga Wave
+games.push(g('math-linear-programming','׳×׳›׳ ׳•׳× ׳׳™׳ ׳׳¨׳™','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳›׳ ׳•׳× ׳׳™׳ ׳׳¨׳™.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'linearProgramming',timePerQ:25,totalQ:4}))
+games.push(g('math-integer-programming','׳×׳›׳ ׳•׳× ׳©׳׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳›׳ ׳•׳× ׳©׳׳.','נ–¥ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'integerProgramming',timePerQ:25,totalQ:4}))
+games.push(g('math-dynamic-programming','׳×׳›׳ ׳•׳× ׳“׳™׳ ׳׳™','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳›׳ ׳•׳× ׳“׳™׳ ׳׳™.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'dynamicProgramming',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-alpha-3','׳–׳™׳›׳¨׳•׳ Alpha 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Alpha.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'alpha'}))
+games.push(g('mem-alpha-5','׳–׳™׳›׳¨׳•׳ Alpha 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Alpha.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'alpha'}))
+
+games.push(g('pattern-great-rhombic-dodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatRhombicDodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-rhombic-dodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallRhombicDodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-oxymoron','׳׳•׳§׳¡׳™׳׳•׳¨׳•׳','׳–׳”׳” ׳׳•׳§׳¡׳™׳׳•׳¨׳•׳ ׳‘׳©׳₪׳”.','ג¡','׳©׳₪׳”','word',{mode:'oxymoron',totalQ:8}))
+games.push(g('word-paradox','׳₪׳¨׳“׳•׳§׳¡','׳–׳”׳” ׳₪׳¨׳“׳•׳§׳¡ ׳‘׳©׳₪׳”.','נ€','׳©׳₪׳”','word',{mode:'paradox',totalQ:8}))
+
+games.push(g('focus-event-horizon','׳׳•׳₪׳§ ׳׳™׳¨׳•׳¢׳™׳','׳–׳”׳” ׳׳•׳₪׳§ ׳׳™׳¨׳•׳¢׳™׳.','ג«','׳§׳©׳‘','focusFind',{mode:'eventHorizon',totalQ:10}))
+games.push(g('focus-accretion-disk','׳“׳™׳¡׳§׳× ׳¦׳‘׳™׳¨׳”','׳–׳”׳” ׳“׳™׳¡׳§׳× ׳¦׳‘׳™׳¨׳”.','נ€','׳§׳©׳‘','focusFind',{mode:'accretionDisk',totalQ:10}))
+
+games.push(g('aim-kickboxing','׳§׳™׳§׳‘׳•׳§׳¡','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳™׳§׳‘׳•׳§׳¡.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kickboxing',targets:10,duration:30}))
+games.push(g('aim-capoeira','׳§׳₪׳•׳׳¨׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳₪׳•׳׳¨׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'capoeira',targets:10,duration:30}))
+
+games.push(g('typing-itanium','׳”׳§׳׳“׳× Itanium','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Itanium.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'itanium',totalWords:5}))
+games.push(g('typing-cray','׳”׳§׳׳“׳× Cray','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Cray.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'cray',totalWords:5}))
+
+games.push(g('seq-icos-ninetysix','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 116 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:116,speed:200,mode:'icosNinetySix'}))
+games.push(g('seq-icos-ninetyseven','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳‘׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 117 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:117,speed:200,mode:'icosNinetySeven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-35x35-5','Corsi 35x35 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 35x35.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:35}))
+games.push(g('corsi-35x35-6','Corsi 35x35 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 35x35.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:35}))
+
+games.push(g('flanker-itanium','׳₪׳׳ ׳§׳¨ Itanium','׳–׳”׳” Itanium ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'itanium'}))
+games.push(g('flanker-cray','׳₪׳׳ ׳§׳¨ Cray','׳–׳”׳” Cray ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'cray'}))
+
+games.push(g('taskswitch-itanium','Itanium ׳׳• Opteron','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Itanium ׳-Opteron.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'itanium'}))
+games.push(g('taskswitch-cray','Cray ׳׳• Connection','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Cray ׳-Connection Machine.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'cray'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-itanium','Go/No-Go Itanium','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Itanium ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'itanium'}))
+games.push(g('gongo-cray','Go/No-Go Cray','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Cray ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'cray'}))
+
+games.push(g('stopsignal-itanium','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Itanium','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Itanium ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'itanium'}))
+games.push(g('stopsignal-cray','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Cray','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Cray ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'cray'}))
+
+games.push(g('keeptrack-itanium','׳׳¢׳§׳‘ Itanium','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'itanium'}))
+games.push(g('keeptrack-cray','׳׳¢׳§׳‘ Cray','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'cray'}))
+
+games.push(g('mentrot-ambiguous-newton','׳ ׳™׳•׳˜׳•׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳ ׳™׳•׳˜׳•׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousNewton'}))
+games.push(g('mentrot-impossible-leibniz','׳׳™׳™׳‘׳ ׳™׳¥ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳™׳™׳‘׳ ׳™׳¥ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleLeibniz'}))
+
+games.push(g('vissearch-dies-irae-2','׳—׳™׳₪׳•׳© ׳“׳™׳׳¡ ׳׳™׳¨׳” 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳“׳™׳׳¡ ׳׳™׳¨׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'diesIrae2'}))
+games.push(g('vissearch-lacrimosa-2','׳—׳™׳₪׳•׳© ׳׳׳§׳¨׳™׳׳•׳–׳” 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳׳§׳¨׳™׳׳•׳–׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'lacrimosa2'}))
+
+games.push(g('compare-allegro','׳”׳©׳•׳•׳׳× ׳׳׳’׳¨׳•','׳”׳©׳•׳•׳” ׳׳׳’׳¨׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'allegro',totalQ:10}))
+games.push(g('compare-prestissimo','׳”׳©׳•׳•׳׳× ׳₪׳¨׳¡׳˜׳™׳¡׳™׳׳•','׳”׳©׳•׳•׳” ׳₪׳¨׳¡׳˜׳™׳¡׳™׳׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'prestissimo',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-chorazin-2','׳›׳•׳¨׳–׳™׳ 2','׳‘׳ ׳” ׳›׳•׳¨׳–׳™׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'chorazin2',totalQ:5}))
+games.push(g('logic-magdala','׳׳’׳“׳׳','׳‘׳ ׳” ׳׳’׳“׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'magdala',totalQ:5}))
+
+games.push(g('count-neutralino-3','׳¡׳₪׳™׳¨׳× ׳ ׳™׳•׳˜׳¨׳׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳ ׳™׳•׳˜׳¨׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'neutralinos3',max:20,totalQ:10}))
+games.push(g('count-chargino-3','׳¡׳₪׳™׳¨׳× ׳¦\'׳¨׳’\'׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳¦\'׳¨׳’\'׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'charginos3',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-allegro','׳×׳’׳•׳‘׳” ׳׳׳’׳¨׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳׳’׳¨׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'allegro'}))
+
+// BULK ADDITION 64 ג€” Tera Wave
+games.push(g('math-fourier-analysis','׳׳ ׳׳™׳–׳× ׳₪׳•׳¨׳™׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳× ׳₪׳•׳¨׳™׳™׳”.','נ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'fourierAnalysis',timePerQ:25,totalQ:4}))
+games.push(g('math-wavelets','׳•׳•׳׳˜׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳•׳•׳׳˜׳™׳.','נ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'wavelets',timePerQ:25,totalQ:4}))
+games.push(g('math-time-series','׳¡׳“׳¨׳•׳× ׳–׳׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¡׳“׳¨׳•׳× ׳–׳׳.','נ“ˆ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'timeSeries',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-itanium-3','׳–׳™׳›׳¨׳•׳ Itanium 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Itanium.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'itanium'}))
+games.push(g('mem-itanium-5','׳–׳™׳›׳¨׳•׳ Itanium 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Itanium.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'itanium'}))
+
+games.push(g('pattern-great-rhombicuboctahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatRhombicuboctahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-rhombicuboctahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallRhombicuboctahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-simile','׳¡׳™׳׳™׳׳”','׳–׳”׳” ׳¡׳™׳׳™׳׳” ׳‘׳©׳₪׳”.','ג¨','׳©׳₪׳”','word',{mode:'simile',totalQ:8}))
+games.push(g('word-metaphor','׳׳˜׳₪׳•׳¨׳”','׳–׳”׳” ׳׳˜׳₪׳•׳¨׳” ׳‘׳©׳₪׳”.','נ­','׳©׳₪׳”','word',{mode:'metaphor',totalQ:8}))
+
+games.push(g('focus-tachyon','׳˜׳׳›׳™׳•׳','׳–׳”׳” ׳˜׳׳›׳™׳•׳.','ג¡','׳§׳©׳‘','focusFind',{mode:'tachyon',totalQ:10}))
+games.push(g('focus-axion','׳׳§׳¡׳™׳•׳','׳–׳”׳” ׳׳§׳¡׳™׳•׳.','נ”¬','׳§׳©׳‘','focusFind',{mode:'axion',totalQ:10}))
+
+games.push(g('aim-savate','׳¡׳׳‘׳׳˜','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳׳‘׳׳˜.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'savate',targets:10,duration:30}))
+games.push(g('aim-luta-livre','׳׳•׳˜׳” ׳׳™׳‘׳¨׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳•׳˜׳” ׳׳™׳‘׳¨׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'lutaLivre',targets:10,duration:30}))
+
+games.push(g('typing-opteron','׳”׳§׳׳“׳× Opteron','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Opteron.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'opteron',totalWords:5}))
+games.push(g('typing-connection','׳”׳§׳׳“׳× Connection','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Connection Machine.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'connection',totalWords:5}))
+
+games.push(g('seq-icos-ninetyeight','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳׳•׳ ׳” ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 118 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:118,speed:200,mode:'icosNinetyEight'}))
+games.push(g('seq-icos-ninetynine','׳¨׳¦׳£ ׳׳׳” ׳•׳×׳©׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 119 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:119,speed:200,mode:'icosNinetyNine'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-35x35-7','Corsi 35x35 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 35x35.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:35}))
+games.push(g('corsi-35x35-8','Corsi 35x35 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 35x35.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:35}))
+
+games.push(g('flanker-opteron','׳₪׳׳ ׳§׳¨ Opteron','׳–׳”׳” Opteron ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'opteron'}))
+games.push(g('flanker-connection','׳₪׳׳ ׳§׳¨ Connection','׳–׳”׳” Connection Machine ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'connection'}))
+
+games.push(g('taskswitch-opteron','Opteron ׳׳• Athlon','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Opteron ׳-Athlon.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'opteron'}))
+games.push(g('taskswitch-connection','Connection ׳׳• MasPar','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Connection Machine ׳-MasPar.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'connection'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-opteron','Go/No-Go Opteron','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Opteron ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'opteron'}))
+games.push(g('gongo-connection','Go/No-Go Connection','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Connection Machine ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'connection'}))
+
+games.push(g('stopsignal-opteron','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Opteron','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Opteron ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'opteron'}))
+games.push(g('stopsignal-connection','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Connection','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Connection Machine ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'connection'}))
+
+games.push(g('keeptrack-opteron','׳׳¢׳§׳‘ Opteron','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'opteron'}))
+games.push(g('keeptrack-connection','׳׳¢׳§׳‘ Connection','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'connection'}))
+
+games.push(g('mentrot-ambiguous-euler','׳׳•׳™׳׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳׳•׳™׳׳¨ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousEuler'}))
+games.push(g('mentrot-impossible-riemann','׳¨׳™׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳¨׳™׳׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleRiemann'}))
+
+games.push(g('vissearch-requiem-2','׳—׳™׳₪׳•׳© ׳¨׳§׳•׳•׳™׳׳ 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¨׳§׳•׳•׳™׳׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'requiem2'}))
+games.push(g('vissearch-miserere-3','׳—׳™׳₪׳•׳© ׳׳™׳–׳¨׳¨׳” 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳™׳–׳¨׳¨׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'miserere3'}))
+
+games.push(g('compare-mod','׳”׳©׳•׳•׳׳× ׳׳•׳“','׳”׳©׳•׳•׳” ׳׳•׳“ ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'mod',totalQ:10}))
+games.push(g('compare-piu-mosso','׳”׳©׳•׳•׳׳× ׳₪׳™׳• ׳׳•׳¡׳•','׳”׳©׳•׳•׳” ׳₪׳™׳• ׳׳•׳¡׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'piuMosso',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-magdala-2','׳׳’׳“׳׳ 2','׳‘׳ ׳” ׳׳’׳“׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'magdala2',totalQ:5}))
+games.push(g('logic-tiberias','׳˜׳‘׳¨׳™׳”','׳‘׳ ׳” ׳˜׳‘׳¨׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'tiberias',totalQ:5}))
+
+games.push(g('count-wino-5','׳¡׳₪׳™׳¨׳× ׳•׳™׳ ׳• 5','׳¡׳₪׳•׳¨ ׳•׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'winos5',max:20,totalQ:10}))
+games.push(g('count-zino-4','׳¡׳₪׳™׳¨׳× ׳–\'׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳–\'׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'zinos4',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-mod','׳×׳’׳•׳‘׳× ׳׳•׳“','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳•׳“ ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mod'}))
+
+// BULK ADDITION 65 ג€” Peta Wave
+games.push(g('math-pde','׳׳©׳•׳•׳׳•׳× ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳•׳× ׳—׳׳§׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× PDE.','נ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'pde',timePerQ:25,totalQ:4}))
+games.push(g('math-ode','׳׳©׳•׳•׳׳•׳× ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳•׳× ׳¨׳’׳™׳׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ODE.','נ“ˆ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ode',timePerQ:25,totalQ:4}))
+games.push(g('math-integral-equations','׳׳©׳•׳•׳׳•׳× ׳׳™׳ ׳˜׳’׳¨׳׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳©׳•׳•׳׳•׳× ׳׳™׳ ׳˜׳’׳¨׳׳™׳•׳×.','גˆ«','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'integralEquations',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-opteron-3','׳–׳™׳›׳¨׳•׳ Opteron 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Opteron.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'opteron'}))
+games.push(g('mem-opteron-5','׳–׳™׳›׳¨׳•׳ Opteron 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Opteron.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'opteron'}))
+
+games.push(g('pattern-great-truncated-cube','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳§׳™׳•׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳§׳™׳•׳‘.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatTruncatedCube',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-truncated-cube','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳§׳™׳•׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳§׳™׳•׳‘.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallTruncatedCube',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-alliteration','׳׳׳™׳˜׳¨׳¦׳™׳”','׳–׳”׳” ׳׳׳™׳˜׳¨׳¦׳™׳” ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'alliteration',totalQ:8}))
+games.push(g('word-assonance','׳׳¡׳•׳ ׳ ׳¡','׳–׳”׳” ׳׳¡׳•׳ ׳ ׳¡ ׳‘׳©׳₪׳”.','נµ','׳©׳₪׳”','word',{mode:'assonance',totalQ:8}))
+
+games.push(g('focus-dark-energy','׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳”','׳–׳”׳” ׳׳ ׳¨׳’׳™׳” ׳׳₪׳׳”.','ג«','׳§׳©׳‘','focusFind',{mode:'darkEnergy',totalQ:10}))
+games.push(g('focus-dark-matter','׳—׳•׳׳¨ ׳׳₪׳','׳–׳”׳” ׳—׳•׳׳¨ ׳׳₪׳.','נ‘','׳§׳©׳‘','focusFind',{mode:'darkMatter',totalQ:10}))
+
+games.push(g('aim-sumo','׳¡׳•׳׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳•׳׳•.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'sumo',targets:10,duration:30}))
+games.push(g('aim-kendo','׳§׳ ׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳ ׳“׳•.','ג”ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kendo',targets:10,duration:30}))
+
+games.push(g('typing-athlon','׳”׳§׳׳“׳× Athlon','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Athlon.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'athlon',totalWords:5}))
+games.push(g('typing-maspar','׳”׳§׳׳“׳× MasPar','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ MasPar.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'maspar',totalWords:5}))
+
+games.push(g('seq-icos-hundred','׳¨׳¦׳£ ׳׳׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 120 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:120,speed:200,mode:'icosHundred'}))
+games.push(g('seq-icos-hundredone','׳¨׳¦׳£ ׳׳׳” ׳•׳׳—׳“','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 121 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:121,speed:200,mode:'icosHundredOne'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-36x36-5','Corsi 36x36 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 36x36.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:36}))
+games.push(g('corsi-36x36-6','Corsi 36x36 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 36x36.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:36}))
+
+games.push(g('flanker-athlon','׳₪׳׳ ׳§׳¨ Athlon','׳–׳”׳” Athlon ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'athlon'}))
+games.push(g('flanker-maspar','׳₪׳׳ ׳§׳¨ MasPar','׳–׳”׳” MasPar ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'maspar'}))
+
+games.push(g('taskswitch-athlon','Athlon ׳׳• Phenom','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Athlon ׳-Phenom.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'athlon'}))
+games.push(g('taskswitch-maspar','MasPar ׳׳• Parsytec','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ MasPar ׳-Parsytec.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'maspar'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-athlon','Go/No-Go Athlon','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Athlon ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'athlon'}))
+games.push(g('gongo-maspar','Go/No-Go MasPar','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ MasPar ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'maspar'}))
+
+games.push(g('stopsignal-athlon','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Athlon','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Athlon ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'athlon'}))
+games.push(g('stopsignal-maspar','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ MasPar','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ MasPar ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'maspar'}))
+
+games.push(g('keeptrack-athlon','׳׳¢׳§׳‘ Athlon','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'athlon'}))
+games.push(g('keeptrack-maspar','׳׳¢׳§׳‘ MasPar','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'maspar'}))
+
+games.push(g('mentrot-ambiguous-cauchy','׳§׳•׳©׳™ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳§׳•׳©׳™ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousCauchy'}))
+games.push(g('mentrot-impossible-dirichlet','׳“׳™׳¨׳™׳›׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳“׳™׳¨׳™׳›׳׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleDirichlet'}))
+
+games.push(g('vissearch-dies-irae-3','׳—׳™׳₪׳•׳© ׳“׳™׳׳¡ ׳׳™׳¨׳” 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳“׳™׳׳¡ ׳׳™׳¨׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'diesIrae3'}))
+games.push(g('vissearch-lacrimosa-3','׳—׳™׳₪׳•׳© ׳׳׳§׳¨׳™׳׳•׳–׳” 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳׳§׳¨׳™׳׳•׳–׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'lacrimosa3'}))
+
+games.push(g('compare-poco','׳”׳©׳•׳•׳׳× ׳₪׳•׳§׳•','׳”׳©׳•׳•׳” ׳₪׳•׳§׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'poco',totalQ:10}))
+games.push(g('compare-meno','׳”׳©׳•׳•׳׳× ׳׳ ׳•','׳”׳©׳•׳•׳” ׳׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'meno',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-tiberias-2','׳˜׳‘׳¨׳™׳” 2','׳‘׳ ׳” ׳˜׳‘׳¨׳™׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'tiberias2',totalQ:5}))
+games.push(g('logic-nazareth','׳ ׳¦׳¨׳×','׳‘׳ ׳” ׳ ׳¦׳¨׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'nazareth',totalQ:5}))
+
+games.push(g('count-higgsino-3','׳¡׳₪׳™׳¨׳× ׳”׳™׳’׳¡׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳”׳™׳’׳¡׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'higgsinos3',max:20,totalQ:10}))
+games.push(g('count-squark-3','׳¡׳₪׳™׳¨׳× ׳¡׳§׳•׳•׳׳¨׳§ 3','׳¡׳₪׳•׳¨ ׳¡׳§׳•׳•׳׳¨׳§ ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'squarks3',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-poco','׳×׳’׳•׳‘׳× ׳₪׳•׳§׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳•׳§׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'poco'}))
+
+// BULK ADDITION 66 ג€” Exa Wave
+games.push(g('math-sde','׳׳©׳•׳•׳׳•׳× ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳•׳× ׳¡׳˜׳•׳›׳¡׳˜׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× SDE.','נ²','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sde',timePerQ:25,totalQ:4}))
+games.push(g('math-monte-carlo','׳׳•׳ ׳˜׳” ׳§׳¨׳׳•','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳•׳ ׳˜׳” ׳§׳¨׳׳•.','נ°','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'monteCarlo',timePerQ:25,totalQ:4}))
+games.push(g('math-finite-element','׳׳׳׳ ׳˜׳™׳ ׳¡׳•׳₪׳™׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳׳׳ ׳˜׳™׳ ׳¡׳•׳₪׳™׳™׳.','נ§±','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'finiteElement',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-athlon-3','׳–׳™׳›׳¨׳•׳ Athlon 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Athlon.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'athlon'}))
+games.push(g('mem-athlon-5','׳–׳™׳›׳¨׳•׳ Athlon 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Athlon.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'athlon'}))
+
+games.push(g('pattern-great-truncated-octahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳׳•׳§׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳׳•׳§׳˜׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatTruncatedOctahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-truncated-octahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳׳•׳§׳˜׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳׳•׳§׳˜׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallTruncatedOctahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-euphemism','׳׳•׳₪׳ ׳™׳–׳','׳–׳”׳” ׳׳•׳₪׳ ׳™׳–׳ ׳‘׳©׳₪׳”.','נ₪','׳©׳₪׳”','word',{mode:'euphemism',totalQ:8}))
+games.push(g('word-dysphemism','׳“׳™׳¡׳₪׳׳™׳–׳','׳–׳”׳” ׳“׳™׳¡׳₪׳׳™׳–׳ ׳‘׳©׳₪׳”.','נ˜₪','׳©׳₪׳”','word',{mode:'dysphemism',totalQ:8}))
+
+games.push(g('focus-gravitational-lensing','׳¢׳“׳©׳× ׳›׳‘׳™׳“׳”','׳–׳”׳” ׳¢׳“׳©׳× ׳›׳‘׳™׳“׳”.','נ€','׳§׳©׳‘','focusFind',{mode:'gravitationalLensing',totalQ:10}))
+games.push(g('focus-gravitational-waves','׳’׳׳™׳ ׳’׳¨׳‘׳™׳˜׳¦׳™׳•׳ ׳™׳™׳','׳–׳”׳” ׳’׳׳™׳ ׳’׳¨׳‘׳™׳˜׳¦׳™׳•׳ ׳™׳™׳.','ד€°ן¸','׳§׳©׳‘','focusFind',{mode:'gravitationalWaves',totalQ:10}))
+
+games.push(g('aim-fencing','׳¡׳™׳•׳£','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳™׳•׳£.','ג”ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'fencing',targets:10,duration:30}))
+games.push(g('aim-archery','׳§׳©׳×׳•׳×','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳©׳×׳•׳×.','נ¹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'archery',targets:10,duration:30}))
+
+games.push(g('typing-phenom','׳”׳§׳׳“׳× Phenom','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Phenom.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'phenom',totalWords:5}))
+games.push(g('typing-parsytec','׳”׳§׳׳“׳× Parsytec','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Parsytec.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'parsytec',totalWords:5}))
+
+games.push(g('seq-icos-hundredtwo','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳ ׳™׳™׳','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 122 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:122,speed:200,mode:'icosHundredTwo'}))
+games.push(g('seq-icos-hundredthree','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳׳•׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 123 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:123,speed:200,mode:'icosHundredThree'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-36x36-7','Corsi 36x36 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 36x36.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:36}))
+games.push(g('corsi-36x36-8','Corsi 36x36 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 36x36.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:36}))
+
+games.push(g('flanker-phenom','׳₪׳׳ ׳§׳¨ Phenom','׳–׳”׳” Phenom ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'phenom'}))
+games.push(g('flanker-parsytec','׳₪׳׳ ׳§׳¨ Parsytec','׳–׳”׳” Parsytec ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'parsytec'}))
+
+games.push(g('taskswitch-phenom','Phenom ׳׳• FX','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Phenom ׳-FX.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'phenom'}))
+games.push(g('taskswitch-parsytec','Parsytec ׳׳• Transputer','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Parsytec ׳-Transputer.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'parsytec'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-phenom','Go/No-Go Phenom','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Phenom ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'phenom'}))
+games.push(g('gongo-parsytec','Go/No-Go Parsytec','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Parsytec ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'parsytec'}))
+
+games.push(g('stopsignal-phenom','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Phenom','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Phenom ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'phenom'}))
+games.push(g('stopsignal-parsytec','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Parsytec','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Parsytec ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'parsytec'}))
+
+games.push(g('keeptrack-phenom','׳׳¢׳§׳‘ Phenom','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'phenom'}))
+games.push(g('keeptrack-parsytec','׳׳¢׳§׳‘ Parsytec','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'parsytec'}))
+
+games.push(g('mentrot-ambiguous-galois','׳’׳׳•׳׳” ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳’׳׳•׳׳” ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousGalois'}))
+games.push(g('mentrot-impossible-abel','׳׳‘׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳‘׳ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleAbel'}))
+
+games.push(g('vissearch-stabat-mater-3','׳—׳™׳₪׳•׳© ׳¡׳˜׳׳‘׳׳˜ ׳׳׳˜׳¨ 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¡׳˜׳׳‘׳׳˜ ׳׳׳˜׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'stabatMater3'}))
+games.push(g('vissearch-pater-noster-2','׳—׳™׳₪׳•׳© ׳₪׳׳˜׳¨ ׳ ׳•׳¡׳˜׳¨ 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳׳˜׳¨ ׳ ׳•׳¡׳˜׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'paterNoster2'}))
+
+games.push(g('compare-rallentando','׳”׳©׳•׳•׳׳× ׳¨׳׳ ׳˜׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¨׳׳ ׳˜׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'rallentando',totalQ:10}))
+games.push(g('compare-ritardando','׳”׳©׳•׳•׳׳× ׳¨׳™׳˜׳¨׳“׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¨׳™׳˜׳¨׳“׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'ritardando',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-nazareth-2','׳ ׳¦׳¨׳× 2','׳‘׳ ׳” ׳ ׳¦׳¨׳× ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'nazareth2',totalQ:5}))
+games.push(g('logic-cana','׳§׳ ׳”','׳‘׳ ׳” ׳§׳ ׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'cana',totalQ:5}))
+
+games.push(g('count-gravitino-3','׳¡׳₪׳™׳¨׳× ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• 3','׳¡׳₪׳•׳¨ ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gravitinos3',max:20,totalQ:10}))
+games.push(g('count-photino-7','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 7','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos7',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-rallentando','׳×׳’׳•׳‘׳× ׳¨׳׳ ׳˜׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¨׳׳ ׳˜׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'rallentando'}))
+
+// BULK ADDITION 67 ג€” Zetta Wave
+games.push(g('math-spectral-theory','׳×׳•׳¨׳× ׳”׳¡׳₪׳§׳˜׳¨׳•׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳¡׳₪׳§׳˜׳¨׳•׳.','נˆ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'spectralTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-operator-theory','׳×׳•׳¨׳× ׳”׳׳•׳₪׳¨׳˜׳•׳¨׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳•׳₪׳¨׳˜׳•׳¨׳™׳.','נ›ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'operatorTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-harmonic-analysis','׳׳ ׳׳™׳–׳” ׳”׳¨׳׳•׳ ׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳ ׳׳™׳–׳” ׳”׳¨׳׳•׳ ׳™׳×.','נµ','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'harmonicAnalysis',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-phenom-3','׳–׳™׳›׳¨׳•׳ Phenom 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Phenom.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'phenom'}))
+games.push(g('mem-phenom-5','׳–׳™׳›׳¨׳•׳ Phenom 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Phenom.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'phenom'}))
+
+games.push(g('pattern-great-truncated-dodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatTruncatedDodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-truncated-dodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳˜׳¨׳׳ ׳§׳˜׳“ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallTruncatedDodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-hyperbole','׳”׳™׳₪׳¨׳‘׳•׳׳”','׳–׳”׳” ׳”׳™׳₪׳¨׳‘׳•׳׳” ׳‘׳©׳₪׳”.','נ“¢','׳©׳₪׳”','word',{mode:'hyperbole',totalQ:8}))
+games.push(g('word-litotes','׳׳™׳˜׳•׳˜׳¡','׳–׳”׳” ׳׳™׳˜׳•׳˜׳¡ ׳‘׳©׳₪׳”.','נ₪«','׳©׳₪׳”','word',{mode:'litotes',totalQ:8}))
+
+games.push(g('focus-cosmic-microwave','׳¨׳§׳¢ ׳§׳•׳¡׳׳™','׳–׳”׳” ׳¨׳§׳¢ ׳§׳•׳¡׳׳™.','נ“¡','׳§׳©׳‘','focusFind',{mode:'cosmicMicrowave',totalQ:10}))
+games.push(g('focus-cosmic-rays','׳§׳¨׳ ׳™׳™׳ ׳§׳•׳¡׳׳™׳•׳×','׳–׳”׳” ׳§׳¨׳ ׳™׳™׳ ׳§׳•׳¡׳׳™׳•׳×.','ג¡','׳§׳©׳‘','focusFind',{mode:'cosmicRays',totalQ:10}))
+
+games.push(g('aim-hapkido','׳”׳׳₪׳§׳™׳“׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳”׳׳₪׳§׳™׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'hapkido',targets:10,duration:30}))
+games.push(g('aim-krav-maga','׳§׳¨׳׳‘ ׳׳’׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳׳‘ ׳׳’׳”.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kravMaga',targets:10,duration:30}))
+
+games.push(g('typing-fx','׳”׳§׳׳“׳× FX','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ FX.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'fx',totalWords:5}))
+games.push(g('typing-transputer','׳”׳§׳׳“׳× Transputer','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Transputer.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'transputer',totalWords:5}))
+
+games.push(g('seq-icos-hundredfour','׳¨׳¦׳£ ׳׳׳” ׳•׳׳¨׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 124 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:124,speed:200,mode:'icosHundredFour'}))
+games.push(g('seq-icos-hundredfive','׳¨׳¦׳£ ׳׳׳” ׳•׳—׳׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 125 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:125,speed:200,mode:'icosHundredFive'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-37x37-5','Corsi 37x37 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 37x37.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:37}))
+games.push(g('corsi-37x37-6','Corsi 37x37 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 37x37.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:37}))
+
+games.push(g('flanker-fx','׳₪׳׳ ׳§׳¨ FX','׳–׳”׳” FX ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'fx'}))
+games.push(g('flanker-transputer','׳₪׳׳ ׳§׳¨ Transputer','׳–׳”׳” Transputer ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'transputer'}))
+
+games.push(g('taskswitch-fx','FX ׳׳• Xeon','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ FX ׳-Xeon.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'fx'}))
+games.push(g('taskswitch-transputer','Transputer ׳׳• Occam','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Transputer ׳-Occam.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'transputer'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-fx','Go/No-Go FX','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ FX ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'fx'}))
+games.push(g('gongo-transputer','Go/No-Go Transputer','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Transputer ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'transputer'}))
+
+games.push(g('stopsignal-fx','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ FX','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ FX ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'fx'}))
+games.push(g('stopsignal-transputer','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Transputer','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Transputer ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'transputer'}))
+
+games.push(g('keeptrack-fx','׳׳¢׳§׳‘ FX','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'fx'}))
+games.push(g('keeptrack-transputer','׳׳¢׳§׳‘ Transputer','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'transputer'}))
+
+games.push(g('mentrot-ambiguous-noether','׳ ׳×׳¨ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳ ׳×׳¨ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousNoether'}))
+games.push(g('mentrot-impossible-hilbert','׳”׳™׳׳‘׳¨׳˜ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳”׳™׳׳‘׳¨׳˜ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleHilbert'}))
+
+games.push(g('vissearch-te-deum-3','׳—׳™׳₪׳•׳© ׳˜׳” ׳“׳׳•׳ 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳˜׳” ׳“׳׳•׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'teDeum3'}))
+games.push(g('vissearch-agnus-dei-3','׳—׳™׳₪׳•׳© ׳׳’׳ ׳•׳¡ ׳“׳׳™ 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳’׳ ׳•׳¡ ׳“׳׳™ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'agnusDei3'}))
+
+games.push(g('compare-stringendo','׳”׳©׳•׳•׳׳× ׳¡׳˜׳¨׳™׳ ׳’\'׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¡׳˜׳¨׳™׳ ׳’\'׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'stringendo',totalQ:10}))
+games.push(g('compare-calando','׳”׳©׳•׳•׳׳× ׳§׳׳ ׳“׳•','׳”׳©׳•׳•׳” ׳§׳׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'calando',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-cana-2','׳§׳ ׳” 2','׳‘׳ ׳” ׳§׳ ׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'cana2',totalQ:5}))
+games.push(g('logic-joppa','׳™׳₪׳•','׳‘׳ ׳” ׳™׳₪׳• ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'joppa',totalQ:5}))
+
+games.push(g('count-gravitino-4','׳¡׳₪׳™׳¨׳× ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gravitinos4',max:20,totalQ:10}))
+games.push(g('count-photino-8','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 8','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos8',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-stringendo','׳×׳’׳•׳‘׳× ׳¡׳˜׳¨׳™׳ ׳’\'׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¡׳˜׳¨׳™׳ ׳’\'׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'stringendo'}))
+
+// BULK ADDITION 68 ג€” Yotta Wave
+games.push(g('math-ergodic-theory','׳×׳•׳¨׳× ׳׳¨׳’׳•׳“׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳׳¨׳’׳•׳“׳™׳×.','נ”„','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ergodicTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-dynamical-systems','׳׳¢׳¨׳›׳•׳× ׳“׳™׳ ׳׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳¢׳¨׳›׳•׳× ׳“׳™׳ ׳׳™׳•׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'dynamicalSystems',timePerQ:25,totalQ:4}))
+games.push(g('math-chaos-theory','׳×׳•׳¨׳× ׳”׳›׳׳•׳¡','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳›׳׳•׳¡.','נ¦‹','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'chaosTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-fx-3','׳–׳™׳›׳¨׳•׳ FX 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ FX.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'fx'}))
+games.push(g('mem-fx-5','׳–׳™׳›׳¨׳•׳ FX 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ FX.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'fx'}))
+
+games.push(g('pattern-great-snub-cube','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¡׳ ׳׳‘ ׳§׳™׳•׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¡׳ ׳׳‘ ׳§׳™׳•׳‘.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatSnubCube',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-snub-cube','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¡׳ ׳׳‘ ׳§׳™׳•׳‘','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¡׳ ׳׳‘ ׳§׳™׳•׳‘.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallSnubCube',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-cliche','׳§׳׳™׳©׳׳”','׳–׳”׳” ׳§׳׳™׳©׳׳” ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'cliche',totalQ:8}))
+games.push(g('word-jargon','׳–\'׳¨׳’׳•׳','׳–׳”׳” ׳–\'׳¨׳’׳•׳ ׳‘׳©׳₪׳”.','נ—£ן¸','׳©׳₪׳”','word',{mode:'jargon',totalQ:8}))
+
+games.push(g('focus-nebula','׳¢׳¨׳₪׳™׳׳™׳×','׳–׳”׳” ׳¢׳¨׳₪׳™׳׳™׳×.','נ','׳§׳©׳‘','focusFind',{mode:'nebula',totalQ:10}))
+games.push(g('focus-pulsar','׳₪׳•׳׳¡׳׳¨','׳–׳”׳” ׳₪׳•׳׳¡׳׳¨.','ג­','׳§׳©׳‘','focusFind',{mode:'pulsar',totalQ:10}))
+
+games.push(g('aim-ninjutsu','׳ ׳™׳ ׳’\'׳™׳˜׳¡׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳ ׳™׳ ׳’\'׳™׳˜׳¡׳•.','נ¥·','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'ninjutsu',targets:10,duration:30}))
+games.push(g('aim-silat','׳¡׳™׳׳׳˜','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳™׳׳׳˜.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'silat',targets:10,duration:30}))
+
+games.push(g('typing-xeon','׳”׳§׳׳“׳× Xeon','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Xeon.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'xeon',totalWords:5}))
+games.push(g('typing-occam','׳”׳§׳׳“׳× Occam','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Occam.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'occam',totalWords:5}))
+
+games.push(g('seq-icos-hundredsix','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳©','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 126 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:126,speed:200,mode:'icosHundredSix'}))
+games.push(g('seq-icos-hundredseven','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳‘׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 127 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:127,speed:200,mode:'icosHundredSeven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-37x37-7','Corsi 37x37 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 37x37.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:37}))
+games.push(g('corsi-37x37-8','Corsi 37x37 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 37x37.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:37}))
+
+games.push(g('flanker-xeon','׳₪׳׳ ׳§׳¨ Xeon','׳–׳”׳” Xeon ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'xeon'}))
+games.push(g('flanker-occam','׳₪׳׳ ׳§׳¨ Occam','׳–׳”׳” Occam ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'occam'}))
+
+games.push(g('taskswitch-xeon','Xeon ׳׳• Core','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Xeon ׳-Core.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'xeon'}))
+games.push(g('taskswitch-occam','Occam ׳׳• CSP','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Occam ׳-CSP.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'occam'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-xeon','Go/No-Go Xeon','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Xeon ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'xeon'}))
+games.push(g('gongo-occam','Go/No-Go Occam','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Occam ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'occam'}))
+
+games.push(g('stopsignal-xeon','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Xeon','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Xeon ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'xeon'}))
+games.push(g('stopsignal-occam','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Occam','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Occam ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'occam'}))
+
+games.push(g('keeptrack-xeon','׳׳¢׳§׳‘ Xeon','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'xeon'}))
+games.push(g('keeptrack-occam','׳׳¢׳§׳‘ Occam','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'occam'}))
+
+games.push(g('mentrot-ambiguous-poincare','׳₪׳•׳׳ ׳§׳¨׳” ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳•׳׳ ׳§׳¨׳” ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousPoincare'}))
+games.push(g('mentrot-impossible-minkowski','׳׳™׳ ׳§׳•׳‘׳¡׳§׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳™׳ ׳§׳•׳‘׳¡׳§׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleMinkowski'}))
+
+games.push(g('vissearch-ave-maria-3','׳—׳™׳₪׳•׳© ׳׳•׳•׳” ׳׳¨׳™׳” 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳•׳•׳” ׳׳¨׳™׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'aveMaria3'}))
+games.push(g('vissearch-panis-angelicus-3','׳—׳™׳₪׳•׳© ׳₪׳׳ ׳™׳¡ ׳׳ ׳’\'׳׳™׳§׳•׳¡ 3','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳₪׳׳ ׳™׳¡ ׳׳ ׳’\'׳׳™׳§׳•׳¡ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'panisAngelicus3'}))
+
+games.push(g('compare-accelerando','׳”׳©׳•׳•׳׳× ׳׳§׳¡׳׳¨׳ ׳“׳•','׳”׳©׳•׳•׳” ׳׳§׳¡׳׳¨׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'accelerando',totalQ:10}))
+games.push(g('compare-decelerando','׳”׳©׳•׳•׳׳× ׳“׳¦׳׳¨׳ ׳“׳•','׳”׳©׳•׳•׳” ׳“׳¦׳׳¨׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'decelerando',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-joppa-2','׳™׳₪׳• 2','׳‘׳ ׳” ׳™׳₪׳• ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'joppa2',totalQ:5}))
+games.push(g('logic-emmaus','׳¢׳׳§ ׳©׳‘׳¢׳”','׳‘׳ ׳” ׳¢׳׳§ ׳©׳‘׳¢׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'emmaus',totalQ:5}))
+
+games.push(g('count-gravitino-5','׳¡׳₪׳™׳¨׳× ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• 5','׳¡׳₪׳•׳¨ ׳’׳¨׳•׳•׳™׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gravitinos5',max:20,totalQ:10}))
+games.push(g('count-photino-9','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 9','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos9',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-accelerando','׳×׳’׳•׳‘׳× ׳׳§׳¡׳׳¨׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳§׳¡׳׳¨׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'accelerando'}))
+
+// BULK ADDITION 69 ג€” Ronna Wave
+games.push(g('math-topology','׳˜׳•׳₪׳•׳׳•׳’׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳•׳₪׳•׳׳•׳’׳™׳”.','נ©','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'topology',timePerQ:25,totalQ:4}))
+games.push(g('math-algebraic-topology','׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳׳׳’׳‘׳¨׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳׳׳’׳‘׳¨׳™׳×.','נ”—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'algebraicTopology',timePerQ:25,totalQ:4}))
+games.push(g('math-differential-topology','׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳˜׳•׳₪׳•׳׳•׳’׳™׳” ׳“׳™׳₪׳¨׳ ׳¦׳™׳׳׳™׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'differentialTopology',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-xeon-3','׳–׳™׳›׳¨׳•׳ Xeon 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Xeon.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'xeon'}))
+games.push(g('mem-xeon-5','׳–׳™׳›׳¨׳•׳ Xeon 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Xeon.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'xeon'}))
+
+games.push(g('pattern-great-snub-dodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¡׳ ׳׳‘ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¡׳ ׳׳‘ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatSnubDodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-snub-dodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¡׳ ׳׳‘ ׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¡׳ ׳׳‘ ׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallSnubDodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-idiom','׳׳™׳“׳™׳•׳','׳–׳”׳” ׳׳™׳“׳™׳•׳ ׳‘׳©׳₪׳”.','נ—£ן¸','׳©׳₪׳”','word',{mode:'idiom',totalQ:8}))
+games.push(g('word-proverb','׳₪׳×׳’׳','׳–׳”׳” ׳₪׳×׳’׳ ׳‘׳©׳₪׳”.','נ“','׳©׳₪׳”','word',{mode:'proverb',totalQ:8}))
+
+games.push(g('focus-magnetar','׳׳’׳ ׳˜׳׳¨','׳–׳”׳” ׳׳’׳ ׳˜׳׳¨.','נ§²','׳§׳©׳‘','focusFind',{mode:'magnetar',totalQ:10}))
+games.push(g('focus-magnetosphere','׳׳’׳ ׳˜׳•׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳׳’׳ ׳˜׳•׳¡׳₪׳™׳¨׳”.','נ','׳§׳©׳‘','focusFind',{mode:'magnetosphere',totalQ:10}))
+
+games.push(g('aim-bjj','׳‘׳¨׳–׳™׳׳׳™ ׳’\'׳™׳• ׳’\'׳™׳˜׳¡׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳‘׳¨׳–׳™׳׳׳™ ׳’\'׳™׳• ׳’\'׳™׳˜׳¡׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'bjj',targets:10,duration:30}))
+games.push(g('aim-sambo','׳¡׳׳‘׳•','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳¡׳׳‘׳•.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'sambo',targets:10,duration:30}))
+
+games.push(g('typing-core','׳”׳§׳׳“׳× Core','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Core.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'core',totalWords:5}))
+games.push(g('typing-csp','׳”׳§׳׳“׳× CSP','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ CSP.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'csp',totalWords:5}))
+
+games.push(g('seq-icos-hundredeight','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳׳•׳ ׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 128 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:128,speed:200,mode:'icosHundredEight'}))
+games.push(g('seq-icos-hundrednine','׳¨׳¦׳£ ׳׳׳” ׳•׳×׳©׳¢','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 129 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:129,speed:200,mode:'icosHundredNine'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-38x38-5','Corsi 38x38 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 38x38.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:38}))
+games.push(g('corsi-38x38-6','Corsi 38x38 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 38x38.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:38}))
+
+games.push(g('flanker-core','׳₪׳׳ ׳§׳¨ Core','׳–׳”׳” Core ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'core'}))
+games.push(g('flanker-csp','׳₪׳׳ ׳§׳¨ CSP','׳–׳”׳” CSP ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'csp'}))
+
+games.push(g('taskswitch-core','Core ׳׳• Ryzen','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Core ׳-Ryzen.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'core'}))
+games.push(g('taskswitch-csp','CSP ׳׳• Ada','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ CSP ׳-Ada.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'csp'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-core','Go/No-Go Core','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Core ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'core'}))
+games.push(g('gongo-csp','Go/No-Go CSP','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ CSP ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'csp'}))
+
+games.push(g('stopsignal-core','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Core','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Core ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'core'}))
+games.push(g('stopsignal-csp','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ CSP','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ CSP ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'csp'}))
+
+games.push(g('keeptrack-core','׳׳¢׳§׳‘ Core','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'core'}))
+games.push(g('keeptrack-csp','׳׳¢׳§׳‘ CSP','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'csp'}))
+
+games.push(g('mentrot-ambiguous-klein','׳§׳׳™׳™׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳§׳׳™׳™׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousKlein'}))
+games.push(g('mentrot-impossible-mobius','׳׳•׳‘׳™׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳•׳‘׳™׳•׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleMobius'}))
+
+games.push(g('vissearch-kv','׳—׳™׳₪׳•׳© ׳§׳“׳™׳©','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳“׳™׳© ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'kaddish'}))
+games.push(g('vissearch-kv2','׳—׳™׳₪׳•׳© ׳§׳“׳™׳© 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳§׳“׳™׳© ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'kaddish2'}))
+
+games.push(g('compare-piu','׳”׳©׳•׳•׳׳× ׳₪׳™׳•','׳”׳©׳•׳•׳” ׳₪׳™׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'piu',totalQ:10}))
+games.push(g('compare-meno2','׳”׳©׳•׳•׳׳× ׳׳ ׳• ׳׳•׳¡׳•','׳”׳©׳•׳•׳” ׳׳ ׳• ׳׳•׳¡׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'menoMosso',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-emmaus-2','׳¢׳׳§ ׳©׳‘׳¢׳” 2','׳‘׳ ׳” ׳¢׳׳§ ׳©׳‘׳¢׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'emmaus2',totalQ:5}))
+games.push(g('logic-gilgal','׳’׳׳’׳','׳‘׳ ׳” ׳’׳׳’׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'gilgal',totalQ:5}))
+
+games.push(g('count-photino-10','׳¡׳₪׳™׳¨׳× ׳₪׳•׳˜׳™׳ ׳• 10','׳¡׳₪׳•׳¨ ׳₪׳•׳˜׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'photinos10',max:20,totalQ:10}))
+games.push(g('count-gluino-4','׳¡׳₪׳™׳¨׳× ׳’׳׳•׳׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳’׳׳•׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gluinos4',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-piu','׳×׳’׳•׳‘׳× ׳₪׳™׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳™׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'piu'}))
+
+// BULK ADDITION 70 ג€” Quetta Wave
+games.push(g('math-category-theory','׳×׳•׳¨׳× ׳”׳§׳˜׳’׳•׳¨׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳§׳˜׳’׳•׳¨׳™׳•׳×.','נ·ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'categoryTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-homological-algebra','׳׳׳’׳‘׳¨׳” ׳”׳•׳׳•׳׳•׳’׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳׳’׳‘׳¨׳” ׳”׳•׳׳•׳׳•׳’׳™׳×.','נ”—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'homologicalAlgebra',timePerQ:25,totalQ:4}))
+games.push(g('math-k-theory','K-׳×׳™׳׳•׳¨׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× K-׳×׳™׳׳•׳¨׳™׳”.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'kTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-core-3','׳–׳™׳›׳¨׳•׳ Core 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Core.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'core'}))
+games.push(g('mem-core-5','׳–׳™׳›׳¨׳•׳ Core 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Core.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'core'}))
+
+games.push(g('pattern-great-icosidodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatIcosidodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-icosidodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallIcosidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-colloquialism','׳§׳•׳׳•׳§׳•׳•׳™׳׳׳™׳–׳','׳–׳”׳” ׳§׳•׳׳•׳§׳•׳•׳™׳׳׳™׳–׳ ׳‘׳©׳₪׳”.','נ’¬','׳©׳₪׳”','word',{mode:'colloquialism',totalQ:8}))
+games.push(g('word-neologism','׳ ׳™׳׳•׳׳•׳’׳™׳–׳','׳–׳”׳” ׳ ׳™׳׳•׳׳•׳’׳™׳–׳ ׳‘׳©׳₪׳”.','ג¨','׳©׳₪׳”','word',{mode:'neologism',totalQ:8}))
+
+games.push(g('focus-ionosphere','׳™׳•׳ ׳•׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳™׳•׳ ׳•׳¡׳₪׳™׳¨׳”.','נ','׳§׳©׳‘','focusFind',{mode:'ionosphere',totalQ:10}))
+games.push(g('focus-mesosphere','׳׳–׳•׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳׳–׳•׳¡׳₪׳™׳¨׳”.','ג˜ן¸','׳§׳©׳‘','focusFind',{mode:'mesosphere',totalQ:10}))
+
+games.push(g('aim-escrima','׳׳¡׳§׳¨׳™׳׳”','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳¡׳§׳¨׳™׳׳”.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'escrima',targets:10,duration:30}))
+games.push(g('aim-pencak-silat','׳₪׳ ׳¦\'׳׳§ ׳¡׳™׳׳׳˜','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳₪׳ ׳¦\'׳׳§ ׳¡׳™׳׳׳˜.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'pencakSilat',targets:10,duration:30}))
+
+games.push(g('typing-ryzen','׳”׳§׳׳“׳× Ryzen','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Ryzen.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ryzen',totalWords:5}))
+games.push(g('typing-ada','׳”׳§׳׳“׳× Ada','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Ada.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'ada',totalWords:5}))
+
+games.push(g('seq-icos-hundredten','׳¨׳¦׳£ ׳׳׳” ׳•׳¢׳©׳¨','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 130 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:130,speed:200,mode:'icosHundredTen'}))
+games.push(g('seq-icos-hundredeleven','׳¨׳¦׳£ ׳׳׳” ׳•׳׳—׳“ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 131 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:131,speed:200,mode:'icosHundredEleven'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-38x38-7','Corsi 38x38 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 38x38.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:38}))
+games.push(g('corsi-38x38-8','Corsi 38x38 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 38x38.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:38}))
+
+games.push(g('flanker-ryzen','׳₪׳׳ ׳§׳¨ Ryzen','׳–׳”׳” Ryzen ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ryzen'}))
+games.push(g('flanker-ada','׳₪׳׳ ׳§׳¨ Ada','׳–׳”׳” Ada ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'ada'}))
+
+games.push(g('taskswitch-ryzen','Ryzen ׳׳• Threadripper','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Ryzen ׳-Threadripper.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ryzen'}))
+games.push(g('taskswitch-ada','Ada ׳׳• Modula','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Ada ׳-Modula.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'ada'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-ryzen','Go/No-Go Ryzen','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Ryzen ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ryzen'}))
+games.push(g('gongo-ada','Go/No-Go Ada','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Ada ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'ada'}))
+
+games.push(g('stopsignal-ryzen','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Ryzen','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Ryzen ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ryzen'}))
+games.push(g('stopsignal-ada','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Ada','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Ada ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'ada'}))
+
+games.push(g('keeptrack-ryzen','׳׳¢׳§׳‘ Ryzen','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ryzen'}))
+games.push(g('keeptrack-ada','׳׳¢׳§׳‘ Ada','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'ada'}))
+
+games.push(g('mentrot-ambiguous-gauss','׳’׳׳•׳¡ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳’׳׳•׳¡ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousGauss'}))
+games.push(g('mentrot-impossible-lobachevsky','׳׳•׳‘׳¦\'׳‘׳¡׳§׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳׳•׳‘׳¦\'׳‘׳¡׳§׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleLobachevsky'}))
+
+games.push(g('vissearch-aleinu','׳—׳™׳₪׳•׳© ׳¢׳׳™׳ ׳•','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¢׳׳™׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'aleinu'}))
+games.push(g('vissearch-hatikva','׳—׳™׳₪׳•׳© ׳”׳×׳§׳•׳•׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳”׳×׳§׳•׳•׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'hatikva'}))
+
+games.push(g('compare-largamente','׳”׳©׳•׳•׳׳× ׳׳¨׳’׳׳ ׳˜׳”','׳”׳©׳•׳•׳” ׳׳¨׳’׳׳ ׳˜׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'largamente',totalQ:10}))
+games.push(g('compare-larghissimo','׳”׳©׳•׳•׳׳× ׳׳¨׳’\'׳™׳¡׳™׳׳•','׳”׳©׳•׳•׳” ׳׳¨׳’\'׳™׳¡׳™׳׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'larghissimo',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-gilgal-2','׳’׳׳’׳ 2','׳‘׳ ׳” ׳’׳׳’׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'gilgal2',totalQ:5}))
+games.push(g('logic-shiloh','׳©׳™׳׳”','׳‘׳ ׳” ׳©׳™׳׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'shiloh',totalQ:5}))
+
+games.push(g('count-gluino-5','׳¡׳₪׳™׳¨׳× ׳’׳׳•׳׳™׳ ׳• 5','׳¡׳₪׳•׳¨ ׳’׳׳•׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'gluinos5',max:20,totalQ:10}))
+games.push(g('count-axino-4','׳¡׳₪׳™׳¨׳× ׳׳§׳¡׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳׳§׳¡׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'axinos4',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-largamente','׳×׳’׳•׳‘׳× ׳׳¨׳’׳׳ ׳˜׳”','׳׳—׳¥ ׳›׳׳©׳¨ ׳׳¨׳’׳׳ ׳˜׳” ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'largamente'}))
+
+// BULK ADDITION 71 ג€” Ronna Wave 2
+games.push(g('math-homotopy-theory','׳×׳•׳¨׳× ׳”׳”׳•׳׳•׳˜׳•׳₪׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳”׳•׳׳•׳˜׳•׳₪׳™׳”.','נ”„','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'homotopyTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-cohomology','׳§׳•׳”׳•׳׳•׳׳•׳’׳™׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳§׳•׳”׳•׳׳•׳׳•׳’׳™׳”.','נ”—','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'cohomology',timePerQ:25,totalQ:4}))
+games.push(g('math-sheaf-theory','׳×׳•׳¨׳× ׳”׳©׳›׳‘׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳©׳›׳‘׳•׳×.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'sheafTheory',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-ryzen-3','׳–׳™׳›׳¨׳•׳ Ryzen 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Ryzen.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'ryzen'}))
+games.push(g('mem-ryzen-5','׳–׳™׳›׳¨׳•׳ Ryzen 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Ryzen.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'ryzen'}))
+
+games.push(g('pattern-great-rhombicosidodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatRhombicosidodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-rhombicosidodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳¡׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallRhombicosidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-anagram-3','׳׳ ׳’׳¨׳׳” 3','׳–׳”׳” ׳׳ ׳’׳¨׳׳” ׳‘׳©׳₪׳”.','נ”₪','׳©׳₪׳”','word',{mode:'anagram3',totalQ:8}))
+games.push(g('word-palindrome-2','׳₪׳׳™׳ ׳“׳¨׳•׳ 2','׳–׳”׳” ׳₪׳׳™׳ ׳“׳¨׳•׳ ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'palindrome2',totalQ:8}))
+
+games.push(g('focus-troposphere','׳˜׳¨׳•׳₪׳•׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳˜׳¨׳•׳₪׳•׳¡׳₪׳™׳¨׳”.','נ','׳§׳©׳‘','focusFind',{mode:'troposphere',totalQ:10}))
+games.push(g('focus-stratosphere','׳¡׳˜׳¨׳˜׳•׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳¡׳˜׳¨׳˜׳•׳¡׳₪׳™׳¨׳”.','ג˜ן¸','׳§׳©׳‘','focusFind',{mode:'stratosphere',totalQ:10}))
+
+games.push(g('aim-muay-thai-2','׳׳•׳™ ׳×׳׳™ 2','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳•׳™ ׳×׳׳™.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'muayThai2',targets:10,duration:30}))
+games.push(g('aim-kickboxing-2','׳§׳™׳§׳‘׳•׳§׳¡ 2','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳™׳§׳‘׳•׳§׳¡.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'kickboxing2',targets:10,duration:30}))
+
+games.push(g('typing-threadripper','׳”׳§׳׳“׳× Threadripper','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Threadripper.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'threadripper',totalWords:5}))
+games.push(g('typing-modula','׳”׳§׳׳“׳× Modula','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Modula.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'modula',totalWords:5}))
+
+games.push(g('seq-icos-hundredtwelve','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳ ׳™׳ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 132 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:132,speed:200,mode:'icosHundredTwelve'}))
+games.push(g('seq-icos-hundredthirteen','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳׳•׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 133 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:133,speed:200,mode:'icosHundredThirteen'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-39x39-5','Corsi 39x39 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 39x39.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:39}))
+games.push(g('corsi-39x39-6','Corsi 39x39 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 39x39.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:39}))
+
+games.push(g('flanker-threadripper','׳₪׳׳ ׳§׳¨ Threadripper','׳–׳”׳” Threadripper ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'threadripper'}))
+games.push(g('flanker-modula','׳₪׳׳ ׳§׳¨ Modula','׳–׳”׳” Modula ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'modula'}))
+
+games.push(g('taskswitch-threadripper','Threadripper ׳׳• EPYC','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Threadripper ׳-EPYC.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'threadripper'}))
+games.push(g('taskswitch-modula','Modula ׳׳• Oberon','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Modula ׳-Oberon.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'modula'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-threadripper','Go/No-Go Threadripper','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Threadripper ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'threadripper'}))
+games.push(g('gongo-modula','Go/No-Go Modula','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Modula ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'modula'}))
+
+games.push(g('stopsignal-threadripper','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Threadripper','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Threadripper ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'threadripper'}))
+games.push(g('stopsignal-modula','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Modula','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Modula ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'modula'}))
+
+games.push(g('keeptrack-threadripper','׳׳¢׳§׳‘ Threadripper','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'threadripper'}))
+games.push(g('keeptrack-modula','׳׳¢׳§׳‘ Modula','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'modula'}))
+
+games.push(g('mentrot-ambiguous-riemann','׳¨׳™׳׳ ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳¨׳™׳׳ ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousRiemann'}))
+games.push(g('mentrot-impossible-bolyai','׳‘׳•׳׳׳™׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳‘׳•׳׳׳™׳™ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleBolyai'}))
+
+games.push(g('vissearch-hatikva-2','׳—׳™׳₪׳•׳© ׳”׳×׳§׳•׳•׳” 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳”׳×׳§׳•׳•׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'hatikva2'}))
+games.push(g('vissearch-aleinu-2','׳—׳™׳₪׳•׳© ׳¢׳׳™׳ ׳• 2','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¢׳׳™׳ ׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'aleinu2'}))
+
+games.push(g('compare-subito','׳”׳©׳•׳•׳׳× ׳¡׳•׳‘׳™׳˜׳•','׳”׳©׳•׳•׳” ׳¡׳•׳‘׳™׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'subito',totalQ:10}))
+games.push(g('compare-attacca','׳”׳©׳•׳•׳׳× ׳׳˜׳§׳”','׳”׳©׳•׳•׳” ׳׳˜׳§׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'attacca',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-shiloh-2','׳©׳™׳׳” 2','׳‘׳ ׳” ׳©׳™׳׳” ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'shiloh2',totalQ:5}))
+games.push(g('logic-bethel','׳‘׳™׳× ׳׳','׳‘׳ ׳” ׳‘׳™׳× ׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'bethel',totalQ:5}))
+
+games.push(g('count-axino-5','׳¡׳₪׳™׳¨׳× ׳׳§׳¡׳™׳ ׳• 5','׳¡׳₪׳•׳¨ ׳׳§׳¡׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'axinos5',max:20,totalQ:10}))
+games.push(g('count-slepton-4','׳¡׳₪׳™׳¨׳× ׳¡׳׳₪׳˜׳•׳ 4','׳¡׳₪׳•׳¨ ׳¡׳׳₪׳˜׳•׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'sleptons4',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-subito','׳×׳’׳•׳‘׳× ׳¡׳•׳‘׳™׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¡׳•׳‘׳™׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'subito'}))
+
+// BULK ADDITION 72 ג€” Quetta Wave 2
+games.push(g('math-galois-theory','׳×׳•׳¨׳× ׳’׳׳•׳׳”','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳×׳•׳¨׳× ׳’׳׳•׳׳”.','ג”ן¸','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'galoisTheory',timePerQ:25,totalQ:4}))
+games.push(g('math-commutative-algebra','׳׳׳’׳‘׳¨׳” ׳§׳•׳׳•׳˜׳˜׳™׳‘׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳׳׳’׳‘׳¨׳” ׳§׳•׳׳•׳˜׳˜׳™׳‘׳™׳×.','נ”„','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'commutativeAlgebra',timePerQ:25,totalQ:4}))
+games.push(g('math-noncommutative-geometry','׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳׳-׳§׳•׳׳•׳˜׳˜׳™׳‘׳™׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳’׳™׳׳•׳׳˜׳¨׳™׳” ׳׳-׳§׳•׳׳•׳˜׳˜׳™׳‘׳™׳×.','נ€','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'noncommutativeGeometry',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-threadripper-3','׳–׳™׳›׳¨׳•׳ Threadripper 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ Threadripper.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'threadripper'}))
+games.push(g('mem-threadripper-5','׳–׳™׳›׳¨׳•׳ Threadripper 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ Threadripper.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'threadripper'}))
+
+games.push(g('pattern-great-rhombidodecahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatRhombidodecahedron',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-rhombidodecahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳“׳•׳“׳§׳”׳“׳¨׳•׳.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallRhombidodecahedron',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-acronym-2','׳׳§׳¨׳•׳ ׳™׳ 2','׳–׳”׳” ׳׳§׳¨׳•׳ ׳™׳ ׳‘׳©׳₪׳”.','נ”₪','׳©׳₪׳”','word',{mode:'acronym2',totalQ:8}))
+games.push(g('word-backronym','׳‘׳§׳¨׳•׳ ׳™׳','׳–׳”׳” ׳‘׳§׳¨׳•׳ ׳™׳ ׳‘׳©׳₪׳”.','נ”','׳©׳₪׳”','word',{mode:'backronym',totalQ:8}))
+
+games.push(g('focus-exosphere','׳׳§׳¡׳•׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳׳§׳¡׳•׳¡׳₪׳™׳¨׳”.','נ€','׳§׳©׳‘','focusFind',{mode:'exosphere',totalQ:10}))
+games.push(g('focus-thermosphere','׳×׳¨׳׳•׳¡׳₪׳™׳¨׳”','׳–׳”׳” ׳×׳¨׳׳•׳¡׳₪׳™׳¨׳”.','נ¡ן¸','׳§׳©׳‘','focusFind',{mode:'thermosphere',totalQ:10}))
+
+games.push(g('aim-taekwondo-2','׳˜׳׳§׳•׳•׳ ׳“׳• 2','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳˜׳׳§׳•׳•׳ ׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'taekwondo2',targets:10,duration:30}))
+games.push(g('aim-karate-2','׳§׳¨׳׳˜׳” 2','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳§׳¨׳׳˜׳”.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'karate2',targets:10,duration:30}))
+
+games.push(g('typing-epyc','׳”׳§׳׳“׳× EPYC','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ EPYC.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'epyc',totalWords:5}))
+games.push(g('typing-oberon','׳”׳§׳׳“׳× Oberon','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Oberon.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'oberon',totalWords:5}))
+
+games.push(g('seq-icos-hundredfourteen','׳¨׳¦׳£ ׳׳׳” ׳•׳׳¨׳‘׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 134 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:134,speed:200,mode:'icosHundredFourteen'}))
+games.push(g('seq-icos-hundredfifteen','׳¨׳¦׳£ ׳׳׳” ׳•׳—׳׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 135 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:135,speed:200,mode:'icosHundredFifteen'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-39x39-7','Corsi 39x39 Span 7','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 7 ׳‘׳¨׳©׳× 39x39.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:7,grid:39}))
+games.push(g('corsi-39x39-8','Corsi 39x39 Span 8','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 8 ׳‘׳¨׳©׳× 39x39.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:8,grid:39}))
+
+games.push(g('flanker-epyc','׳₪׳׳ ׳§׳¨ EPYC','׳–׳”׳” EPYC ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'epyc'}))
+games.push(g('flanker-oberon','׳₪׳׳ ׳§׳¨ Oberon','׳–׳”׳” Oberon ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'oberon'}))
+
+games.push(g('taskswitch-epyc','EPYC ׳׳• Opteron','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ EPYC ׳-Opteron.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'epyc'}))
+games.push(g('taskswitch-oberon','Oberon ׳׳• Pascal','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Oberon ׳-Pascal.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'oberon'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-epyc','Go/No-Go EPYC','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ EPYC ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'epyc'}))
+games.push(g('gongo-oberon','Go/No-Go Oberon','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Oberon ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'oberon'}))
+
+games.push(g('stopsignal-epyc','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ EPYC','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ EPYC ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'epyc'}))
+games.push(g('stopsignal-oberon','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Oberon','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Oberon ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'oberon'}))
+
+games.push(g('keeptrack-epyc','׳׳¢׳§׳‘ EPYC','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'epyc'}))
+games.push(g('keeptrack-oberon','׳׳¢׳§׳‘ Oberon','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'oberon'}))
+
+games.push(g('mentrot-ambiguous-fermat','׳₪׳¨׳׳” ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳₪׳¨׳׳” ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousFermat'}))
+games.push(g('mentrot-impossible-wiles','׳•׳™׳™׳׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳•׳™׳™׳׳¡ ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleWiles'}))
+
+games.push(g('vissearch-maoz-tsur','׳—׳™׳₪׳•׳© ׳׳¢׳•׳– ׳¦׳•׳¨','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳׳¢׳•׳– ׳¦׳•׳¨ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'maozTsur'}))
+games.push(g('vissearch-hava-nagila','׳—׳™׳₪׳•׳© ׳”׳‘׳” ׳ ׳’׳™׳׳”','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳”׳‘׳” ׳ ׳’׳™׳׳” ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'havaNagila'}))
+
+games.push(g('compare-smorzando','׳”׳©׳•׳•׳׳× ׳¡׳׳•׳¨׳¦\'׳ ׳“׳•','׳”׳©׳•׳•׳” ׳¡׳׳•׳¨׳¦\'׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'smorzando',totalQ:10}))
+games.push(g('compare-morendo','׳”׳©׳•׳•׳׳× ׳׳•׳¨׳ ׳“׳•','׳”׳©׳•׳•׳” ׳׳•׳¨׳ ׳“׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'morendo',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-bethel-2','׳‘׳™׳× ׳׳ 2','׳‘׳ ׳” ׳‘׳™׳× ׳׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'bethel2',totalQ:5}))
+games.push(g('logic-hebron','׳—׳‘׳¨׳•׳','׳‘׳ ׳” ׳—׳‘׳¨׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'hebron',totalQ:5}))
+
+games.push(g('count-slepton-5','׳¡׳₪׳™׳¨׳× ׳¡׳׳₪׳˜׳•׳ 5','׳¡׳₪׳•׳¨ ׳¡׳׳₪׳˜׳•׳ ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'sleptons5',max:20,totalQ:10}))
+games.push(g('count-sneutrino-4','׳¡׳₪׳™׳¨׳× ׳¡׳ ׳™׳•׳˜׳¨׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳¡׳ ׳™׳•׳˜׳¨׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'sneutrinos4',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-smorzando','׳×׳’׳•׳‘׳× ׳¡׳׳•׳¨׳¦\'׳ ׳“׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳¡׳׳•׳¨׳¦\'׳ ׳“׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'smorzando'}))
+
+// BULK ADDITION 73 ג€” Dimensional Wave
+games.push(g('math-elliptic-curves','׳¢׳§׳•׳׳™׳ ׳׳׳™׳₪׳˜׳™׳™׳','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¢׳§׳•׳׳™׳ ׳׳׳™׳₪׳˜׳™׳™׳.','נ”„','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'ellipticCurves',timePerQ:25,totalQ:4}))
+games.push(g('math-modular-forms','׳¦׳•׳¨׳•׳× ׳׳•׳“׳•׳׳¨׳™׳•׳×','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳¦׳•׳¨׳•׳× ׳׳•׳“׳•׳׳¨׳™׳•׳×.','נ§©','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'modularForms',timePerQ:25,totalQ:4}))
+games.push(g('math-l-functions','׳₪׳•׳ ׳§׳¦׳™׳•׳× L','׳—׳©׳‘ ׳‘׳¢׳™׳•׳× ׳₪׳•׳ ׳§׳¦׳™׳•׳× L.','נ“','׳—׳™׳©׳•׳‘ ׳׳ ׳˜׳׳™','math',{mode:'lFunctions',timePerQ:25,totalQ:4}))
+
+games.push(g('mem-epyc-3','׳–׳™׳›׳¨׳•׳ EPYC 3','׳–׳›׳•׳¨ 3 ׳׳•׳©׳’׳™ EPYC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:3,flashMs:2000,mode:'epyc'}))
+games.push(g('mem-epyc-5','׳–׳™׳›׳¨׳•׳ EPYC 5','׳–׳›׳•׳¨ 5 ׳׳•׳©׳’׳™ EPYC.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳•׳™׳–׳•׳׳׳™','memoryColors',{count:5,flashMs:2500,mode:'epyc'}))
+
+games.push(g('pattern-great-rhombicuboctahedron','׳“׳₪׳•׳¡ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳ 2','׳”׳©׳׳ ׳¨׳¦׳£ ׳’׳¨׳™׳™׳˜ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳ 2.','נ”·','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'greatRhombicuboctahedron2',difficulty:'hard',totalQ:6}))
+games.push(g('pattern-small-rhombicuboctahedron','׳“׳₪׳•׳¡ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳ 2','׳”׳©׳׳ ׳¨׳¦׳£ ׳¡׳׳•׳ ׳¨׳•׳׳‘׳™׳§׳•׳‘׳•׳§׳˜׳”׳“׳¨׳•׳ 2.','ג¬¡','׳–׳™׳”׳•׳™ ׳“׳₪׳•׳¡׳™׳','pattern',{type:'smallRhombicuboctahedron2',difficulty:'hard',totalQ:6}))
+
+games.push(g('word-portmanteau-2','׳₪׳•׳¨׳˜׳׳ ׳˜׳• 2','׳–׳”׳” ׳₪׳•׳¨׳˜׳׳ ׳˜׳• ׳‘׳©׳₪׳”.','נ§³','׳©׳₪׳”','word',{mode:'portmanteau2',totalQ:8}))
+games.push(g('word-malapropism-2','׳׳׳₪׳¨׳•׳₪׳™׳–׳ 2','׳–׳”׳” ׳׳׳₪׳¨׳•׳₪׳™׳–׳ ׳‘׳©׳₪׳”.','נ­','׳©׳₪׳”','word',{mode:'malapropism2',totalQ:8}))
+
+games.push(g('focus-ozone','׳׳•׳–׳•׳','׳–׳”׳” ׳׳•׳–׳•׳.','נ›¡ן¸','׳§׳©׳‘','focusFind',{mode:'ozone',totalQ:10}))
+games.push(g('focus-aerosol','׳׳™׳¨׳•׳¡׳•׳','׳–׳”׳” ׳׳™׳¨׳•׳¡׳•׳.','נ’¨','׳§׳©׳‘','focusFind',{mode:'aerosol',totalQ:10}))
+
+games.push(g('aim-judo-2','׳’\'׳•׳“׳• 2','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳’\'׳•׳“׳•.','נ¥‹','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'judo2',targets:10,duration:30}))
+games.push(g('aim-aikido-2','׳׳™׳™׳§׳™׳“׳• 2','׳”׳§׳© ׳¢׳ ׳׳˜׳¨׳” ׳‘׳׳™׳™׳§׳™׳“׳•.','נ¥','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','aim',{mode:'aikido2',targets:10,duration:30}))
+
+games.push(g('typing-opteron','׳”׳§׳׳“׳× Opteron','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Opteron.','נ–¥ן¸','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'opteron',totalWords:5}))
+games.push(g('typing-pascal','׳”׳§׳׳“׳× Pascal','׳”׳§׳׳“ ׳׳•׳ ׳—׳™ Pascal.','נ”§','׳§׳•׳׳•׳¨׳“׳™׳ ׳¦׳™׳”','typing',{mode:'pascal',totalWords:5}))
+
+games.push(g('seq-icos-hundredsixteen','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳© ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 136 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:136,speed:200,mode:'icosHundredSixteen'}))
+games.push(g('seq-icos-hundredseventeen','׳¨׳¦׳£ ׳׳׳” ׳•׳©׳‘׳¢ ׳¢׳©׳¨׳”','׳—׳–׳•׳¨ ׳¢׳ ׳¨׳¦׳£ ׳¢׳ 137 ׳¦׳‘׳¢׳™׳ ׳©׳•׳ ׳™׳.','נˆ','׳–׳™׳›׳¨׳•׳','sequence',{length:137,speed:200,mode:'icosHundredSeventeen'}))
+
+games.push(g('nback-mille-2','Mille N-Back 2','Mille N-Back ׳‘׳¨׳׳” 2.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:2,totalQ:20,mode:'mille'}))
+games.push(g('nback-mille-3','Mille N-Back 3','Mille N-Back ׳‘׳¨׳׳” 3.','ג¡','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','nback',{n:3,totalQ:20,mode:'mille'}))
+
+games.push(g('corsi-40x40-5','Corsi 40x40 Span 5','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 5 ׳‘׳¨׳©׳× 40x40.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:5,grid:40}))
+games.push(g('corsi-40x40-6','Corsi 40x40 Span 6','׳–׳›׳•׳¨ ׳¨׳¦׳£ ׳©׳ 6 ׳‘׳¨׳©׳× 40x40.','נ“','׳–׳™׳›׳¨׳•׳ ׳׳¨׳—׳‘׳™','corsi',{span:6,grid:40}))
+
+games.push(g('flanker-opteron','׳₪׳׳ ׳§׳¨ Opteron','׳–׳”׳” Opteron ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ–¥ן¸','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'opteron'}))
+games.push(g('flanker-pascal','׳₪׳׳ ׳§׳¨ Pascal','׳–׳”׳” Pascal ׳׳¨׳›׳–׳™ ׳›׳©׳”׳¡׳•׳‘׳‘ ׳׳×׳ ׳’׳©.','נ”§','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','flanker',{totalQ:20,mode:'pascal'}))
+
+games.push(g('taskswitch-opteron','Opteron ׳׳• Sempron','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Opteron ׳-Sempron.','נ–¥ן¸','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'opteron'}))
+games.push(g('taskswitch-pascal','Pascal ׳׳• Fortran','׳¢׳‘׳•׳¨ ׳‘׳™׳ ׳–׳™׳”׳•׳™ Pascal ׳-Fortran.','נ”§','׳’׳׳™׳©׳•׳× ׳§׳•׳’׳ ׳™׳˜׳™׳‘׳™׳×','taskSwitch',{totalQ:20,mode:'pascal'}))
+
+games.push(g('dualtask-memory-reaction','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳–׳™׳›׳¨׳•׳+׳×׳’׳•׳‘׳”','׳–׳›׳•׳¨ ׳•׳”׳’׳‘ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'memoryReaction'}))
+games.push(g('dualtask-aim-typing','׳׳©׳™׳׳” ׳›׳₪׳•׳׳” ׳›׳•׳•׳ ׳×+׳”׳§׳׳“׳”','׳›׳•׳•׳ ׳•׳”׳§׳׳“ ׳‘׳•-׳–׳׳ ׳™׳×.','ג¡','׳§׳©׳‘ ׳׳—׳•׳׳§','dualTask',{totalQ:10,mode:'aimTyping'}))
+
+games.push(g('gongo-opteron','Go/No-Go Opteron','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Opteron ׳׳¡׳•׳™׳׳™׳.','נ–¥ן¸','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'opteron'}))
+games.push(g('gongo-pascal','Go/No-Go Pascal','׳׳—׳¥ ׳¨׳§ ׳¢׳ ׳׳•׳“׳•׳׳™ Pascal ׳׳¡׳•׳™׳׳™׳.','נ”§','׳©׳׳™׳˜׳” ׳¢׳¦׳׳™׳×','goNoGo',{totalQ:20,mode:'pascal'}))
+
+games.push(g('stopsignal-opteron','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Opteron','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Opteron ׳׳¡׳•׳™׳.','נ–¥ן¸','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'opteron'}))
+games.push(g('stopsignal-pascal','׳¡׳™׳׳ ׳¢׳¦׳•׳¨ Pascal','׳¢׳¦׳•׳¨ ׳›׳©׳׳•׳₪׳™׳¢ ׳׳•׳“׳•׳ Pascal ׳׳¡׳•׳™׳.','נ”§','׳¢׳™׳›׳•׳‘ ׳×׳’׳•׳‘׳”','stopSignal',{totalQ:20,mode:'pascal'}))
+
+games.push(g('keeptrack-opteron','׳׳¢׳§׳‘ Opteron','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ–¥ן¸','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'opteron'}))
+games.push(g('keeptrack-pascal','׳׳¢׳§׳‘ Pascal','׳–׳›׳¨ ׳׳× ׳”׳׳•׳“׳•׳ ׳”׳׳—׳¨׳•׳ ׳‘׳›׳ ׳§׳˜׳’׳•׳¨׳™׳”.','נ”§','׳–׳™׳›׳¨׳•׳ ׳¢׳‘׳•׳“׳”','keepTrack',{totalQ:12,categories:5,mode:'pascal'}))
+
+games.push(g('mentrot-ambiguous-taniyama','׳˜׳ ׳™׳׳׳” ׳“׳•-׳׳©׳׳¢׳™','׳–׳”׳” ׳׳ ׳˜׳ ׳™׳׳׳” ׳“׳•-׳׳©׳׳¢׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'ambiguousTaniyama'}))
+games.push(g('mentrot-impossible-shimura','׳©׳™׳׳•׳¨׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™','׳–׳”׳” ׳׳ ׳©׳™׳׳•׳¨׳” ׳‘׳׳×׳™ ׳׳₪׳©׳¨׳™.','נ€','׳×׳₪׳™׳¡׳” ׳׳¨׳—׳‘׳™׳×','mentalRotation',{totalQ:10,mode:'impossibleShimura'}))
+
+games.push(g('vissearch-les-miserables','׳—׳™׳₪׳•׳© ׳¢׳‘׳¨׳™׳™ ׳¡׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳¢׳‘׳¨׳™׳™ ׳¡׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'lesMiserables'}))
+games.push(g('vissearch-carmen','׳—׳™׳₪׳•׳© ׳›׳¨׳׳','׳׳¦׳ ׳₪׳¨׳™׳˜ ׳׳₪׳™ ׳›׳¨׳׳ ׳׳•׳–׳™׳§׳׳™.','נµ','׳§׳©׳‘ ׳¡׳׳§׳˜׳™׳‘׳™','visualSearch',{totalQ:10,distractors:20,mode:'carmen'}))
+
+games.push(g('compare-presto','׳”׳©׳•׳•׳׳× ׳₪׳¨׳¡׳˜׳•','׳”׳©׳•׳•׳” ׳₪׳¨׳¡׳˜׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'presto',totalQ:10}))
+games.push(g('compare-prestissimo','׳”׳©׳•׳•׳׳× ׳₪׳¨׳¡׳˜׳™׳¡׳™׳׳•','׳”׳©׳•׳•׳” ׳₪׳¨׳¡׳˜׳™׳¡׳™׳׳• ׳׳•׳–׳™׳§׳׳™.','נµ','׳׳”׳™׳¨׳•׳× ׳¢׳™׳‘׳•׳“','comparison',{mode:'prestissimo',totalQ:10}))
+
+games.push(g('color-sonoluminescent','׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳¡׳•׳ ׳•׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','נ’¡','׳”׳‘׳—׳ ׳”','focusFind',{mode:'sonoluminescent',totalQ:15}))
+games.push(g('color-electrochemiluminescent','׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™','׳–׳”׳” ׳¦׳‘׳¢׳™׳ ׳׳׳§׳˜׳¨׳•׳›׳™׳׳™׳׳•׳׳™׳ ׳¡׳¦׳ ׳˜׳™׳™׳.','ג—ן¸','׳”׳‘׳—׳ ׳”','focusFind',{mode:'electrochemiluminescent',totalQ:15}))
+
+games.push(g('logic-hebron-2','׳—׳‘׳¨׳•׳ 2','׳‘׳ ׳” ׳—׳‘׳¨׳•׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'hebron2',totalQ:5}))
+games.push(g('logic-bethlehem','׳‘׳™׳× ׳׳—׳','׳‘׳ ׳” ׳‘׳™׳× ׳׳—׳ ׳׳₪׳™ ׳›׳׳׳™׳.','נ›ן¸','׳׳•׳’׳™׳§׳”','logic',{mode:'bethlehem',totalQ:5}))
+
+games.push(g('count-sneutrino-5','׳¡׳₪׳™׳¨׳× ׳¡׳ ׳™׳•׳˜׳¨׳™׳ ׳• 5','׳¡׳₪׳•׳¨ ׳¡׳ ׳™׳•׳˜׳¨׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג¡','׳§׳©׳‘','counting',{mode:'sneutrinos5',max:20,totalQ:10}))
+games.push(g('count-neutralino-4','׳¡׳₪׳™׳¨׳× ׳ ׳™׳•׳˜׳¨׳׳׳™׳ ׳• 4','׳¡׳₪׳•׳¨ ׳ ׳™׳•׳˜׳¨׳׳׳™׳ ׳• ׳‘׳×׳׳•׳ ׳”.','ג›ן¸','׳§׳©׳‘','counting',{mode:'neutralinos4',max:20,totalQ:10}))
+
+games.push(g('react-mille','׳×׳’׳•׳‘׳” ׳׳׳£','׳׳—׳¥ ׳¢׳ ׳׳׳£ ׳’׳™׳¨׳•׳™׳™׳ ׳‘׳–׳” ׳׳—׳¨ ׳–׳”.','נ”·','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'mille'}))
+games.push(g('react-presto','׳×׳’׳•׳‘׳× ׳₪׳¨׳¡׳˜׳•','׳׳—׳¥ ׳›׳׳©׳¨ ׳₪׳¨׳¡׳˜׳• ׳׳•׳₪׳™׳¢.','נµ','׳¨׳₪׳׳§׳¡׳™׳','reaction',{stimulus:'presto'}))
 
 games.forEach(game => {
   const cfg = game.config || {}
@@ -187,6 +5479,16 @@ games.forEach(game => {
   else if (game.template === 'math' && cfg.max <= 30) cost = 200
   else if (game.template === 'memoryDigits' && cfg.count <= 6) cost = 200
   else if (game.template === 'memoryColors' && cfg.count <= 6) cost = 200
+  else if (game.template === 'nback') cost = 350
+  else if (game.template === 'corsi') cost = 300
+  else if (game.template === 'taskSwitch') cost = 350
+  else if (game.template === 'visualSearch') cost = 250
+  else if (game.template === 'goNoGo') cost = 300
+  else if (game.template === 'dualTask') cost = 400
+  else if (game.template === 'mentalRotation') cost = 300
+  else if (game.template === 'stopSignal') cost = 350
+  else if (game.template === 'flanker') cost = 300
+  else if (game.template === 'keepTrack') cost = 350
   game.cost = cost
   game.unlockKey = `unlock_${game.id}`
 })
